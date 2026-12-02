@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Craft Quantities open data and CraftQuantities-Bench"
+version: "1.9.0"
+date-released: "2026-11-30"
+authors:
+  - name: "Craft Quantities"
+    website: "https://craftquantities.com"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.24679327"
+url: "https://craftquantities.com/api/"
+repository: "https://huggingface.co/datasets/Craftquantities/craftquantities-open-data"
+keywords:
+  - construction
+  - quantity takeoff
+  - calculators
+  - units
+  - benchmark
+abstract: >-
+  The CC BY 4.0 data behind craftquantities.com: 1,257 construction quantity calculators with their inputs and units,
+  3,820 test vectors, the formula library, unit factors, cited reference tables, a cross-market glossary, the
+  standards register and the corrections ledger, plus CraftQuantities-Bench, a 3,820-item benchmark built from the
+  test vectors.

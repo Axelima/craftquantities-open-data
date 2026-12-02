@@ -1,0 +1,137 @@
+{"dimension":"length","base_unit":"m","unit_id":"mm","label":"Millimeters","symbol":"mm","system":"metric","to_base":0.001,"offset_to_base":0.0}
+{"dimension":"length","base_unit":"m","unit_id":"cm","label":"Centimeters","symbol":"cm","system":"metric","to_base":0.01,"offset_to_base":0.0}
+{"dimension":"length","base_unit":"m","unit_id":"m","label":"Meters","symbol":"m","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"length","base_unit":"m","unit_id":"in","label":"Inches","symbol":"in","system":"imperial","to_base":0.0254,"offset_to_base":0.0}
+{"dimension":"length","base_unit":"m","unit_id":"ft","label":"Feet","symbol":"ft","system":"imperial","to_base":0.3048,"offset_to_base":0.0}
+{"dimension":"length","base_unit":"m","unit_id":"yd","label":"Yards","symbol":"yd","system":"imperial","to_base":0.9144,"offset_to_base":0.0}
+{"dimension":"area","base_unit":"m2","unit_id":"m2","label":"Square Meters","symbol":"m²","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"area","base_unit":"m2","unit_id":"ft2","label":"Square Feet","symbol":"sq ft","system":"imperial","to_base":0.09290304,"offset_to_base":0.0}
+{"dimension":"area","base_unit":"m2","unit_id":"mm2","label":"Square Millimeters","symbol":"mm²","system":"metric","to_base":1e-06,"offset_to_base":0.0}
+{"dimension":"area","base_unit":"m2","unit_id":"in2","label":"Square Inches","symbol":"in²","system":"imperial","to_base":0.00064516,"offset_to_base":0.0}
+{"dimension":"volume","base_unit":"l","unit_id":"l","label":"Liters","symbol":"L","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"volume","base_unit":"l","unit_id":"gal","label":"Gallons (US)","symbol":"gal","system":"imperial","to_base":3.785411784,"offset_to_base":0.0}
+{"dimension":"volume","base_unit":"l","unit_id":"m3","label":"Cubic meters","symbol":"m³","system":"metric","to_base":1000.0,"offset_to_base":0.0}
+{"dimension":"volume","base_unit":"l","unit_id":"ft3","label":"Cubic feet","symbol":"ft³","system":"imperial","to_base":28.316846592,"offset_to_base":0.0}
+{"dimension":"volume","base_unit":"l","unit_id":"yd3","label":"Cubic yards","symbol":"yd³","system":"imperial","to_base":764.554857984,"offset_to_base":0.0}
+{"dimension":"volume","base_unit":"l","unit_id":"ml","label":"Millilitres","symbol":"mL","system":"metric","to_base":0.001,"offset_to_base":0.0}
+{"dimension":"volume","base_unit":"l","unit_id":"floz","label":"US fluid ounces","symbol":"fl oz","system":"imperial","to_base":0.0295735295625,"offset_to_base":0.0}
+{"dimension":"flow","base_unit":"lpm","unit_id":"lpm","label":"Liters per minute","symbol":"L/min","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"flow","base_unit":"lpm","unit_id":"lps","label":"Liters per second","symbol":"L/s","system":"metric","to_base":60.0,"offset_to_base":0.0}
+{"dimension":"flow","base_unit":"lpm","unit_id":"gpm","label":"US gallons per minute","symbol":"gal/min","system":"imperial","to_base":3.785411784,"offset_to_base":0.0}
+{"dimension":"airflow","base_unit":"lps","unit_id":"lps","label":"Litres per second","symbol":"L/s","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"airflow","base_unit":"lps","unit_id":"m3h","label":"Cubic metres per hour","symbol":"m³/h","system":"metric","to_base":0.2777777777777778,"offset_to_base":0.0}
+{"dimension":"airflow","base_unit":"lps","unit_id":"lpm","label":"Litres per minute","symbol":"L/min","system":"metric","to_base":0.016666666666666666,"offset_to_base":0.0}
+{"dimension":"airflow","base_unit":"lps","unit_id":"cfm","label":"Cubic feet per minute","symbol":"CFM","system":"imperial","to_base":0.47194744320000004,"offset_to_base":0.0}
+{"dimension":"velocity","base_unit":"ms","unit_id":"ms","label":"Metres per second","symbol":"m/s","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"velocity","base_unit":"ms","unit_id":"fpm","label":"Feet per minute","symbol":"ft/min","system":"imperial","to_base":0.00508,"offset_to_base":0.0}
+{"dimension":"velocity","base_unit":"ms","unit_id":"fps","label":"Feet per second","symbol":"ft/s","system":"imperial","to_base":0.3048,"offset_to_base":0.0}
+{"dimension":"velocity","base_unit":"ms","unit_id":"kmh","label":"Kilometres per hour","symbol":"km/h","system":"metric","to_base":0.2777777777777778,"offset_to_base":0.0}
+{"dimension":"velocity","base_unit":"ms","unit_id":"mph","label":"Miles per hour","symbol":"mph","system":"imperial","to_base":0.44704,"offset_to_base":0.0}
+{"dimension":"waterrate","base_unit":"per_m3","unit_id":"per_m3","label":"Per cubic meter","symbol":"per m³","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"waterrate","base_unit":"per_m3","unit_id":"per_1000gal","label":"Per 1,000 US gallons","symbol":"per 1,000 gal","system":"imperial","to_base":0.26417205235814845,"offset_to_base":0.0}
+{"dimension":"coverage","base_unit":"m2_per_l","unit_id":"m2_per_l","label":"Square meters per liter","symbol":"m²/L","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"coverage","base_unit":"m2_per_l","unit_id":"ft2_per_gal","label":"Square feet per US gallon","symbol":"ft²/gal","system":"imperial","to_base":0.02454238674711116,"offset_to_base":0.0}
+{"dimension":"density","base_unit":"kgm3","unit_id":"kgm3","label":"Kilograms per cubic meter","symbol":"kg/m³","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"density","base_unit":"kgm3","unit_id":"pcf","label":"Pounds per cubic foot","symbol":"pcf","system":"imperial","to_base":16.018463374,"offset_to_base":0.0}
+{"dimension":"density","base_unit":"kgm3","unit_id":"lbyd3","label":"Pounds per cubic yard","symbol":"lb/yd³","system":"imperial","to_base":0.5932764213,"offset_to_base":0.0}
+{"dimension":"density","base_unit":"kgm3","unit_id":"lb_per_100gal","label":"Pounds per 100 US gallons","symbol":"lb/100 gal","system":"imperial","to_base":1.1982642731689663,"offset_to_base":0.0}
+{"dimension":"lineardensity","base_unit":"kgm","unit_id":"kgm","label":"Kilograms per meter","symbol":"kg/m","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"lineardensity","base_unit":"kgm","unit_id":"lbft","label":"Pounds per foot","symbol":"lb/ft","system":"imperial","to_base":1.488163944,"offset_to_base":0.0}
+{"dimension":"arealdensity","base_unit":"kgm2","unit_id":"kgm2","label":"Kilograms per square meter","symbol":"kg/m²","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"arealdensity","base_unit":"kgm2","unit_id":"lbft2","label":"Pounds per square foot","symbol":"lb/sq ft","system":"imperial","to_base":4.882427636,"offset_to_base":0.0}
+{"dimension":"arealdensity","base_unit":"kgm2","unit_id":"kg_per_100m2","label":"Kilograms per 100 square meters","symbol":"kg/100 m²","system":"metric","to_base":0.01,"offset_to_base":0.0}
+{"dimension":"arealdensity","base_unit":"kgm2","unit_id":"lb_per_1000ft2","label":"Pounds per 1,000 square feet","symbol":"lb/1,000 sq ft","system":"imperial","to_base":0.00488242763638305,"offset_to_base":0.0}
+{"dimension":"weight","base_unit":"kg","unit_id":"kg","label":"Kilograms","symbol":"kg","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"weight","base_unit":"kg","unit_id":"lb","label":"Pounds","symbol":"lb","system":"imperial","to_base":0.45359237,"offset_to_base":0.0}
+{"dimension":"weight","base_unit":"kg","unit_id":"t","label":"Tonnes (metric)","symbol":"t","system":"metric","to_base":1000.0,"offset_to_base":0.0}
+{"dimension":"weight","base_unit":"kg","unit_id":"ton","label":"Tons (US short)","symbol":"ton","system":"imperial","to_base":907.18474,"offset_to_base":0.0}
+{"dimension":"pressure","base_unit":"pa","unit_id":"pa","label":"Pascals","symbol":"Pa","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"pressure","base_unit":"pa","unit_id":"kpa","label":"Kilopascals","symbol":"kPa","system":"metric","to_base":1000.0,"offset_to_base":0.0}
+{"dimension":"pressure","base_unit":"pa","unit_id":"mpa","label":"Megapascals","symbol":"MPa","system":"metric","to_base":1000000.0,"offset_to_base":0.0}
+{"dimension":"pressure","base_unit":"pa","unit_id":"psi","label":"Pounds per square inch","symbol":"psi","system":"imperial","to_base":6894.757293168,"offset_to_base":0.0}
+{"dimension":"pressure","base_unit":"pa","unit_id":"psf","label":"Pounds per square foot","symbol":"psf","system":"imperial","to_base":47.88025898033584,"offset_to_base":0.0}
+{"dimension":"pressure","base_unit":"pa","unit_id":"in_wc","label":"Inches of water gauge","symbol":"in. w.g.","system":"imperial","to_base":249.0889083,"offset_to_base":0.0}
+{"dimension":"force","base_unit":"n","unit_id":"n","label":"Newtons","symbol":"N","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"force","base_unit":"n","unit_id":"kn","label":"Kilonewtons","symbol":"kN","system":"metric","to_base":1000.0,"offset_to_base":0.0}
+{"dimension":"force","base_unit":"n","unit_id":"lbf","label":"Pounds-force","symbol":"lbf","system":"imperial","to_base":4.4482216152605,"offset_to_base":0.0}
+{"dimension":"force","base_unit":"n","unit_id":"kip","label":"Kips (1,000 lbf)","symbol":"kip","system":"imperial","to_base":4448.2216152605,"offset_to_base":0.0}
+{"dimension":"fuelrate","base_unit":"lph","unit_id":"lph","label":"Litres per hour","symbol":"L/hr","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"fuelrate","base_unit":"lph","unit_id":"galph","label":"US gallons per hour","symbol":"gal/hr","system":"imperial","to_base":3.785411784,"offset_to_base":0.0}
+{"dimension":"thermal","base_unit":"w","unit_id":"w","label":"Watts","symbol":"W","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"thermal","base_unit":"w","unit_id":"kw","label":"Kilowatts","symbol":"kW","system":"metric","to_base":1000.0,"offset_to_base":0.0}
+{"dimension":"thermal","base_unit":"w","unit_id":"btuh","label":"BTU per hour","symbol":"BTU/hr","system":"imperial","to_base":0.29307107017222,"offset_to_base":0.0}
+{"dimension":"thermal","base_unit":"w","unit_id":"ton_r","label":"Tons of refrigeration","symbol":"ton","system":"imperial","to_base":3516.8528420667,"offset_to_base":0.0}
+{"dimension":"tempdelta","base_unit":"c_delta","unit_id":"c_delta","label":"Celsius degrees","symbol":"°C","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"tempdelta","base_unit":"c_delta","unit_id":"f_delta","label":"Fahrenheit degrees","symbol":"°F","system":"imperial","to_base":0.5555555555555556,"offset_to_base":0.0}
+{"dimension":"temperature","base_unit":"c","unit_id":"c","label":"Celsius","symbol":"°C","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"temperature","base_unit":"c","unit_id":"f","label":"Fahrenheit","symbol":"°F","system":"imperial","to_base":0.5555555555555556,"offset_to_base":-32.0}
+{"dimension":"temperature","base_unit":"c","unit_id":"k","label":"Kelvin","symbol":"K","system":"metric","to_base":1.0,"offset_to_base":-273.15}
+{"dimension":"applicationrate","base_unit":"l_per_m2","unit_id":"l_per_m2","label":"Liters per square meter","symbol":"L/m²","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"applicationrate","base_unit":"l_per_m2","unit_id":"gal_per_yd2","label":"US gallons per square yard","symbol":"gal/yd²","system":"imperial","to_base":4.527314814814814,"offset_to_base":0.0}
+{"dimension":"applicationrate","base_unit":"l_per_m2","unit_id":"gal_per_ft2","label":"US gallons per square foot","symbol":"gal/ft²","system":"imperial","to_base":40.74583333333333,"offset_to_base":0.0}
+{"dimension":"unitweight","base_unit":"knm3","unit_id":"knm3","label":"Kilonewtons per cubic meter","symbol":"kN/m³","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"unitweight","base_unit":"knm3","unit_id":"pcf_weight","label":"Pounds-force per cubic foot","symbol":"pcf","system":"imperial","to_base":0.1570874638466371,"offset_to_base":0.0}
+{"dimension":"lineload","base_unit":"n_per_m","unit_id":"n_per_m","label":"Newtons per meter","symbol":"N/m","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"lineload","base_unit":"n_per_m","unit_id":"kn_per_m","label":"Kilonewtons per meter","symbol":"kN/m","system":"metric","to_base":1000.0,"offset_to_base":0.0}
+{"dimension":"lineload","base_unit":"n_per_m","unit_id":"lbf_per_ft","label":"Pounds-force per foot","symbol":"lbf/ft","system":"imperial","to_base":14.593902937206362,"offset_to_base":0.0}
+{"dimension":"lineload","base_unit":"n_per_m","unit_id":"kip_per_ft","label":"Kips per foot","symbol":"kip/ft","system":"imperial","to_base":14593.902937206361,"offset_to_base":0.0}
+{"dimension":"moment","base_unit":"kn_m","unit_id":"kn_m","label":"Kilonewton-meters","symbol":"kN·m","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"moment","base_unit":"kn_m","unit_id":"lbf_ft","label":"Pound-force feet","symbol":"lbf·ft","system":"imperial","to_base":0.0013558179483314004,"offset_to_base":0.0}
+{"dimension":"moment","base_unit":"kn_m","unit_id":"kip_ft","label":"Kip-feet","symbol":"kip·ft","system":"imperial","to_base":1.3558179483314003,"offset_to_base":0.0}
+{"dimension":"moment","base_unit":"kn_m","unit_id":"n_m","label":"Newton-meters","symbol":"N·m","system":"metric","to_base":0.001,"offset_to_base":0.0}
+{"dimension":"depthrate","base_unit":"mm_per_h","unit_id":"mm_per_h","label":"Millimeters per hour","symbol":"mm/h","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"depthrate","base_unit":"mm_per_h","unit_id":"in_per_h","label":"Inches per hour","symbol":"in/h","system":"imperial","to_base":25.4,"offset_to_base":0.0}
+{"dimension":"depthrate","base_unit":"mm_per_h","unit_id":"mm_per_min","label":"Millimeters per minute","symbol":"mm/min","system":"metric","to_base":60.0,"offset_to_base":0.0}
+{"dimension":"depthrate","base_unit":"mm_per_h","unit_id":"in_per_min","label":"Inches per minute","symbol":"in/min","system":"imperial","to_base":1524.0,"offset_to_base":0.0}
+{"dimension":"depthrate","base_unit":"mm_per_h","unit_id":"m_per_h","label":"Meters per hour","symbol":"m/h","system":"metric","to_base":1000.0,"offset_to_base":0.0}
+{"dimension":"depthrate","base_unit":"mm_per_h","unit_id":"ft_per_h","label":"Feet per hour","symbol":"ft/h","system":"imperial","to_base":304.8,"offset_to_base":0.0}
+{"dimension":"uvalue","base_unit":"w_m2k","unit_id":"w_m2k","label":"Watts per square meter kelvin","symbol":"W/m²K","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"uvalue","base_unit":"w_m2k","unit_id":"btu_h_ft2_f","label":"BTU per hour square foot °F","symbol":"BTU/(hr·ft²·°F)","system":"imperial","to_base":5.678263341113487,"offset_to_base":0.0}
+{"dimension":"rvalue","base_unit":"m2k_w","unit_id":"m2k_w","label":"Square meter kelvins per watt","symbol":"m²K/W","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"rvalue","base_unit":"m2k_w","unit_id":"h_ft2_f_btu","label":"Hour square foot °F per BTU (R-value)","symbol":"hr·ft²·°F/BTU","system":"imperial","to_base":0.17611018368230585,"offset_to_base":0.0}
+{"dimension":"conductivity","base_unit":"w_mk","unit_id":"w_mk","label":"Watts per meter kelvin","symbol":"W/m·K","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"conductivity","base_unit":"w_mk","unit_id":"btu_in_h_ft2_f","label":"BTU inch per hour square foot °F","symbol":"BTU·in/hr·ft²·°F","system":"imperial","to_base":0.14422788886428256,"offset_to_base":0.0}
+{"dimension":"lineartransmittance","base_unit":"psi_w_mk","unit_id":"psi_w_mk","label":"Watts per meter kelvin (ψ)","symbol":"W/m·K","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"lineartransmittance","base_unit":"psi_w_mk","unit_id":"psi_btu_h_ft_f","label":"BTU per hour foot °F (ψ)","symbol":"BTU/hr·ft·°F","system":"imperial","to_base":1.7307346663713912,"offset_to_base":0.0}
+{"dimension":"heatloss","base_unit":"w_k","unit_id":"w_k","label":"Watts per kelvin","symbol":"W/K","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"heatloss","base_unit":"w_k","unit_id":"btu_h_f","label":"BTU per hour °F","symbol":"BTU/hr·°F","system":"imperial","to_base":0.52752792631,"offset_to_base":0.0}
+{"dimension":"airpermeability","base_unit":"m3_h_m2","unit_id":"m3_h_m2","label":"Cubic meters per hour per square meter","symbol":"m³/h·m²","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"airpermeability","base_unit":"m3_h_m2","unit_id":"cfm_ft2","label":"Cubic feet per minute per square foot","symbol":"CFM/ft²","system":"imperial","to_base":18.288,"offset_to_base":0.0}
+{"dimension":"illuminance","base_unit":"lux","unit_id":"lux","label":"Lux","symbol":"lx","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"illuminance","base_unit":"lux","unit_id":"fc","label":"Foot-candles","symbol":"fc","system":"imperial","to_base":10.763910416709722,"offset_to_base":0.0}
+{"dimension":"inertia","base_unit":"e6mm4","unit_id":"e6mm4","label":"Millions of millimeters to the fourth","symbol":"×10⁶ mm⁴","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"inertia","base_unit":"e6mm4","unit_id":"in4","label":"Inches to the fourth","symbol":"in⁴","system":"imperial","to_base":0.4162314255999999,"offset_to_base":0.0}
+{"dimension":"perarea","base_unit":"per_m2","unit_id":"per_m2","label":"Per square meter","symbol":"per m²","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"perarea","base_unit":"per_m2","unit_id":"per_ft2","label":"Per square foot","symbol":"per sq ft","system":"imperial","to_base":10.763910416709722,"offset_to_base":0.0}
+{"dimension":"perlength","base_unit":"per_m","unit_id":"per_m","label":"Per meter","symbol":"per m","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"perlength","base_unit":"per_m","unit_id":"per_ft","label":"Per foot","symbol":"per ft","system":"imperial","to_base":3.280839895013123,"offset_to_base":0.0}
+{"dimension":"perweight","base_unit":"per_t","unit_id":"per_t","label":"Per tonne","symbol":"per tonne","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"perweight","base_unit":"per_t","unit_id":"per_ton","label":"Per US short ton","symbol":"per ton","system":"imperial","to_base":1.1023113109243878,"offset_to_base":0.0}
+{"dimension":"humidityratio","base_unit":"g_per_kg","unit_id":"g_per_kg","label":"Grams per kilogram of dry air","symbol":"g/kg","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"humidityratio","base_unit":"g_per_kg","unit_id":"gr_per_lb","label":"Grains per pound of dry air","symbol":"gr/lb","system":"imperial","to_base":0.14285714285714285,"offset_to_base":0.0}
+{"dimension":"stiffness","base_unit":"n_per_mm","unit_id":"n_per_mm","label":"Newtons per millimeter","symbol":"N/mm","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"stiffness","base_unit":"n_per_mm","unit_id":"lbf_per_in","label":"Pounds-force per inch","symbol":"lb/in","system":"imperial","to_base":0.17512683524647638,"offset_to_base":0.0}
+{"dimension":"expansion","base_unit":"e6_per_c","unit_id":"e6_per_c","label":"Millionths per degree Celsius","symbol":"×10⁻⁶/°C","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"expansion","base_unit":"e6_per_c","unit_id":"e6_per_f","label":"Millionths per degree Fahrenheit","symbol":"×10⁻⁶/°F","system":"imperial","to_base":1.8,"offset_to_base":0.0}
+{"dimension":"powerperlength","base_unit":"w_per_m","unit_id":"w_per_m","label":"Watts per meter","symbol":"W/m","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"powerperlength","base_unit":"w_per_m","unit_id":"w_per_ft","label":"Watts per foot","symbol":"W/ft","system":"imperial","to_base":3.280839895013123,"offset_to_base":0.0}
+{"dimension":"heatflux","base_unit":"w_per_m2","unit_id":"w_per_m2","label":"Watts per square meter","symbol":"W/m²","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"heatflux","base_unit":"w_per_m2","unit_id":"w_per_ft2","label":"Watts per square foot","symbol":"W/sq ft","system":"imperial","to_base":10.763910416709722,"offset_to_base":0.0}
+{"dimension":"flowperlength","base_unit":"lps_per_m","unit_id":"lps_per_m","label":"Liters per second per meter","symbol":"L/s per m","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"flowperlength","base_unit":"lps_per_m","unit_id":"gpm_per_ft","label":"US gallons per minute per foot","symbol":"gal/min per ft","system":"imperial","to_base":0.2069888333333333,"offset_to_base":0.0}
+{"dimension":"volumeperarea","base_unit":"m3_per_ha","unit_id":"m3_per_ha","label":"Cubic meters per hectare","symbol":"m³/ha","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"volumeperarea","base_unit":"m3_per_ha","unit_id":"yd3_per_acre","label":"Cubic yards per acre","symbol":"yd³/acre","system":"imperial","to_base":1.8892561983471077,"offset_to_base":0.0}
+{"dimension":"dosage","base_unit":"ml_per_100kg","unit_id":"ml_per_100kg","label":"Millilitres per 100 kg of cement","symbol":"mL/100 kg","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"dosage","base_unit":"ml_per_100kg","unit_id":"floz_per_cwt","label":"US fluid ounces per 100 lb of cement","symbol":"fl oz/100 lb","system":"imperial","to_base":65.19847228140102,"offset_to_base":0.0}
+{"dimension":"thicknessrate","base_unit":"kg_m2_mm","unit_id":"kg_m2_mm","label":"Kilograms per square meter per millimeter","symbol":"kg/m²/mm","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"thicknessrate","base_unit":"kg_m2_mm","unit_id":"lb_ft2_in","label":"Pounds per square foot per inch","symbol":"lb/sq ft/in","system":"imperial","to_base":0.19222156047244096,"offset_to_base":0.0}
+{"dimension":"subgrademodulus","base_unit":"mpa_per_m","unit_id":"mpa_per_m","label":"Megapascals per meter","symbol":"MPa/m","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"subgrademodulus","base_unit":"mpa_per_m","unit_id":"pci","label":"Pounds per cubic inch","symbol":"pci","system":"imperial","to_base":0.27144713752629923,"offset_to_base":0.0}
+{"dimension":"currentdensity","base_unit":"a_per_mm2","unit_id":"a_per_mm2","label":"Amps per square millimeter","symbol":"A/mm²","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"currentdensity","base_unit":"a_per_mm2","unit_id":"a_per_in2","label":"Amps per square inch","symbol":"A/in²","system":"imperial","to_base":0.0015500031000062,"offset_to_base":0.0}
+{"dimension":"resistivity","base_unit":"ohm_mm2_per_m","unit_id":"ohm_mm2_per_m","label":"Ohm square millimeters per meter","symbol":"Ω·mm²/m","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"resistivity","base_unit":"ohm_mm2_per_m","unit_id":"ohm_cmil_per_ft","label":"Ohm circular mils per foot","symbol":"Ω·cmil/ft","system":"imperial","to_base":0.0016624261125245986,"offset_to_base":0.0}
+{"dimension":"wallstiffness","base_unit":"n_mm2_per_mm","unit_id":"n_mm2_per_mm","label":"Newton square millimeters per millimeter","symbol":"N·mm²/mm","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"wallstiffness","base_unit":"n_mm2_per_mm","unit_id":"lb_in2_per_in","label":"Pound square inches per inch","symbol":"lb·in²/in","system":"imperial","to_base":112.98482902761668,"offset_to_base":0.0}
+{"dimension":"arearatio","base_unit":"cm2_per_m2","unit_id":"cm2_per_m2","label":"Square centimeters per square meter","symbol":"cm²/m²","system":"metric","to_base":1.0,"offset_to_base":0.0}
+{"dimension":"arearatio","base_unit":"cm2_per_m2","unit_id":"in2_per_ft2","label":"Square inches per square foot","symbol":"in²/sq ft","system":"imperial","to_base":69.44444444444444,"offset_to_base":0.0}

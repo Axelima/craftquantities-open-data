@@ -1,0 +1,314 @@
+{
+  "name": "Craft Quantities open data",
+  "benchmark": "CraftQuantities-Bench",
+  "version": "1.9.0",
+  "date": "2026-11-30",
+  "engine_version": "1.9.0",
+  "site_commit": "a87df7c",
+  "source": "https://craftquantities.com/api/v1/ and https://craftquantities.com/formulas/",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Craft Quantities — craftquantities.com",
+  "excluded": [
+    {
+      "table": "production-rates",
+      "rows": 68,
+      "reason": "Labour production rates: rule-of-thumb person-hour bands, most rows cite no checked source. Not ground truth, so not in this dataset."
+    }
+  ],
+  "aisc_derived_rows": 108,
+  "counts": {
+    "calculators": 1257,
+    "calculator_inputs": 5018,
+    "test_vectors": 3820,
+    "formulas": 28,
+    "units": 137,
+    "reference_tables": 50,
+    "reference_rows": 1773,
+    "reference_cells": 16920,
+    "glossary": 153,
+    "standards_codes": 22,
+    "standards_bodies": 18,
+    "standards_citations": 123,
+    "corrections": 31,
+    "bench": 3820
+  },
+  "api_count_checks": [
+    {
+      "what": "calculators",
+      "api": 1257,
+      "dataset": 1257,
+      "match": true
+    },
+    {
+      "what": "test vectors (validationVectors)",
+      "api": 3820,
+      "dataset": 3820,
+      "match": true
+    },
+    {
+      "what": "bench items = test vectors",
+      "api": 3820,
+      "dataset": 3820,
+      "match": true
+    },
+    {
+      "what": "reference tables published",
+      "api": 51,
+      "dataset": 51,
+      "match": true
+    },
+    {
+      "what": "reference rows published",
+      "api": 1841,
+      "dataset": 1841,
+      "match": true
+    },
+    {
+      "what": "reference rows shipped + excluded",
+      "api": 1841,
+      "dataset": 1841,
+      "match": true
+    },
+    {
+      "what": "glossary concepts",
+      "api": 153,
+      "dataset": 153,
+      "match": true
+    },
+    {
+      "what": "corrections",
+      "api": 31,
+      "dataset": 31,
+      "match": true
+    },
+    {
+      "what": "code families",
+      "api": 22,
+      "dataset": 22,
+      "match": true
+    },
+    {
+      "what": "standards bodies",
+      "api": 18,
+      "dataset": 18,
+      "match": true
+    },
+    {
+      "what": "standard pages",
+      "api": 19,
+      "dataset": 19,
+      "match": true
+    },
+    {
+      "what": "unit dimensions",
+      "api": 48,
+      "dataset": 48,
+      "match": true
+    },
+    {
+      "what": "formulas (formulas/index.json)",
+      "api": 28,
+      "dataset": 28,
+      "match": true
+    }
+  ],
+  "files": [
+    {
+      "path": "jsonl/calculators.jsonl",
+      "table": "calculators",
+      "rows": 1257,
+      "bytes": 1826370,
+      "sha256": "dab074dd35fa607ff35a92d6dd346c2bb3e6a12d409291c6c3c51d6d618a3170"
+    },
+    {
+      "path": "data/calculators.parquet",
+      "table": "calculators",
+      "rows": 1257,
+      "bytes": 471425,
+      "sha256": "80087d7f8f20462cf288b9862b528ec232ab79cf3229385dbb7cd8bdf10d6251"
+    },
+    {
+      "path": "jsonl/calculator_inputs.jsonl",
+      "table": "calculator_inputs",
+      "rows": 5018,
+      "bytes": 2038817,
+      "sha256": "737f2fcbabc042b2f2c5ac87eb49953c7233c13707bd88f073f4718f82558954"
+    },
+    {
+      "path": "data/calculator_inputs.parquet",
+      "table": "calculator_inputs",
+      "rows": 5018,
+      "bytes": 311672,
+      "sha256": "46e94acab77c80208e1953d69c6b6946c81827c5d3b8cf2f8dc1ba70b2a683f7"
+    },
+    {
+      "path": "jsonl/test_vectors.jsonl",
+      "table": "test_vectors",
+      "rows": 3820,
+      "bytes": 2840204,
+      "sha256": "34dfad9ec4d13e692523e3b8259ec2b3a451bb065c6c2a3b1bc937fee34c1d92"
+    },
+    {
+      "path": "data/test_vectors.parquet",
+      "table": "test_vectors",
+      "rows": 3820,
+      "bytes": 376968,
+      "sha256": "36c4c71500b1e8094541e4504e987a18e16dbd1010b326f98d940888fc6ef869"
+    },
+    {
+      "path": "jsonl/formulas.jsonl",
+      "table": "formulas",
+      "rows": 28,
+      "bytes": 54842,
+      "sha256": "d77fe376cfdab4e64e99a3e8c9a8751ddf695682c936373664227e3cc472234e"
+    },
+    {
+      "path": "data/formulas.parquet",
+      "table": "formulas",
+      "rows": 28,
+      "bytes": 23159,
+      "sha256": "d827f82e1190524a673de6364b75fe17276e6a0f440c3a2b0726d55d25d4d483"
+    },
+    {
+      "path": "jsonl/units.jsonl",
+      "table": "units",
+      "rows": 137,
+      "bytes": 23693,
+      "sha256": "7e5163569069d8d9ffbc8c494fc0a35d5572f25d8f3a70e292175983388b47f4"
+    },
+    {
+      "path": "data/units.parquet",
+      "table": "units",
+      "rows": 137,
+      "bytes": 6894,
+      "sha256": "f423eef26d757bc339ce86bc9ca2f2ad6059f9980de7bd4543ce193c2b15fc38"
+    },
+    {
+      "path": "jsonl/reference_tables.jsonl",
+      "table": "reference_tables",
+      "rows": 50,
+      "bytes": 170451,
+      "sha256": "52cfd1b1c7b5a4ef52b5fdf5783e907faa557a764a08629509c5c2ace46071fa"
+    },
+    {
+      "path": "data/reference_tables.parquet",
+      "table": "reference_tables",
+      "rows": 50,
+      "bytes": 67981,
+      "sha256": "cec391ea63db5c86e6c7d7dedbbb6e83b5d0c4be1d45abd517d13006324ad357"
+    },
+    {
+      "path": "jsonl/reference_rows.jsonl",
+      "table": "reference_rows",
+      "rows": 1773,
+      "bytes": 2012240,
+      "sha256": "647ff485678b3acd5b82cae2e80d7d7f19f084cab8918579c2b48076cc36abac"
+    },
+    {
+      "path": "data/reference_rows.parquet",
+      "table": "reference_rows",
+      "rows": 1773,
+      "bytes": 116151,
+      "sha256": "5719432aa1098d42db440068d40d83af947eaf1c220e902ca46cb92e14999f92"
+    },
+    {
+      "path": "jsonl/reference_cells.jsonl",
+      "table": "reference_cells",
+      "rows": 16920,
+      "bytes": 9394156,
+      "sha256": "1fa62b3b7d8352bb2f2b9b21ece64558b75bffb9bccbb248a23f0844edce110c"
+    },
+    {
+      "path": "data/reference_cells.parquet",
+      "table": "reference_cells",
+      "rows": 16920,
+      "bytes": 120268,
+      "sha256": "0bea60618e1ab5a3d9cd646607b9ac6611f7b6b1fa774138424e02342c9c1b92"
+    },
+    {
+      "path": "jsonl/glossary.jsonl",
+      "table": "glossary",
+      "rows": 153,
+      "bytes": 723551,
+      "sha256": "0b97aded9058ff80f1130d6ea56f99f457e4e443ec25891a872615503101816b"
+    },
+    {
+      "path": "data/glossary.parquet",
+      "table": "glossary",
+      "rows": 153,
+      "bytes": 270282,
+      "sha256": "74241e5843c46488cd92abb959c0fc48df9c55814428c74c09f9e2f709f11bcb"
+    },
+    {
+      "path": "jsonl/standards_codes.jsonl",
+      "table": "standards_codes",
+      "rows": 22,
+      "bytes": 8735,
+      "sha256": "47bb185699199479374dd04221e7abe904c25eabe6fb2df02001b9d90bba3524"
+    },
+    {
+      "path": "data/standards_codes.parquet",
+      "table": "standards_codes",
+      "rows": 22,
+      "bytes": 5920,
+      "sha256": "c9164142c7f9a073a080c3a277aa3d9f188fc74906f5d7b6a6373996deeb786b"
+    },
+    {
+      "path": "jsonl/standards_bodies.jsonl",
+      "table": "standards_bodies",
+      "rows": 18,
+      "bytes": 4287,
+      "sha256": "d511e709070fa8cd6ead0de3dfc49ed2a4680b438f52da2c6aa9707b98fb2681"
+    },
+    {
+      "path": "data/standards_bodies.parquet",
+      "table": "standards_bodies",
+      "rows": 18,
+      "bytes": 3491,
+      "sha256": "709c067daedf07efb467fa5db0e11eaf9ce61df15ebbd8564e37556011f454ed"
+    },
+    {
+      "path": "jsonl/standards_citations.jsonl",
+      "table": "standards_citations",
+      "rows": 123,
+      "bytes": 28440,
+      "sha256": "d18c110eaf1ddccfb1da61fa240c57f03da2cb2e1a64078354fe5bbc1863554a"
+    },
+    {
+      "path": "data/standards_citations.parquet",
+      "table": "standards_citations",
+      "rows": 123,
+      "bytes": 4401,
+      "sha256": "b8f243aaf07b6bd50f3d2fed7d3e5a82000be3bfdd06bbb529d4028428fea236"
+    },
+    {
+      "path": "jsonl/corrections.jsonl",
+      "table": "corrections",
+      "rows": 31,
+      "bytes": 64771,
+      "sha256": "dec9fcea837bd753ef01d3ab7cea1457d965f59c5b23b5cbedf7a86267d2e6a1"
+    },
+    {
+      "path": "data/corrections.parquet",
+      "table": "corrections",
+      "rows": 31,
+      "bytes": 34267,
+      "sha256": "0291a4e9a008276ef4e26e25e4f06bcb3305e55664846265d4b7dfd199df335a"
+    },
+    {
+      "path": "jsonl/bench.jsonl",
+      "table": "bench",
+      "rows": 3820,
+      "bytes": 9741458,
+      "sha256": "4cca09d1c735bd90e59526be13d4d7b0a33929847fe0600036494334ec229cdc"
+    },
+    {
+      "path": "data/bench.parquet",
+      "table": "bench",
+      "rows": 3820,
+      "bytes": 942212,
+      "sha256": "699720ec671ef4103c73a3c235e2aca65b2d952f610cdb9506d806c29a479f93"
+    }
+  ]
+}

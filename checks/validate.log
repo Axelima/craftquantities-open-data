@@ -1,0 +1,17 @@
+read back data/calculators.parquet: 1257 rows, 16 columns
+read back data/calculator_inputs.parquet: 5018 rows, 16 columns
+read back data/test_vectors.parquet: 3820 rows, 14 columns
+read back data/formulas.parquet: 28 rows, 13 columns
+read back data/units.parquet: 137 rows, 8 columns
+read back data/reference_tables.parquet: 50 rows, 10 columns
+read back data/reference_rows.parquet: 1773 rows, 9 columns
+read back data/reference_cells.parquet: 16920 rows, 14 columns
+read back data/glossary.parquet: 153 rows, 10 columns
+read back data/standards_codes.parquet: 22 rows, 8 columns
+read back data/standards_bodies.parquet: 18 rows, 4 columns
+read back data/standards_citations.parquet: 123 rows, 6 columns
+read back data/corrections.parquet: 31 rows, 10 columns
+read back data/bench.parquet: 3820 rows, 15 columns
+test vectors vs validation.json: 3820 compared
+api count checks: all match
+PROBLEMS: none
