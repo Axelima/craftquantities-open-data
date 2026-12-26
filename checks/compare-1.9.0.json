@@ -1,0 +1,1579 @@
+{
+ "previous": "1.9.0",
+ "current": "1.10.0",
+ "table_counts": [
+  {
+   "table": "bench",
+   "previous": 3820,
+   "current": 3753,
+   "delta": -67,
+   "explained_by": "one item per test vector, as test_vectors"
+  },
+  {
+   "table": "calculator_inputs",
+   "previous": 5018,
+   "current": 5051,
+   "delta": 33,
+   "explained_by": "-110 inputs of the retired pages, +143 inputs new on kept pages (the direction / material / voltage selects), -0 inputs dropped on kept pages"
+  },
+  {
+   "table": "calculators",
+   "previous": 1257,
+   "current": 1149,
+   "delta": -108,
+   "explained_by": "108 retired slugs folded into 71 kept pages (retired_aliases); no calculator added"
+  },
+  {
+   "table": "corrections",
+   "previous": 31,
+   "current": 31,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "formulas",
+   "previous": 28,
+   "current": 28,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "glossary",
+   "previous": 153,
+   "current": 153,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "reference_cells",
+   "previous": 16920,
+   "current": 16920,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "reference_rows",
+   "previous": 1773,
+   "current": 1773,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "reference_tables",
+   "previous": 50,
+   "current": 50,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "retired_aliases",
+   "previous": null,
+   "current": 108,
+   "delta": null,
+   "explained_by": "new table"
+  },
+  {
+   "table": "standards_bodies",
+   "previous": 18,
+   "current": 18,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "standards_citations",
+   "previous": 123,
+   "current": 123,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "standards_codes",
+   "previous": 22,
+   "current": 22,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "test_vectors",
+   "previous": 3820,
+   "current": 3753,
+   "delta": -67,
+   "explained_by": "-72 vectors of retired pages not carried to the kept page (the live engine still answers each under the retired slug), +5 new vectors; 175 moved to a new id, 2 changed value (vector_changes)"
+  },
+  {
+   "table": "units",
+   "previous": 137,
+   "current": 137,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "vector_changes",
+   "previous": null,
+   "current": 254,
+   "delta": null,
+   "explained_by": "new table"
+  }
+ ],
+ "unexplained_count_changes": [],
+ "retired_by_kind": {
+  "two-way": 70,
+  "parameter": 38
+ },
+ "retired_by_kept_page": {
+  "material-weight-calculator": 36,
+  "watts-to-amps-120v-calculator": 2
+ },
+ "vector_changes_by_kind": {
+  "moved": 175,
+  "not-carried": 72,
+  "value-changed": 2,
+  "added": 5
+ },
+ "calculator_title_changes": [
+  {
+   "slug": "ac-size-calculator",
+   "previous": "Air Conditioner Size Calculator",
+   "current": "AC Size Calculator (Air Conditioner BTU and Tons)"
+  },
+  {
+   "slug": "area-to-radius-calculator",
+   "previous": "Area to Radius Calculator",
+   "current": "Area to Radius and Radius to Area Calculator"
+  },
+  {
+   "slug": "bar-to-psi-calculator",
+   "previous": "Bar to PSI Calculator",
+   "current": "Bar to PSI and PSI to Bar Calculator"
+  },
+  {
+   "slug": "board-feet-to-cubic-feet-calculator",
+   "previous": "Board Feet to Cubic Feet Calculator",
+   "current": "Board Feet to Cubic Feet Calculator (Both Ways)"
+  },
+  {
+   "slug": "cable-voltage-drop-calculator",
+   "previous": "Cable Voltage Drop Calculator (mm², Copper or Aluminium)",
+   "current": "Cable Voltage Drop Calculator (mm², Copper or Aluminum)"
+  },
+  {
+   "slug": "cavity-membrane-plug-calculator",
+   "previous": "Cavity Drain Membrane Plug Calculator (Fixing Plugs per Square Metre, in Boxes)",
+   "current": "Cavity Drain Membrane Plug Calculator (Fixing Plugs per Square Meter, in Boxes)"
+  },
+  {
+   "slug": "celsius-to-fahrenheit-calculator",
+   "previous": "Celsius to Fahrenheit Calculator",
+   "current": "Celsius to Fahrenheit and Fahrenheit to Celsius Calculator"
+  },
+  {
+   "slug": "centimeters-to-inch-fraction-calculator",
+   "previous": "Centimetres to Inch Fraction Calculator",
+   "current": "Centimeters to Inch Fraction Calculator"
+  },
+  {
+   "slug": "centimeters-to-inches-calculator",
+   "previous": "Centimetres to Inches Calculator",
+   "current": "Centimeters to Inches and Inches to Centimeters Calculator"
+  },
+  {
+   "slug": "centimeters-to-millimeters-calculator",
+   "previous": "Centimetres to Millimetres Calculator",
+   "current": "Centimeters to Millimeters Calculator (Both Ways)"
+  },
+  {
+   "slug": "cfm-to-cubic-meters-per-hour-calculator",
+   "previous": "CFM to Cubic Metres per Hour Calculator",
+   "current": "CFM to Cubic Meters per Hour Calculator (Both Ways)"
+  },
+  {
+   "slug": "concrete-mpa-to-psi-calculator",
+   "previous": "Concrete MPa to PSI Calculator",
+   "current": "Concrete MPa to PSI and PSI to MPa Calculator"
+  },
+  {
+   "slug": "construction-noise-at-receptor-calculator",
+   "previous": "Construction Plant Noise at a Neighbour Calculator (BS 5228-1 / FHWA RCNM)",
+   "current": "Construction Equipment Noise at a Neighbor Calculator (BS 5228-1 / FHWA RCNM)"
+  },
+  {
+   "slug": "copper-aluminum-wire-equivalent-calculator",
+   "previous": "Copper to Aluminum Wire Size Calculator (Aluminium Equivalent, AWG and mm²)",
+   "current": "Copper to Aluminum Wire Size Calculator (Aluminum Equivalent, AWG and mm²)"
+  },
+  {
+   "slug": "crane-lift-utilisation-calculator",
+   "previous": "Crane Lift Utilisation Calculator",
+   "current": "Crane Lift Utilization Calculator"
+  },
+  {
+   "slug": "cubic-feet-to-cubic-yards-calculator",
+   "previous": "Cubic Feet to Cubic Yards Calculator",
+   "current": "Cubic Feet to Cubic Yards Calculator (Both Ways)"
+  },
+  {
+   "slug": "cubic-meters-to-cubic-feet-calculator",
+   "previous": "Cubic Metres to Cubic Feet Calculator",
+   "current": "Cubic Meters to Cubic Feet Calculator (Both Ways)"
+  },
+  {
+   "slug": "cubic-meters-to-cubic-yards-calculator",
+   "previous": "Cubic Metres to Cubic Yards Calculator",
+   "current": "Cubic Meters to Cubic Yards Calculator (Both Ways)"
+  },
+  {
+   "slug": "cubic-yards-to-concrete-bags-calculator",
+   "previous": "Cubic Yards to Concrete Bags Calculator",
+   "current": "Cubic Yards to Concrete Bags Calculator (Both Ways)"
+  },
+  {
+   "slug": "duct-insulation-wrap-calculator",
+   "previous": "Duct Insulation Wrap Area Calculator",
+   "current": "Duct Insulation Wrap Calculator (Rectangular or Round)"
+  },
+  {
+   "slug": "feet-of-head-to-psi-calculator",
+   "previous": "Feet of Head to PSI Calculator",
+   "current": "Feet of Head to PSI and PSI to Feet of Head Calculator"
+  },
+  {
+   "slug": "foot-candles-to-lux-calculator",
+   "previous": "Foot-Candles to Lux Calculator",
+   "current": "Foot-Candles to Lux and Lux to Foot-Candles Calculator"
+  },
+  {
+   "slug": "form-release-agent-calculator",
+   "previous": "Form Release Agent Calculator (Litres by Form Contact Area and Pours)",
+   "current": "Form Release Agent Calculator (Liters by Form Contact Area and Pours)"
+  },
+  {
+   "slug": "fuel-energy-converter-calculator",
+   "previous": "Fuel to Energy Converter (Gallons, Litres, Cubic Feet or Tons to kWh, Btu and Therms)",
+   "current": "Fuel to Energy Converter (Gallons, Liters, Cubic Feet or Tons to kWh, Btu and Therms)"
+  },
+  {
+   "slug": "gravel-tons-to-cubic-yards-calculator",
+   "previous": "Gravel Tons to Cubic Yards Calculator",
+   "current": "Gravel Tons to Cubic Yards Calculator (Both Ways)"
+  },
+  {
+   "slug": "handrail-gooseneck-calculator",
+   "previous": "Handrail Gooseneck and Easing Calculator (Rail Heights, Gooseneck Rise and Mitre Cuts)",
+   "current": "Handrail Gooseneck and Easing Calculator (Rail Heights, Gooseneck Rise and Miter Cuts)"
+  },
+  {
+   "slug": "hectares-to-acres-calculator",
+   "previous": "Hectares to Acres Calculator",
+   "current": "Hectares to Acres and Acres to Hectares Calculator"
+  },
+  {
+   "slug": "imperial-gallons-to-liters-calculator",
+   "previous": "Imperial Gallons to Litres Calculator",
+   "current": "Imperial Gallons to Liters Calculator (Both Ways)"
+  },
+  {
+   "slug": "inches-to-feet-calculator",
+   "previous": "Inches to Feet Calculator",
+   "current": "Inches to Feet and Feet to Inches Calculator"
+  },
+  {
+   "slug": "kilograms-per-cubic-meter-to-pcf-calculator",
+   "previous": "kg/m³ to pcf Calculator",
+   "current": "pcf to kg/m³ and kg/m³ to pcf Calculator"
+  },
+  {
+   "slug": "kilograms-per-square-meter-to-pounds-per-square-foot-calculator",
+   "previous": "kg/m² to lb/ft² (psf) Calculator",
+   "current": "kg/m² to psf and psf to kg/m² Calculator"
+  },
+  {
+   "slug": "kilograms-to-pounds-calculator",
+   "previous": "Kilograms to Pounds Calculator",
+   "current": "Kilograms to Pounds and Pounds to Kilograms Calculator"
+  },
+  {
+   "slug": "kilometers-to-miles-calculator",
+   "previous": "Kilometres to Miles Calculator",
+   "current": "Kilometers to Miles and Miles to Kilometers Calculator"
+  },
+  {
+   "slug": "kn-to-kips-calculator",
+   "previous": "kN to Kips Calculator",
+   "current": "kN to Kips and Kips to kN Calculator"
+  },
+  {
+   "slug": "kn-to-pounds-force-calculator",
+   "previous": "kN to Pounds-Force Calculator",
+   "current": "kN to Pounds-Force and Pounds-Force to kN Calculator"
+  },
+  {
+   "slug": "kpa-to-psf-calculator",
+   "previous": "kPa to psf Bearing Pressure Calculator",
+   "current": "kPa to psf and psf to kPa Calculator"
+  },
+  {
+   "slug": "kva-to-kw-calculator",
+   "previous": "kVA to kW Calculator",
+   "current": "kVA to kW and kW to kVA Calculator"
+  },
+  {
+   "slug": "kw-to-btu-calculator",
+   "previous": "kW to BTU/hr Calculator",
+   "current": "kW to BTU/hr and BTU/hr to kW Calculator"
+  },
+  {
+   "slug": "kwh-to-running-cost-calculator",
+   "previous": "kWh to Running Cost Calculator",
+   "current": "kWh to Running Cost and Running Cost to kWh Calculator"
+  },
+  {
+   "slug": "kwh-to-therms-calculator",
+   "previous": "kWh to Therms Calculator",
+   "current": "kWh to Therms and Therms to kWh Calculator"
+  },
+  {
+   "slug": "lawn-fertiliser-calculator",
+   "previous": "Lawn Fertiliser Calculator",
+   "current": "Lawn Fertilizer Calculator"
+  },
+  {
+   "slug": "liters-per-100km-to-mpg-calculator",
+   "previous": "L/100km to MPG Calculator",
+   "current": "L/100km to MPG and MPG to L/100km Calculator"
+  },
+  {
+   "slug": "liters-per-minute-to-gpm-calculator",
+   "previous": "LPM to GPM Calculator (Litres per Minute to US Gallons)",
+   "current": "LPM to GPM and GPM to LPM Calculator"
+  },
+  {
+   "slug": "liters-per-second-to-cfm-calculator",
+   "previous": "Litres per Second to CFM Calculator",
+   "current": "L/s to CFM and CFM to L/s Calculator"
+  },
+  {
+   "slug": "liters-per-second-to-cubic-meters-per-hour-calculator",
+   "previous": "Litres per Second to Cubic Metres per Hour Calculator",
+   "current": "Liters per Second ↔ Cubic Meters per Hour Calculator"
+  },
+  {
+   "slug": "liters-to-cubic-feet-calculator",
+   "previous": "Litres to Cubic Feet Calculator",
+   "current": "Cubic Feet to Liters and Liters to Cubic Feet Calculator"
+  },
+  {
+   "slug": "meters-per-second-to-feet-per-minute-calculator",
+   "previous": "Metres per Second to Feet per Minute Calculator",
+   "current": "Meters per Second to Feet per Minute Calculator (Both Ways)"
+  },
+  {
+   "slug": "meters-to-feet-calculator",
+   "previous": "Metres to Feet Calculator",
+   "current": "Meters to Feet and Feet to Meters Calculator"
+  },
+  {
+   "slug": "meters-to-yards-calculator",
+   "previous": "Metres to Yards Calculator",
+   "current": "Meters to Yards and Yards to Meters Calculator"
+  },
+  {
+   "slug": "millimeters-to-inches-calculator",
+   "previous": "Millimetres to Inches Calculator",
+   "current": "Millimeters to Inches and Inches to Millimeters Calculator"
+  },
+  {
+   "slug": "miter-angle-calculator",
+   "previous": "Miter Angle Calculator — Mitre Saw Corners, Frames and Crown",
+   "current": "Miter Angle Calculator — Miter Saw Corners, Frames and Crown"
+  },
+  {
+   "slug": "mm-to-inch-fraction-calculator",
+   "previous": "Millimetres to Inch Fraction Calculator",
+   "current": "mm to Inch Fraction and Inch Fraction to mm Calculator"
+  },
+  {
+   "slug": "mortar-tons-to-cubic-yards-calculator",
+   "previous": "Mortar Tons to Cubic Yards Calculator",
+   "current": "Mortar Tons to Cubic Yards Calculator (Both Ways)"
+  },
+  {
+   "slug": "mulch-cubic-yards-to-tons-calculator",
+   "previous": "Mulch Cubic Yards to Tons Calculator",
+   "current": "Mulch Cubic Yards to Tons and Tons to Cubic Yards Calculator"
+  },
+  {
+   "slug": "paint-coverage-over-dark-calculator",
+   "previous": "Paint Coverage Over Dark Colours Calculator",
+   "current": "Paint Coverage Over Dark Colors Calculator"
+  },
+  {
+   "slug": "pea-gravel-tons-to-cubic-yards-calculator",
+   "previous": "Pea Gravel Tons to Cubic Yards Calculator",
+   "current": "Pea Gravel Tons to Cubic Yards Calculator (Both Ways)"
+  },
+  {
+   "slug": "pool-chlorine-calculator",
+   "previous": "Pool Chlorine Dose Calculator",
+   "current": "Pool Chlorine Calculator (Liquid, Granules or Tablets)"
+  },
+  {
+   "slug": "pounds-per-foot-to-kilograms-per-meter-calculator",
+   "previous": "Pounds per Foot to Kilograms per Metre Calculator",
+   "current": "lb/ft to kg/m and kg/m to lb/ft Calculator"
+  },
+  {
+   "slug": "precast-kerb-calculator",
+   "previous": "Precast Kerb Calculator — Kerb Units, Bed and Haunch Concrete",
+   "current": "Precast Curb Calculator — Curb Units, Bed and Haunch Concrete"
+  },
+  {
+   "slug": "project-contingency-calculator",
+   "previous": "Project Contingency Calculator",
+   "current": "Project Contingency Calculator (Construction and Renovation)"
+  },
+  {
+   "slug": "property-tax-increase-calculator",
+   "previous": "Property Tax Increase Calculator",
+   "current": "Property Tax Increase Calculator (After a Home Improvement)"
+  },
+  {
+   "slug": "r-value-to-u-value-calculator",
+   "previous": "R-Value to U-Value Calculator",
+   "current": "U-Value to R-Value and R-Value to U-Value Calculator"
+  },
+  {
+   "slug": "rectangular-duct-surface-area-calculator",
+   "previous": "Duct Sheet Metal Surface Area Calculator (Rectangular and Round)",
+   "current": "Rectangular Duct Surface Area Calculator (and Round Duct)"
+  },
+  {
+   "slug": "recycled-aggregate-tons-to-cubic-yards-calculator",
+   "previous": "Recycled Aggregate Tons to Cubic Yards Calculator",
+   "current": "Recycled Aggregate Tons ↔ Cubic Yards Calculator"
+  },
+  {
+   "slug": "river-rock-tons-to-cubic-yards-calculator",
+   "previous": "River Rock Tons to Cubic Yards Calculator",
+   "current": "River Rock Tons to Cubic Yards Calculator (Both Ways)"
+  },
+  {
+   "slug": "road-salt-tons-to-cubic-yards-calculator",
+   "previous": "Road Salt Tons to Cubic Yards Calculator",
+   "current": "Road Salt Tons to Cubic Yards Calculator (Both Ways)"
+  },
+  {
+   "slug": "roof-pitch-to-degrees-calculator",
+   "previous": "Roof Pitch to Degrees Calculator",
+   "current": "Roof Pitch to Degrees and Degrees to Roof Pitch Calculator"
+  },
+  {
+   "slug": "rsi-to-r-value-calculator",
+   "previous": "RSI to R-Value Calculator",
+   "current": "RSI to R-Value and R-Value to RSI Calculator"
+  },
+  {
+   "slug": "sand-tons-to-cubic-yards-calculator",
+   "previous": "Sand Tons to Cubic Yards Calculator",
+   "current": "Sand Tons to Cubic Yards and Cubic Yards to Tons Calculator"
+  },
+  {
+   "slug": "screed-tons-to-cubic-yards-calculator",
+   "previous": "Floor Screed Tons to Cubic Yards Calculator",
+   "current": "Floor Screed Tons to Cubic Yards Calculator (Both Ways)"
+  },
+  {
+   "slug": "skip-and-dumpster-size-calculator",
+   "previous": "Skip & Dumpster Size Calculator",
+   "current": "Dumpster & Skip Size Calculator"
+  },
+  {
+   "slug": "slate-chippings-tons-to-cubic-yards-calculator",
+   "previous": "Slate Chippings Tons to Cubic Yards Calculator",
+   "current": "Slate Chippings Tons to Cubic Yards Calculator (Both Ways)"
+  },
+  {
+   "slug": "slope-degrees-to-percent-calculator",
+   "previous": "Slope Degrees to Percent Calculator",
+   "current": "Slope Degrees to Percent and Percent to Degrees Calculator"
+  },
+  {
+   "slug": "square-feet-to-acres-calculator",
+   "previous": "Square Feet to Acres Calculator",
+   "current": "Square Feet to Acres and Acres to Square Feet Calculator"
+  },
+  {
+   "slug": "square-feet-to-bricks-calculator",
+   "previous": "Square Feet to Bricks Calculator",
+   "current": "Square Feet to Bricks and Bricks to Square Feet Calculator"
+  },
+  {
+   "slug": "square-feet-to-drywall-sheets-calculator",
+   "previous": "Square Feet to Drywall Sheets Calculator",
+   "current": "Square Feet to Drywall Sheets Calculator (Both Ways)"
+  },
+  {
+   "slug": "square-feet-to-roofing-squares-calculator",
+   "previous": "Square Feet to Roofing Squares Calculator",
+   "current": "Square Feet to Roofing Squares Calculator (Both Ways)"
+  },
+  {
+   "slug": "square-feet-to-square-meters-calculator",
+   "previous": "Square Feet to Square Metres Calculator",
+   "current": "Square Feet to Square Meters Calculator (Both Ways)"
+  },
+  {
+   "slug": "square-feet-to-square-yards-calculator",
+   "previous": "Square Feet to Square Yards Calculator",
+   "current": "Square Feet to Square Yards Calculator (Both Ways)"
+  },
+  {
+   "slug": "square-meters-per-liter-to-square-feet-per-gallon-calculator",
+   "previous": "Paint Spread Rate m²/L to ft²/gal Calculator",
+   "current": "Paint m²/L to ft²/gal and ft²/gal to m²/L Calculator"
+  },
+  {
+   "slug": "square-meters-to-square-yards-calculator",
+   "previous": "Square Metres to Square Yards Calculator",
+   "current": "Square Meters to Square Yards Calculator (Both Ways)"
+  },
+  {
+   "slug": "square-millimeters-to-square-inches-calculator",
+   "previous": "Square Millimetres to Square Inches Calculator",
+   "current": "Square Millimeters to Square Inches Calculator (Both Ways)"
+  },
+  {
+   "slug": "stone-to-pounds-calculator",
+   "previous": "Stone to Pounds Calculator",
+   "current": "Stone to Pounds and Pounds to Stone Calculator"
+  },
+  {
+   "slug": "studs-to-linear-feet-16-oc-calculator",
+   "previous": "Studs to Linear Feet Calculator (16 in OC)",
+   "current": "Studs to Linear Feet Calculator (16 in OC, Both Ways)"
+  },
+  {
+   "slug": "tank-volume-calculator",
+   "previous": "Tank Volume Calculator (Litres and Gallons at Any Depth)",
+   "current": "Tank Volume Calculator (Liters and Gallons at Any Depth)"
+  },
+  {
+   "slug": "theater-sightline-riser-calculator",
+   "previous": "Theater/Auditorium Sightline Riser Height Calculator",
+   "current": "Theater Riser Height Calculator (Sightline C-Value Method)"
+  },
+  {
+   "slug": "tile-levelling-clip-calculator",
+   "previous": "Tile Levelling Clip and Wedge Calculator",
+   "current": "Tile Leveling Clip and Wedge Calculator"
+  },
+  {
+   "slug": "tonnes-to-tons-calculator",
+   "previous": "Metric Tonnes to Short Tons Calculator",
+   "current": "Metric Tons to Short Tons Calculator (Both Ways)"
+  },
+  {
+   "slug": "trim-nail-calculator",
+   "previous": "Trim and Finish Nail Calculator (Running Trim, Casing and Mitres, in Boxes)",
+   "current": "Trim and Finish Nail Calculator (Running Trim, Casing and Miters, in Boxes)"
+  },
+  {
+   "slug": "u-value-si-to-imperial-calculator",
+   "previous": "U-Value Metric to Imperial Converter (W/m²K to BTU/hr·ft²·°F)",
+   "current": "U-Value to U-Factor and U-Factor to U-Value Calculator"
+  },
+  {
+   "slug": "us-gallons-to-liters-calculator",
+   "previous": "US Gallons to Litres Calculator",
+   "current": "US Gallons to Liters and Liters to US Gallons Calculator"
+  },
+  {
+   "slug": "watts-to-amps-120v-calculator",
+   "previous": "Watts to Amps Calculator (120 V)",
+   "current": "Watts to Amps and Amps to Watts Calculator (120 V or 230 V)"
+  },
+  {
+   "slug": "wet-plaster-tons-to-cubic-yards-calculator",
+   "previous": "Wet Plaster Tons to Cubic Yards Calculator",
+   "current": "Wet Plaster Tons to Cubic Yards Calculator (Both Ways)"
+  },
+  {
+   "slug": "wood-floor-stain-calculator",
+   "previous": "Wood Floor Stain Calculator (Colour Stain or Colour Oil by Timber Species and Coats)",
+   "current": "Wood Floor Stain Calculator (Color Stain or Color Oil by Timber Species and Coats)"
+  },
+  {
+   "slug": "wood-pellets-tons-to-cubic-yards-calculator",
+   "previous": "Wood Pellets Tons to Cubic Yards Calculator",
+   "current": "Wood Pellets Tons to Cubic Yards Calculator (Both Ways)"
+  },
+  {
+   "slug": "working-days-finish-calculator",
+   "previous": "Working Days to Finish Calculator",
+   "current": "Working Days Calculator (Calendar Days and Finish Day)"
+  },
+  {
+   "slug": "workplace-exposure-twa-calculator",
+   "previous": "Workplace Exposure 8-Hour TWA Calculator (Dust, Fume, Vapour)",
+   "current": "Workplace Exposure 8-Hour TWA Calculator (Dust, Fumes, Vapors)"
+  },
+  {
+   "slug": "worst-case-depressurisation-calculator",
+   "previous": "Worst-Case Envelope Depressurisation Calculator",
+   "current": "Worst-Case Envelope Depressurization Calculator"
+  }
+ ],
+ "calculator_version_changes": [
+  {
+   "slug": "asphalt-sealcoat-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "deck-stain-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "eifs-insulation-thickness-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "exterior-paint-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "floor-tile-calculator",
+   "previous": "1.0.2",
+   "current": "1.0.3"
+  },
+  {
+   "slug": "line-striping-paint-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "paint-primer-calculator",
+   "previous": "1.1.1",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "paver-sealer-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "r-value-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "tile-layout-calculator",
+   "previous": "1.1.2",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "wood-fence-stain-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  }
+ ],
+ "calculator_description_changes": 182,
+ "input_label_changes": [
+  {
+   "slug": "bathroom-remodel-cost-calculator",
+   "input": "fixtureRate",
+   "previous": "Rate per fixture (supplied and fitted)",
+   "current": "Rate per fixture (installed)"
+  },
+  {
+   "slug": "bathroom-remodel-cost-calculator",
+   "input": "tilingRate",
+   "previous": "Tiling rate (supplied and fitted)",
+   "current": "Tiling rate (installed)"
+  },
+  {
+   "slug": "bathroom-remodel-cost-calculator",
+   "input": "waterproofedArea",
+   "previous": "Waterproofed (tanked) area",
+   "current": "Waterproofed area"
+  },
+  {
+   "slug": "bathroom-remodel-cost-calculator",
+   "input": "ventilationAllowance",
+   "previous": "Extract ventilation",
+   "current": "Exhaust ventilation"
+  },
+  {
+   "slug": "bathroom-remodel-cost-calculator",
+   "input": "otherAllowance",
+   "previous": "Electrics, decorating, sundries",
+   "current": "Electrical, painting, sundries"
+  },
+  {
+   "slug": "bifurcated-stair-calculator",
+   "input": "going",
+   "previous": "Going (nosing to nosing)",
+   "current": "Tread run (going, nosing to nosing)"
+  },
+  {
+   "slug": "bonding-agent-calculator",
+   "input": "coverage",
+   "previous": "Coverage per Litre (from the data sheet)",
+   "current": "Coverage per Liter (from the data sheet)"
+  },
+  {
+   "slug": "cavity-barrier-crossing-count-calculator",
+   "input": "railCentres",
+   "previous": "Carrier Rail Centres",
+   "current": "Carrier Rail Centers"
+  },
+  {
+   "slug": "cavity-fill-volume-calculator",
+   "input": "holeSpacing",
+   "previous": "Hole Centres Along a Row (stud spacing if framed)",
+   "current": "Hole Centers Along a Row (stud spacing if framed)"
+  },
+  {
+   "slug": "cavity-membrane-plug-calculator",
+   "input": "plugsPerM2",
+   "previous": "Plugs per Square Metre",
+   "current": "Plugs per Square Meter"
+  },
+  {
+   "slug": "concrete-steps-volume-calculator",
+   "input": "going",
+   "previous": "Going (tread depth)",
+   "current": "Tread depth (going)"
+  },
+  {
+   "slug": "crown-molding-calculator",
+   "input": "wastePercent",
+   "previous": "Mitre Waste (%)",
+   "current": "Miter Waste (%)"
+  },
+  {
+   "slug": "deck-board-calculator",
+   "input": "joistSpacing",
+   "previous": "Joist spacing (centres)",
+   "current": "Joist spacing (centers)"
+  },
+  {
+   "slug": "deck-cost-calculator",
+   "input": "areaRate",
+   "previous": "Surface rate (materials + labour)",
+   "current": "Surface rate (materials + labor)"
+  },
+  {
+   "slug": "door-window-casing-calculator",
+   "input": "wastePercent",
+   "previous": "Mitre Waste (%)",
+   "current": "Miter Waste (%)"
+  },
+  {
+   "slug": "dpc-injection-cream-calculator",
+   "input": "holeCentres",
+   "previous": "Hole Centres",
+   "current": "Hole Centers"
+  },
+  {
+   "slug": "fire-extinguisher-count-calculator",
+   "input": "floorArea",
+   "previous": "Floor area per storey",
+   "current": "Floor area per story"
+  },
+  {
+   "slug": "fire-extinguisher-count-calculator",
+   "input": "minimumPerFloor",
+   "previous": "Minimum per storey",
+   "current": "Minimum per story"
+  },
+  {
+   "slug": "floor-joist-quantity-calculator",
+   "input": "spacing",
+   "previous": "Joist Spacing (on centre)",
+   "current": "Joist Spacing (on center)"
+  },
+  {
+   "slug": "form-release-agent-calculator",
+   "input": "coverage",
+   "previous": "Coverage per Litre (from the data sheet)",
+   "current": "Coverage per Liter (from the data sheet)"
+  },
+  {
+   "slug": "grout-sealer-calculator",
+   "input": "coverage",
+   "previous": "Coverage per Litre of Tiled Area",
+   "current": "Coverage per Liter of Tiled Area"
+  },
+  {
+   "slug": "haul-cycle-time-calculator",
+   "input": "dumpTime",
+   "previous": "Dump and manoeuvre time (min)",
+   "current": "Dump and maneuver time (min)"
+  },
+  {
+   "slug": "heated-screed-volume-calculator",
+   "input": "tubeCentres",
+   "previous": "Tube Centres",
+   "current": "Tube Centers"
+  },
+  {
+   "slug": "heating-system-inhibitor-calculator",
+   "input": "litresPerMetre",
+   "previous": "Water per Metre of Pipe (litres)",
+   "current": "Water per Meter of Pipe (liters)"
+  },
+  {
+   "slug": "hip-valley-rafter-cutlist-calculator",
+   "input": "jackSpacing",
+   "previous": "Jack Rafter Spacing (on centre)",
+   "current": "Jack Rafter Spacing (on center)"
+  },
+  {
+   "slug": "home-extension-cost-calculator",
+   "input": "makingGood",
+   "previous": "Making good the existing house",
+   "current": "Patching and finishing the existing house"
+  },
+  {
+   "slug": "housed-stringer-calculator",
+   "input": "going",
+   "previous": "Going (nosing to nosing)",
+   "current": "Tread run (going, nosing to nosing)"
+  },
+  {
+   "slug": "kitchen-remodel-cost-calculator",
+   "input": "worktopRate",
+   "previous": "Worktop rate (supplied and fitted)",
+   "current": "Worktop rate (installed)"
+  },
+  {
+   "slug": "landing-stair-calculator",
+   "input": "going",
+   "previous": "Going (tread depth, nosing to nosing)",
+   "current": "Tread depth (going, nosing to nosing)"
+  },
+  {
+   "slug": "lumen-method-lighting-calculator",
+   "input": "utilisationFactor",
+   "previous": "Utilisation Factor (UF)",
+   "current": "Utilization Factor (UF)"
+  },
+  {
+   "slug": "membrane-adhesive-primer-calculator",
+   "input": "coverage",
+   "previous": "Coverage per Litre (from the data sheet)",
+   "current": "Coverage per Liter (from the data sheet)"
+  },
+  {
+   "slug": "modified-plasticity-index-calculator",
+   "input": "plasticityIndex",
+   "previous": "Plasticity Index Ip, per cent",
+   "current": "Plasticity Index Ip, percent"
+  },
+  {
+   "slug": "modified-plasticity-index-calculator",
+   "input": "passing425",
+   "previous": "Share Passing the 425 µm Sieve, per cent",
+   "current": "Share Passing the 425 µm Sieve, percent"
+  },
+  {
+   "slug": "modified-plasticity-index-calculator",
+   "input": "finesPercent",
+   "previous": "Fine Particles Below 60 µm, per cent",
+   "current": "Fine Particles Below 60 µm, percent"
+  },
+  {
+   "slug": "pile-group-block-failure-calculator",
+   "input": "spacing",
+   "previous": "Centre-to-Centre Spacing",
+   "current": "Center-to-Center Spacing"
+  },
+  {
+   "slug": "plant-spacing-calculator",
+   "input": "plantCentres",
+   "previous": "Distance Between Plants, Centre to Centre",
+   "current": "Distance Between Plants, Center to Center"
+  },
+  {
+   "slug": "pool-fence-panel-calculator",
+   "input": "panelCentres",
+   "previous": "Post Centres for a Panel",
+   "current": "Post Centers for a Panel"
+  },
+  {
+   "slug": "pool-fence-panel-calculator",
+   "input": "gateCentres",
+   "previous": "Post Centres for a Gate",
+   "current": "Post Centers for a Gate"
+  },
+  {
+   "slug": "precast-kerb-calculator",
+   "input": "runLength",
+   "previous": "Length of the Kerb Run",
+   "current": "Length of the Curb Run"
+  },
+  {
+   "slug": "precast-kerb-calculator",
+   "input": "unitLength",
+   "previous": "Length of One Kerb Unit",
+   "current": "Length of One Curb Unit"
+  },
+  {
+   "slug": "precast-kerb-calculator",
+   "input": "haunchHeight",
+   "previous": "Haunch Height Behind the Kerb",
+   "current": "Haunch Height Behind the Curb"
+  },
+  {
+   "slug": "preliminaries-cost-calculator",
+   "input": "programmeWeeks",
+   "previous": "Programme Duration",
+   "current": "Schedule Duration"
+  },
+  {
+   "slug": "radiator-output-delta-t-calculator",
+   "input": "ratingBasis",
+   "previous": "What the Catalogue Rating Is Quoted At",
+   "current": "What the Catalog Rating Is Quoted At"
+  },
+  {
+   "slug": "radiator-output-delta-t-calculator",
+   "input": "customRatingDeltaT",
+   "previous": "Excess Temperature the Catalogue Rating Uses",
+   "current": "Excess Temperature the Catalog Rating Uses"
+  },
+  {
+   "slug": "rafter-quantity-calculator",
+   "input": "spacing",
+   "previous": "Rafter Spacing (on centre)",
+   "current": "Rafter Spacing (on center)"
+  },
+  {
+   "slug": "reinforced-wall-internal-sliding-calculator",
+   "input": "baseFrictionCoefficient",
+   "previous": "Friction Coefficient at the Levelling Pad",
+   "current": "Friction Coefficient at the Leveling Pad"
+  },
+  {
+   "slug": "retaining-wall-block-calculator",
+   "input": "padWidth",
+   "previous": "Levelling Pad Width",
+   "current": "Leveling Pad Width"
+  },
+  {
+   "slug": "retaining-wall-block-calculator",
+   "input": "padCourse",
+   "previous": "Levelling Pad Depth",
+   "current": "Leveling Pad Depth"
+  },
+  {
+   "slug": "skylight-rough-opening-calculator",
+   "input": "rafterSpacing",
+   "previous": "Rafter Spacing, On Centres",
+   "current": "Rafter Spacing, On Centers"
+  },
+  {
+   "slug": "sleeper-retaining-wall-calculator",
+   "input": "postSpacing",
+   "previous": "Post Centres",
+   "current": "Post Centers"
+  },
+  {
+   "slug": "sling-leg-tension-calculator",
+   "input": "cgOffset",
+   "previous": "Centre-of-Gravity Offset (% of the distance between lift points)",
+   "current": "Center-of-Gravity Offset (% of the distance between lift points)"
+  },
+  {
+   "slug": "soil-phase-relationships-calculator",
+   "input": "waterContent",
+   "previous": "Water Content (w), per cent",
+   "current": "Water Content (w), percent"
+  },
+  {
+   "slug": "stair-stringer-calculator",
+   "input": "layoutMode",
+   "previous": "What sets the going",
+   "current": "What sets the run"
+  },
+  {
+   "slug": "stair-stringer-calculator",
+   "input": "actualTreadDepth",
+   "previous": "Going (tread run)",
+   "current": "Tread run"
+  },
+  {
+   "slug": "steel-concrete-l-u-stair-calculator",
+   "input": "going",
+   "previous": "Going (nosing to nosing)",
+   "current": "Tread run (going, nosing to nosing)"
+  },
+  {
+   "slug": "stumps-and-bearers-calculator",
+   "input": "bearerSpacing",
+   "previous": "Bearer Spacing (Centres)",
+   "current": "Bearer Spacing (Centers)"
+  },
+  {
+   "slug": "theater-sightline-riser-calculator",
+   "input": "clearanceValue",
+   "previous": "Sightline Clearance Value C (Typically 60-150mm)",
+   "current": "Sightline Clearance Value C"
+  },
+  {
+   "slug": "timber-cross-grain-shrinkage-calculator",
+   "input": "moistureAtFixing",
+   "previous": "Moisture Content at Fixing, per cent",
+   "current": "Moisture Content at Fixing, percent"
+  },
+  {
+   "slug": "timber-cross-grain-shrinkage-calculator",
+   "input": "serviceMoisture",
+   "previous": "Equilibrium Moisture Content in Service, per cent",
+   "current": "Equilibrium Moisture Content in Service, percent"
+  },
+  {
+   "slug": "trim-nail-calculator",
+   "input": "fixingSpacing",
+   "previous": "Fixing Spacing (stud centres)",
+   "current": "Fixing Spacing (stud centers)"
+  },
+  {
+   "slug": "trim-nail-calculator",
+   "input": "joints",
+   "previous": "Mitres, Returns and Scarf Joints",
+   "current": "Miters, Returns and Scarf Joints"
+  },
+  {
+   "slug": "under-slab-seam-tape-calculator",
+   "input": "sheetWidth",
+   "previous": "Vapour barrier sheet width",
+   "current": "Vapor barrier sheet width"
+  },
+  {
+   "slug": "wall-plates-headers-calculator",
+   "input": "studSpacing",
+   "previous": "Stud Spacing (on centre)",
+   "current": "Stud Spacing (on center)"
+  },
+  {
+   "slug": "winder-stair-calculator",
+   "input": "stairWidth",
+   "previous": "Stair width (newel centre line to the wall)",
+   "current": "Stair width (newel center line to the wall)"
+  },
+  {
+   "slug": "wood-floor-stain-calculator",
+   "input": "floorArea",
+   "previous": "Floor Area to Colour",
+   "current": "Floor Area to Color"
+  },
+  {
+   "slug": "worst-case-depressurisation-calculator",
+   "input": "permittedLimit",
+   "previous": "Permitted Depressurisation Limit (Pa)",
+   "current": "Permitted Depressurization Limit (Pa)"
+  }
+ ],
+ "input_default_changes": [
+  {
+   "slug": "eifs-insulation-thickness-calculator",
+   "input": "rValuePerInch",
+   "previous": "4.5",
+   "current": "3.6",
+   "base_unit": null
+  },
+  {
+   "slug": "floor-tile-calculator",
+   "input": "area",
+   "previous": "12",
+   "current": "10",
+   "base_unit": "m²"
+  }
+ ],
+ "inputs_added_on_kept_pages": [
+  "area-to-radius-calculator.direction",
+  "area-to-radius-calculator.radius",
+  "bar-to-psi-calculator.direction",
+  "bar-to-psi-calculator.psi",
+  "board-feet-to-cubic-feet-calculator.cubicFeet",
+  "board-feet-to-cubic-feet-calculator.direction",
+  "celsius-to-fahrenheit-calculator.direction",
+  "celsius-to-fahrenheit-calculator.fahrenheit",
+  "centimeters-to-inches-calculator.direction",
+  "centimeters-to-inches-calculator.inches",
+  "centimeters-to-millimeters-calculator.direction",
+  "centimeters-to-millimeters-calculator.millimeters",
+  "cfm-to-cubic-meters-per-hour-calculator.cubicMetresPerHour",
+  "cfm-to-cubic-meters-per-hour-calculator.direction",
+  "concrete-mpa-to-psi-calculator.direction",
+  "concrete-mpa-to-psi-calculator.psi",
+  "cubic-feet-to-cubic-yards-calculator.cubicYards",
+  "cubic-feet-to-cubic-yards-calculator.direction",
+  "cubic-meters-to-cubic-feet-calculator.cubicFeet",
+  "cubic-meters-to-cubic-feet-calculator.direction",
+  "cubic-meters-to-cubic-yards-calculator.cubicYards",
+  "cubic-meters-to-cubic-yards-calculator.direction",
+  "cubic-yards-to-concrete-bags-calculator.bags",
+  "cubic-yards-to-concrete-bags-calculator.direction",
+  "feet-of-head-to-psi-calculator.direction",
+  "feet-of-head-to-psi-calculator.pressurePsi",
+  "foot-candles-to-lux-calculator.direction",
+  "foot-candles-to-lux-calculator.lux",
+  "gravel-tons-to-cubic-yards-calculator.cubicYards",
+  "gravel-tons-to-cubic-yards-calculator.direction",
+  "hectares-to-acres-calculator.acres",
+  "hectares-to-acres-calculator.direction",
+  "imperial-gallons-to-liters-calculator.direction",
+  "imperial-gallons-to-liters-calculator.liters",
+  "inches-to-feet-calculator.direction",
+  "inches-to-feet-calculator.feet",
+  "kilograms-per-cubic-meter-to-pcf-calculator.direction",
+  "kilograms-per-cubic-meter-to-pcf-calculator.unitWeightPcf",
+  "kilograms-per-square-meter-to-pounds-per-square-foot-calculator.areaWeightPsf",
+  "kilograms-per-square-meter-to-pounds-per-square-foot-calculator.direction",
+  "kilograms-to-pounds-calculator.direction",
+  "kilograms-to-pounds-calculator.pounds",
+  "kilometers-to-miles-calculator.direction",
+  "kilometers-to-miles-calculator.miles",
+  "kn-to-kips-calculator.direction",
+  "kn-to-kips-calculator.kips",
+  "kn-to-pounds-force-calculator.direction",
+  "kn-to-pounds-force-calculator.poundsForce",
+  "kpa-to-psf-calculator.direction",
+  "kpa-to-psf-calculator.poundsPerSquareFoot",
+  "kva-to-kw-calculator.direction",
+  "kva-to-kw-calculator.kw",
+  "kw-to-btu-calculator.btuPerHour",
+  "kw-to-btu-calculator.direction",
+  "kwh-to-running-cost-calculator.cost",
+  "kwh-to-running-cost-calculator.direction",
+  "kwh-to-therms-calculator.direction",
+  "kwh-to-therms-calculator.therms",
+  "liters-per-100km-to-mpg-calculator.direction",
+  "liters-per-100km-to-mpg-calculator.mpg",
+  "liters-per-minute-to-gpm-calculator.direction",
+  "liters-per-minute-to-gpm-calculator.gpm",
+  "liters-per-second-to-cfm-calculator.cfm",
+  "liters-per-second-to-cfm-calculator.direction",
+  "liters-per-second-to-cubic-meters-per-hour-calculator.cubicMetersPerHour",
+  "liters-per-second-to-cubic-meters-per-hour-calculator.direction",
+  "liters-to-cubic-feet-calculator.cubicFeet",
+  "liters-to-cubic-feet-calculator.direction",
+  "material-weight-calculator.direction",
+  "material-weight-calculator.weight",
+  "meters-per-second-to-feet-per-minute-calculator.direction",
+  "meters-per-second-to-feet-per-minute-calculator.feetPerMinute",
+  "meters-to-feet-calculator.direction",
+  "meters-to-feet-calculator.feet",
+  "meters-to-yards-calculator.direction",
+  "meters-to-yards-calculator.yards",
+  "millimeters-to-inches-calculator.direction",
+  "millimeters-to-inches-calculator.inches",
+  "mm-to-inch-fraction-calculator.direction",
+  "mm-to-inch-fraction-calculator.inches",
+  "mortar-tons-to-cubic-yards-calculator.cubicYards",
+  "mortar-tons-to-cubic-yards-calculator.direction",
+  "mulch-cubic-yards-to-tons-calculator.direction",
+  "mulch-cubic-yards-to-tons-calculator.tons",
+  "pea-gravel-tons-to-cubic-yards-calculator.cubicYards",
+  "pea-gravel-tons-to-cubic-yards-calculator.direction",
+  "pounds-per-foot-to-kilograms-per-meter-calculator.direction",
+  "pounds-per-foot-to-kilograms-per-meter-calculator.kilogramsPerMetre",
+  "r-value-to-u-value-calculator.direction",
+  "r-value-to-u-value-calculator.uValue",
+  "recycled-aggregate-tons-to-cubic-yards-calculator.cubicYards",
+  "recycled-aggregate-tons-to-cubic-yards-calculator.direction",
+  "river-rock-tons-to-cubic-yards-calculator.cubicYards",
+  "river-rock-tons-to-cubic-yards-calculator.direction",
+  "road-salt-tons-to-cubic-yards-calculator.cubicYards",
+  "road-salt-tons-to-cubic-yards-calculator.direction",
+  "roof-pitch-to-degrees-calculator.degrees",
+  "roof-pitch-to-degrees-calculator.direction",
+  "rsi-to-r-value-calculator.direction",
+  "rsi-to-r-value-calculator.rValue",
+  "sand-tons-to-cubic-yards-calculator.cubicYards",
+  "sand-tons-to-cubic-yards-calculator.direction",
+  "screed-tons-to-cubic-yards-calculator.cubicYards",
+  "screed-tons-to-cubic-yards-calculator.direction",
+  "slate-chippings-tons-to-cubic-yards-calculator.cubicYards",
+  "slate-chippings-tons-to-cubic-yards-calculator.direction",
+  "slope-degrees-to-percent-calculator.direction",
+  "slope-degrees-to-percent-calculator.percent",
+  "square-feet-to-acres-calculator.acres",
+  "square-feet-to-acres-calculator.direction",
+  "square-feet-to-bricks-calculator.bricks",
+  "square-feet-to-bricks-calculator.direction",
+  "square-feet-to-drywall-sheets-calculator.direction",
+  "square-feet-to-drywall-sheets-calculator.sheets",
+  "square-feet-to-roofing-squares-calculator.direction",
+  "square-feet-to-roofing-squares-calculator.squares",
+  "square-feet-to-square-meters-calculator.direction",
+  "square-feet-to-square-meters-calculator.squareMetres",
+  "square-feet-to-square-yards-calculator.direction",
+  "square-feet-to-square-yards-calculator.squareYards",
+  "square-meters-per-liter-to-square-feet-per-gallon-calculator.direction",
+  "square-meters-per-liter-to-square-feet-per-gallon-calculator.usCoverage",
+  "square-meters-to-square-yards-calculator.direction",
+  "square-meters-to-square-yards-calculator.squareYards",
+  "square-millimeters-to-square-inches-calculator.direction",
+  "square-millimeters-to-square-inches-calculator.squareInches",
+  "stone-to-pounds-calculator.direction",
+  "stone-to-pounds-calculator.pounds",
+  "studs-to-linear-feet-16-oc-calculator.direction",
+  "studs-to-linear-feet-16-oc-calculator.linearFeet",
+  "tonnes-to-tons-calculator.direction",
+  "tonnes-to-tons-calculator.shortTons",
+  "u-value-si-to-imperial-calculator.direction",
+  "u-value-si-to-imperial-calculator.uValueImperial",
+  "us-gallons-to-liters-calculator.direction",
+  "us-gallons-to-liters-calculator.litres",
+  "watts-to-amps-120v-calculator.amps",
+  "watts-to-amps-120v-calculator.direction",
+  "watts-to-amps-120v-calculator.voltage",
+  "wet-plaster-tons-to-cubic-yards-calculator.cubicYards",
+  "wet-plaster-tons-to-cubic-yards-calculator.direction",
+  "wood-pellets-tons-to-cubic-yards-calculator.cubicYards",
+  "wood-pellets-tons-to-cubic-yards-calculator.direction"
+ ],
+ "inputs_dropped_on_kept_pages": [],
+ "cqb": {
+  "previous_edition": "fb7b9e8613f1",
+  "current_edition": "fe6900c8ced8",
+  "previous_items": 3589,
+  "current_items": 3521,
+  "removed": 235,
+  "added": 167,
+  "removed_from_retired_pages": 235,
+  "added_on_kept_pages": 165,
+  "items_with_task_label_changed": 245,
+  "task_label_changes": [
+   {
+    "previous": "Smallest aluminium (aluminum) size with no more resistance, in kcmil or mm²",
+    "current": "Smallest aluminum size with no more resistance, in kcmil or mm²",
+    "items": 35
+   },
+   {
+    "previous": "Estimated concrete needed",
+    "current": "Concrete needed",
+    "items": 23
+   },
+   {
+    "previous": "Estimated rebar needed",
+    "current": "Rebar needed",
+    "items": 20
+   },
+   {
+    "previous": "Estimated drywall needed",
+    "current": "Drywall sheets needed",
+    "items": 11
+   },
+   {
+    "previous": "Length of the programme",
+    "current": "Length of the schedule",
+    "items": 10
+   },
+   {
+    "previous": "Estimated brick needed",
+    "current": "Bricks needed",
+    "items": 8
+   },
+   {
+    "previous": "Mitre setting on the saw",
+    "current": "Miter setting on the saw",
+    "items": 8
+   },
+   {
+    "previous": "Estimated gravel driveway needed",
+    "current": "Gravel needed",
+    "items": 7
+   },
+   {
+    "previous": "Estimated deck board needed",
+    "current": "Deck boards needed",
+    "items": 7
+   },
+   {
+    "previous": "Estimated wallpaper needed",
+    "current": "Wallpaper rolls needed",
+    "items": 7
+   },
+   {
+    "previous": "Estimated paint needed",
+    "current": "Paint needed",
+    "items": 6
+   },
+   {
+    "previous": "Catalogue rating to buy",
+    "current": "Catalog rating to buy",
+    "items": 5
+   },
+   {
+    "previous": "Estimated retaining wall block needed",
+    "current": "Wall blocks needed",
+    "items": 4
+   },
+   {
+    "previous": "Estimated baseboard & trim needed",
+    "current": "Baseboard and trim needed",
+    "items": 4
+   },
+   {
+    "previous": "Estimated fence needed",
+    "current": "Fence posts needed",
+    "items": 4
+   },
+   {
+    "previous": "Estimated drop ceiling tile needed",
+    "current": "Ceiling tiles needed",
+    "items": 4
+   },
+   {
+    "previous": "Estimated flooring needed",
+    "current": "Flooring needed",
+    "items": 4
+   },
+   {
+    "previous": "Cans of floor stain or colour oil",
+    "current": "Cans of floor stain or color oil",
+    "items": 4
+   },
+   {
+    "previous": "Chart utilisation",
+    "current": "Chart utilization",
+    "items": 3
+   },
+   {
+    "previous": "Estimated insulation batt needed",
+    "current": "Insulation batts needed",
+    "items": 3
+   },
+   {
+    "previous": "Levelling clips needed",
+    "current": "Leveling clips needed",
+    "items": 3
+   },
+   {
+    "previous": "Estimated paver needed",
+    "current": "Pavers needed",
+    "items": 3
+   },
+   {
+    "previous": "Estimated roofing shingle needed",
+    "current": "Shingles needed",
+    "items": 3
+   },
+   {
+    "previous": "Stabiliser to add",
+    "current": "Stabilizer to add",
+    "items": 3
+   },
+   {
+    "previous": "Recommended camber",
+    "current": "Camber at the multiplier entered (manufacturer rule of thumb)",
+    "items": 2
+   },
+   {
+    "previous": "Estimated drain field area needed",
+    "current": "Drain field area needed",
+    "items": 2
+   },
+   {
+    "previous": "Estimated plywood and osb sheet (subfloor, wall and roof) needed",
+    "current": "Sheets needed",
+    "items": 2
+   },
+   {
+    "previous": "Estimated asphalt driveway needed",
+    "current": "Asphalt needed",
+    "items": 2
+   },
+   {
+    "previous": "Estimated paver base & sand needed",
+    "current": "Base gravel needed",
+    "items": 2
+   },
+   {
+    "previous": "Worst-case envelope depressurisation",
+    "current": "Worst-case envelope depressurization",
+    "items": 2
+   },
+   {
+    "previous": "Safe pipe withdrawal available",
+    "current": "Pipe withdrawal left above the embedment minimum",
+    "items": 2
+   },
+   {
+    "previous": "Kerb units to order",
+    "current": "Curb units to order",
+    "items": 2
+   },
+   {
+    "previous": "Estimated siding needed",
+    "current": "Siding needed",
+    "items": 2
+   },
+   {
+    "previous": "Required service amperage",
+    "current": "Connected-load current before code factors",
+    "items": 2
+   },
+   {
+    "previous": "Estimated stucco needed",
+    "current": "Stucco needed",
+    "items": 2
+   },
+   {
+    "previous": "Estimated chain link fence needed",
+    "current": "Line posts needed",
+    "items": 2
+   },
+   {
+    "previous": "Recommended camber",
+    "current": "Camber at the chosen share of dead-load deflection",
+    "items": 2
+   },
+   {
+    "previous": "Estimated tile & grout needed",
+    "current": "Tiles needed",
+    "items": 2
+   },
+   {
+    "previous": "Estimated topsoil needed",
+    "current": "Topsoil needed",
+    "items": 2
+   },
+   {
+    "previous": "Recommended footing volume",
+    "current": "Footing concrete volume at the width ratio entered",
+    "items": 2
+   },
+   {
+    "previous": "Estimated sod needed",
+    "current": "Sod needed",
+    "items": 2
+   },
+   {
+    "previous": "Estimated mulch & gravel needed",
+    "current": "Mulch or gravel needed",
+    "items": 2
+   },
+   {
+    "previous": "Required scupper opening area",
+    "current": "Scupper opening area at the sizing factor entered",
+    "items": 2
+   },
+   {
+    "previous": "Estimated makeup water needed",
+    "current": "Makeup water needed",
+    "items": 2
+   },
+   {
+    "previous": "Estimated firewood cord needed",
+    "current": "Firewood in cords",
+    "items": 2
+   },
+   {
+    "previous": "Recommended footing side length",
+    "current": "Footing side from bearing pressure alone (preliminary)",
+    "items": 2
+   },
+   {
+    "previous": "Minimum slab thickness",
+    "current": "ACI 318 minimum thickness without a deflection check",
+    "items": 2
+   },
+   {
+    "previous": "Estimated countertop area needed",
+    "current": "Countertop area",
+    "items": 2
+   },
+   {
+    "previous": "Mass per metre",
+    "current": "Mass per meter",
+    "items": 2
+   },
+   {
+    "previous": "Estimated grass seed needed",
+    "current": "Grass seed needed",
+    "items": 2
+   },
+   {
+    "previous": "Estimated concrete driveway needed",
+    "current": "Concrete needed",
+    "items": 2
+   },
+   {
+    "previous": "Estimated pipe volume needed",
+    "current": "Water the pipe holds",
+    "items": 2
+   }
+  ],
+  "items_with_prompt_changed": 722,
+  "items_with_canonical_answer_changed": [
+   {
+    "id": "eifs-insulation-thickness-calculator/1",
+    "previous": {
+     "value": 3.33,
+     "unit": "in",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 4.17,
+     "unit": "in",
+     "toleranceDecimalPlaces": 2
+    }
+   },
+   {
+    "id": "eifs-insulation-thickness-calculator/2",
+    "previous": {
+     "value": 4,
+     "unit": "in",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 3.33,
+     "unit": "in",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "tile-layout-calculator/4",
+    "previous": {
+     "value": 243,
+     "unit": "tiles",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 237,
+     "unit": "tiles",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "tile-layout-calculator/5",
+    "previous": {
+     "value": 243,
+     "unit": "tiles",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 250,
+     "unit": "tiles",
+     "toleranceDecimalPlaces": 0
+    }
+   }
+  ],
+  "answer_unit_changes": [
+   {
+    "system": "metric",
+    "previous": "tonnes",
+    "current": "metric tons",
+    "items": 11
+   }
+  ]
+ }
+}

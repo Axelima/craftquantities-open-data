@@ -1,17 +1,28 @@
-read back data/calculators.parquet: 1257 rows, 16 columns
-read back data/calculator_inputs.parquet: 5018 rows, 16 columns
-read back data/test_vectors.parquet: 3820 rows, 14 columns
-read back data/formulas.parquet: 28 rows, 13 columns
-read back data/units.parquet: 137 rows, 8 columns
-read back data/reference_tables.parquet: 50 rows, 10 columns
-read back data/reference_rows.parquet: 1773 rows, 9 columns
-read back data/reference_cells.parquet: 16920 rows, 14 columns
-read back data/glossary.parquet: 153 rows, 10 columns
-read back data/standards_codes.parquet: 22 rows, 8 columns
-read back data/standards_bodies.parquet: 18 rows, 4 columns
-read back data/standards_citations.parquet: 123 rows, 6 columns
-read back data/corrections.parquet: 31 rows, 10 columns
-read back data/bench.parquet: 3820 rows, 15 columns
-test vectors vs validation.json: 3820 compared
-api count checks: all match
-PROBLEMS: none
+parsed 31 JSON/JSONL files
+read back data/calculators.parquet: 1134 rows, 16 columns, identical to its JSONL
+read back data/calculator_inputs.parquet: 5603 rows, 16 columns, identical to its JSONL
+read back data/test_vectors.parquet: 4192 rows, 14 columns, identical to its JSONL
+read back data/formulas.parquet: 28 rows, 13 columns, identical to its JSONL
+read back data/units.parquet: 163 rows, 8 columns, identical to its JSONL
+read back data/reference_tables.parquet: 50 rows, 10 columns, identical to its JSONL
+read back data/reference_rows.parquet: 1773 rows, 9 columns, identical to its JSONL
+read back data/reference_cells.parquet: 16920 rows, 14 columns, identical to its JSONL
+read back data/glossary.parquet: 153 rows, 10 columns, identical to its JSONL
+read back data/standards_codes.parquet: 22 rows, 8 columns, identical to its JSONL
+read back data/standards_bodies.parquet: 18 rows, 4 columns, identical to its JSONL
+read back data/standards_citations.parquet: 89 rows, 6 columns, identical to its JSONL
+read back data/corrections.parquet: 141 rows, 10 columns, identical to its JSONL
+read back data/bench.parquet: 4192 rows, 15 columns, identical to its JSONL
+read back data/retired_aliases.parquet: 111 rows, 20 columns, identical to its JSONL
+read back data/vector_changes.parquet: 788 rows, 12 columns, identical to its JSONL
+test vectors vs validation.json: 4192 compared
+api count checks: 24, all match
+reference rows with a source: 1773/1773 (by kind {'standard': 1271, 'published': 70, 'trade-practice': 28, 'arithmetic': 385, 'manufacturer': 19}); AISC-derived rows 108, each attributed
+labour: excluded tables ['production-rates'] absent (68 rows left out); labour-hour answers in vectors/bench 0, in CQB 0, labour-hour reference columns 0
+retired aliases: 111, each kept slug present, each retired slug absent, 301 + engine resolution (kept page with presets, or the retired calculator itself) hold
+CQB edition 5fb0ddc35af5 (current): 3977 items, SHA-256 checked
+CQB edition b63c6e3dd735 (superseded): 3520 items, SHA-256 checked
+CQB edition b760c44728bc (superseded): 3519 items, SHA-256 checked
+CQB edition fe6900c8ced8 (superseded): 3521 items, SHA-256 checked
+CQB edition fb7b9e8613f1 (superseded): 3589 items, SHA-256 checked
+PROBLEMS: ['retired alias running-cost-to-kwh-calculator -> kwh-to-running-cost-calculator does not hold']

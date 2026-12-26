@@ -1,10 +1,37 @@
 {
   "name": "Craft Quantities open data",
+  "withdrawn_calculators": [
+    "blast-glazing-rating-checker",
+    "home-equity-loan-calculator",
+    "home-improvement-loan-payment-calculator",
+    "loan-to-value-and-deposit-calculator",
+    "mortgage-affordability-calculator",
+    "ontario-land-transfer-tax-calculator",
+    "property-tax-increase-calculator",
+    "refinance-break-even-calculator",
+    "rent-vs-buy-calculator",
+    "uk-commercial-stamp-duty-calculator",
+    "uk-stamp-duty-calculator"
+  ],
+  "aliases_dropped": [
+    {
+      "retired_slug": "mortgage-payment-calculator",
+      "kept_slug": "home-improvement-loan-payment-calculator"
+    }
+  ],
+  "alias_preset_mismatch": [
+    "running-cost-to-kwh-calculator"
+  ],
   "benchmark": "CraftQuantities-Bench",
-  "version": "1.9.0",
-  "date": "2026-11-30",
-  "engine_version": "1.9.0",
-  "site_commit": "a87df7c",
+  "version": "1.12.0",
+  "date": "2026-12-26",
+  "engine_version": "1.12.0",
+  "previous_version": {
+    "version": "1.10.4",
+    "doi": "10.5281/zenodo.25180626"
+  },
+  "concept_doi": "10.5281/zenodo.24679326",
+  "site_commit": "290cea44578affc139863bf1c77f008d05236668",
   "source": "https://craftquantities.com/api/v1/ and https://craftquantities.com/formulas/",
   "licence": "CC BY 4.0",
   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -18,38 +45,125 @@
   ],
   "aisc_derived_rows": 108,
   "counts": {
-    "calculators": 1257,
-    "calculator_inputs": 5018,
-    "test_vectors": 3820,
+    "calculators": 1134,
+    "calculator_inputs": 5603,
+    "test_vectors": 4192,
     "formulas": 28,
-    "units": 137,
+    "units": 163,
     "reference_tables": 50,
     "reference_rows": 1773,
     "reference_cells": 16920,
     "glossary": 153,
     "standards_codes": 22,
     "standards_bodies": 18,
-    "standards_citations": 123,
-    "corrections": 31,
-    "bench": 3820
+    "standards_citations": 89,
+    "corrections": 141,
+    "bench": 4192,
+    "retired_aliases": 111,
+    "vector_changes": 788
+  },
+  "cqb": {
+    "current_edition": "5fb0ddc35af5",
+    "editions": [
+      {
+        "edition": "5fb0ddc35af5",
+        "sha256": "5fb0ddc35af5aa425b845260e84d4ad9f952accb5f188a43950fb8edc3f2fa2c",
+        "items": 3977,
+        "current_to": "2026-12-26",
+        "status": "current",
+        "path": "cqb/cqb-v1.jsonl",
+        "manifest": "cqb/benchmark.json"
+      },
+      {
+        "edition": "b63c6e3dd735",
+        "sha256": "b63c6e3dd73549001e04298941c73116066047627320f687181968ba9d7689a1",
+        "items": 3520,
+        "current_to": "2026-12-10",
+        "status": "superseded",
+        "path": "cqb/editions/cqb-v1-b63c6e3dd735.jsonl",
+        "manifest": "cqb/editions/benchmark-b63c6e3dd735.json"
+      },
+      {
+        "edition": "b760c44728bc",
+        "sha256": "b760c44728bc6264789b90efd9e315aaffeae2de9b30c20f3761cff477127b92",
+        "items": 3519,
+        "current_to": "2026-12-07",
+        "status": "superseded",
+        "path": "cqb/editions/cqb-v1-b760c44728bc.jsonl",
+        "manifest": "cqb/editions/benchmark-b760c44728bc.json"
+      },
+      {
+        "edition": "fe6900c8ced8",
+        "sha256": "fe6900c8ced894d9e4a62bc06278be970eefccbd52d112de40090f9bc1c0d568",
+        "items": 3521,
+        "current_to": "2026-12-06",
+        "status": "superseded",
+        "path": "cqb/editions/cqb-v1-fe6900c8ced8.jsonl",
+        "manifest": "cqb/editions/benchmark-fe6900c8ced8.json"
+      },
+      {
+        "edition": "fb7b9e8613f1",
+        "sha256": "fb7b9e8613f1ac3ba4f0b950c7636a21dfb7f8b19862589ae6a175458c29b3fc",
+        "items": 3589,
+        "current_to": "2026-12-04",
+        "status": "superseded",
+        "path": "cqb/editions/cqb-v1-fb7b9e8613f1.jsonl",
+        "manifest": "cqb/editions/benchmark-fb7b9e8613f1.json"
+      }
+    ],
+    "counts": {
+      "items": 3977,
+      "calculatorsWithItems": 1091,
+      "calculatorsWithVectors": 1134,
+      "vectors": 4192,
+      "answersInDifferentUnits": 2046,
+      "excluded": {
+        "money": 123,
+        "partial-vector": 25,
+        "refused": 8,
+        "no-figure": 0,
+        "hidden-input": 0,
+        "echo": 10,
+        "clamped": 11,
+        "degenerate": 17,
+        "out-of-range": 21
+      }
+    }
+  },
+  "retired_by_kind": {
+    "two-way": 1,
+    "parameter": 37,
+    "duplicate": 73
+  },
+  "retired_by_version": {
+    "1.10.0": 108,
+    "1.10.1": 3
+  },
+  "vector_changes_against": "1.10.4",
+  "vector_changes_by_kind": {
+    "moved": 102,
+    "restated": 0,
+    "value-changed": 40,
+    "not-carried": 0,
+    "added": 490
   },
   "api_count_checks": [
     {
       "what": "calculators",
-      "api": 1257,
-      "dataset": 1257,
+      "api": 1134,
+      "dataset": 1134,
       "match": true
     },
     {
       "what": "test vectors (validationVectors)",
-      "api": 3820,
-      "dataset": 3820,
+      "api": 4192,
+      "dataset": 4192,
       "match": true
     },
     {
       "what": "bench items = test vectors",
-      "api": 3820,
-      "dataset": 3820,
+      "api": 4192,
+      "dataset": 4192,
       "match": true
     },
     {
@@ -78,8 +192,8 @@
     },
     {
       "what": "corrections",
-      "api": 31,
-      "dataset": 31,
+      "api": 141,
+      "dataset": 141,
       "match": true
     },
     {
@@ -102,8 +216,8 @@
     },
     {
       "what": "unit dimensions",
-      "api": 48,
-      "dataset": 48,
+      "api": 49,
+      "dataset": 49,
       "match": true
     },
     {
@@ -111,148 +225,214 @@
       "api": 28,
       "dataset": 28,
       "match": true
+    },
+    {
+      "what": "retired calculator ids (ids.json) = retired aliases",
+      "api": 112,
+      "dataset": 112,
+      "match": true
+    },
+    {
+      "what": "calculators: 1.10.4 calculators - retired in 1.12.0 = 1.12.0 calculators",
+      "api": 1134,
+      "dataset": 1134,
+      "match": true
+    },
+    {
+      "what": "retired aliases: 1.10.4 aliases + retired in 1.12.0",
+      "api": 111,
+      "dataset": 111,
+      "match": true
+    },
+    {
+      "what": "retired URLs answering 301 (live)",
+      "api": 111,
+      "dataset": 111,
+      "match": true
+    },
+    {
+      "what": "retired slugs the engine resolves to the kept slug or still answers itself (live)",
+      "api": 111,
+      "dataset": 111,
+      "match": true
+    },
+    {
+      "what": "retired slugs resolved to the kept slug whose engine presets match the redirect",
+      "api": 109,
+      "dataset": 109,
+      "match": true
+    },
+    {
+      "what": "vectors: 1.10.4 - not carried + added",
+      "api": 4192,
+      "dataset": 4192,
+      "match": true
+    },
+    {
+      "what": "not-carried vectors the live engine reproduces under the retired slug",
+      "api": 0,
+      "dataset": 0,
+      "match": true
+    },
+    {
+      "what": "CQB items (benchmark.json counts.items)",
+      "api": 3977,
+      "dataset": 3977,
+      "match": true
+    },
+    {
+      "what": "CQB SHA-256 (benchmark.json sha256)",
+      "api": "5fb0ddc35af5aa425b845260e84d4ad9f952accb5f188a43950fb8edc3f2fa2c",
+      "dataset": "5fb0ddc35af5aa425b845260e84d4ad9f952accb5f188a43950fb8edc3f2fa2c",
+      "match": true
+    },
+    {
+      "what": "CQB edition = first 12 hex of SHA-256",
+      "api": "5fb0ddc35af5",
+      "dataset": "5fb0ddc35af5",
+      "match": true
     }
   ],
   "files": [
     {
       "path": "jsonl/calculators.jsonl",
       "table": "calculators",
-      "rows": 1257,
-      "bytes": 1826370,
-      "sha256": "dab074dd35fa607ff35a92d6dd346c2bb3e6a12d409291c6c3c51d6d618a3170"
+      "rows": 1134,
+      "bytes": 1663995,
+      "sha256": "d62394e349a0ee3b09af338f3ea76af009a73bb3f2318d2d32f772a492d0bbd5"
     },
     {
       "path": "data/calculators.parquet",
       "table": "calculators",
-      "rows": 1257,
-      "bytes": 471425,
-      "sha256": "80087d7f8f20462cf288b9862b528ec232ab79cf3229385dbb7cd8bdf10d6251"
+      "rows": 1134,
+      "bytes": 466735,
+      "sha256": "11c13fb6e45fb204dd479af253b3f8ea752c9c2b9ce8a9a3d2dc5e77c731f510"
     },
     {
       "path": "jsonl/calculator_inputs.jsonl",
       "table": "calculator_inputs",
-      "rows": 5018,
-      "bytes": 2038817,
-      "sha256": "737f2fcbabc042b2f2c5ac87eb49953c7233c13707bd88f073f4718f82558954"
+      "rows": 5603,
+      "bytes": 2295619,
+      "sha256": "6b35eb5eef3365cbcf6c0af81ffa0173cdfa5a91cff6bbc5ac40e443be3d2965"
     },
     {
       "path": "data/calculator_inputs.parquet",
       "table": "calculator_inputs",
-      "rows": 5018,
-      "bytes": 311672,
-      "sha256": "46e94acab77c80208e1953d69c6b6946c81827c5d3b8cf2f8dc1ba70b2a683f7"
+      "rows": 5603,
+      "bytes": 345755,
+      "sha256": "a743a26efdb0ba9322536d1e233dbe31148c47db4bf1798aac0d55429fc4b359"
     },
     {
       "path": "jsonl/test_vectors.jsonl",
       "table": "test_vectors",
-      "rows": 3820,
-      "bytes": 2840204,
-      "sha256": "34dfad9ec4d13e692523e3b8259ec2b3a451bb065c6c2a3b1bc937fee34c1d92"
+      "rows": 4192,
+      "bytes": 3284276,
+      "sha256": "e67df8d2b79f07c102eb2a12a8bf7c57efd360258eb1d522b9bc25e763b5d046"
     },
     {
       "path": "data/test_vectors.parquet",
       "table": "test_vectors",
-      "rows": 3820,
-      "bytes": 376968,
-      "sha256": "36c4c71500b1e8094541e4504e987a18e16dbd1010b326f98d940888fc6ef869"
+      "rows": 4192,
+      "bytes": 428140,
+      "sha256": "08b0428b9d5137e6373a420e0fe4e10469cacefc3e6e4e126df06dacae6f20de"
     },
     {
       "path": "jsonl/formulas.jsonl",
       "table": "formulas",
       "rows": 28,
-      "bytes": 54842,
-      "sha256": "d77fe376cfdab4e64e99a3e8c9a8751ddf695682c936373664227e3cc472234e"
+      "bytes": 57481,
+      "sha256": "e57ced1500d3811c8785c9b223a88878756d614d2a95021ffa91967734985298"
     },
     {
       "path": "data/formulas.parquet",
       "table": "formulas",
       "rows": 28,
-      "bytes": 23159,
-      "sha256": "d827f82e1190524a673de6364b75fe17276e6a0f440c3a2b0726d55d25d4d483"
+      "bytes": 22831,
+      "sha256": "b3ec58db0fd336937dc929cf9007fee2fefeab34554b2e1782330d2cf43a6220"
     },
     {
       "path": "jsonl/units.jsonl",
       "table": "units",
-      "rows": 137,
-      "bytes": 23693,
-      "sha256": "7e5163569069d8d9ffbc8c494fc0a35d5572f25d8f3a70e292175983388b47f4"
+      "rows": 163,
+      "bytes": 27816,
+      "sha256": "a569c7cbdaa3ddc0758088c7b28c79144a8ace5e302e3f5f99d09b51d521dd02"
     },
     {
       "path": "data/units.parquet",
       "table": "units",
-      "rows": 137,
-      "bytes": 6894,
-      "sha256": "f423eef26d757bc339ce86bc9ca2f2ad6059f9980de7bd4543ce193c2b15fc38"
+      "rows": 163,
+      "bytes": 7475,
+      "sha256": "b7fd9a504998c068e1ed1e41894d750365ddd1601205c1ae0e3b13f0f5b9de2d"
     },
     {
       "path": "jsonl/reference_tables.jsonl",
       "table": "reference_tables",
       "rows": 50,
-      "bytes": 170451,
-      "sha256": "52cfd1b1c7b5a4ef52b5fdf5783e907faa557a764a08629509c5c2ace46071fa"
+      "bytes": 170262,
+      "sha256": "d1fcb838f7c1bab3cc9c079f9a0d2da4f3f3042438351dc4738c112aafea9976"
     },
     {
       "path": "data/reference_tables.parquet",
       "table": "reference_tables",
       "rows": 50,
-      "bytes": 67981,
-      "sha256": "cec391ea63db5c86e6c7d7dedbbb6e83b5d0c4be1d45abd517d13006324ad357"
+      "bytes": 67882,
+      "sha256": "0fe32c8f24a75671a48dc0982e7a0b9b9bc1a050f0ea451ba31f418fbc0f4ad6"
     },
     {
       "path": "jsonl/reference_rows.jsonl",
       "table": "reference_rows",
       "rows": 1773,
-      "bytes": 2012240,
-      "sha256": "647ff485678b3acd5b82cae2e80d7d7f19f084cab8918579c2b48076cc36abac"
+      "bytes": 2002727,
+      "sha256": "946793a1cf6b4887b2c1b8842ca5d83c9fc8017fd4d85ab88ef01036d1a9d2dc"
     },
     {
       "path": "data/reference_rows.parquet",
       "table": "reference_rows",
       "rows": 1773,
-      "bytes": 116151,
-      "sha256": "5719432aa1098d42db440068d40d83af947eaf1c220e902ca46cb92e14999f92"
+      "bytes": 116411,
+      "sha256": "cbc2fa05f9a32ac4697edd2af3add2980fc35ad3faad0d087d1a60645db7485a"
     },
     {
       "path": "jsonl/reference_cells.jsonl",
       "table": "reference_cells",
       "rows": 16920,
-      "bytes": 9394156,
-      "sha256": "1fa62b3b7d8352bb2f2b9b21ece64558b75bffb9bccbb248a23f0844edce110c"
+      "bytes": 9390012,
+      "sha256": "7503c92342430783978abf8f847c209b0de55c78515efdb62221dfdc6dc15c72"
     },
     {
       "path": "data/reference_cells.parquet",
       "table": "reference_cells",
       "rows": 16920,
-      "bytes": 120268,
-      "sha256": "0bea60618e1ab5a3d9cd646607b9ac6611f7b6b1fa774138424e02342c9c1b92"
+      "bytes": 127664,
+      "sha256": "c4e9f6058b8ca4c64258675df5c29b41e43021b6f8948404555b02ba39cd8b5b"
     },
     {
       "path": "jsonl/glossary.jsonl",
       "table": "glossary",
       "rows": 153,
-      "bytes": 723551,
-      "sha256": "0b97aded9058ff80f1130d6ea56f99f457e4e443ec25891a872615503101816b"
+      "bytes": 723975,
+      "sha256": "dce4f5fd8e6e1ba3f82be7fcec7065ca9b2a7c5729897f670bcff0b064aeb65f"
     },
     {
       "path": "data/glossary.parquet",
       "table": "glossary",
       "rows": 153,
-      "bytes": 270282,
-      "sha256": "74241e5843c46488cd92abb959c0fc48df9c55814428c74c09f9e2f709f11bcb"
+      "bytes": 270873,
+      "sha256": "a9234c3fcdc5e4ee2659a30ff0a1139eac503eb52d59a6d299780b332cbcd835"
     },
     {
       "path": "jsonl/standards_codes.jsonl",
       "table": "standards_codes",
       "rows": 22,
       "bytes": 8735,
-      "sha256": "47bb185699199479374dd04221e7abe904c25eabe6fb2df02001b9d90bba3524"
+      "sha256": "4d9c74d2ee4521cccbc650296bee51bd40c40c41bbc5fdf6cbff18da19ae8a6f"
     },
     {
       "path": "data/standards_codes.parquet",
       "table": "standards_codes",
       "rows": 22,
-      "bytes": 5920,
-      "sha256": "c9164142c7f9a073a080c3a277aa3d9f188fc74906f5d7b6a6373996deeb786b"
+      "bytes": 5848,
+      "sha256": "996f6fd3b0ab1433ef25e6f5084dae0d769645b4fa4698da9c778355f6b45b41"
     },
     {
       "path": "jsonl/standards_bodies.jsonl",
@@ -265,50 +445,148 @@
       "path": "data/standards_bodies.parquet",
       "table": "standards_bodies",
       "rows": 18,
-      "bytes": 3491,
-      "sha256": "709c067daedf07efb467fa5db0e11eaf9ce61df15ebbd8564e37556011f454ed"
+      "bytes": 3459,
+      "sha256": "461507384193dc1399a1e5a6944e9458caf3f559f78e07fe4d0c08f4bf9a5115"
     },
     {
       "path": "jsonl/standards_citations.jsonl",
       "table": "standards_citations",
-      "rows": 123,
-      "bytes": 28440,
-      "sha256": "d18c110eaf1ddccfb1da61fa240c57f03da2cb2e1a64078354fe5bbc1863554a"
+      "rows": 89,
+      "bytes": 20379,
+      "sha256": "9c87efb917f0d660ffb74af84df7264130432707d5739ee0c16bac5859badb1d"
     },
     {
       "path": "data/standards_citations.parquet",
       "table": "standards_citations",
-      "rows": 123,
-      "bytes": 4401,
-      "sha256": "b8f243aaf07b6bd50f3d2fed7d3e5a82000be3bfdd06bbb529d4028428fea236"
+      "rows": 89,
+      "bytes": 4055,
+      "sha256": "ba3398499dc53dfb98f899d9fca3d3fcb722ad517a1bc51e28fc207dab96f5b6"
     },
     {
       "path": "jsonl/corrections.jsonl",
       "table": "corrections",
-      "rows": 31,
-      "bytes": 64771,
-      "sha256": "dec9fcea837bd753ef01d3ab7cea1457d965f59c5b23b5cbedf7a86267d2e6a1"
+      "rows": 141,
+      "bytes": 251524,
+      "sha256": "6a6fddf9e8fc2df0cd669efaac722b736bb7271e065ecbc3cfc625e3510155b7"
     },
     {
       "path": "data/corrections.parquet",
       "table": "corrections",
-      "rows": 31,
-      "bytes": 34267,
-      "sha256": "0291a4e9a008276ef4e26e25e4f06bcb3305e55664846265d4b7dfd199df335a"
+      "rows": 141,
+      "bytes": 98629,
+      "sha256": "ede776d731404d3960d53cf65b723698d13b25d5143d7160a1ab11ed77f6b057"
     },
     {
       "path": "jsonl/bench.jsonl",
       "table": "bench",
-      "rows": 3820,
-      "bytes": 9741458,
-      "sha256": "4cca09d1c735bd90e59526be13d4d7b0a33929847fe0600036494334ec229cdc"
+      "rows": 4192,
+      "bytes": 11915292,
+      "sha256": "c62cd5f802d45d8518b623f2569c97f0074bc1dd69100fb0f07691ec030443c0"
     },
     {
       "path": "data/bench.parquet",
       "table": "bench",
-      "rows": 3820,
-      "bytes": 942212,
-      "sha256": "699720ec671ef4103c73a3c235e2aca65b2d952f610cdb9506d806c29a479f93"
+      "rows": 4192,
+      "bytes": 1059329,
+      "sha256": "4ad55a24cf0dd142921b54f8bdb76ea2a0f73eba7ddd5d83c9345324c1ba3102"
+    },
+    {
+      "path": "jsonl/retired_aliases.jsonl",
+      "table": "retired_aliases",
+      "rows": 111,
+      "bytes": 122408,
+      "sha256": "6fdf945953def1310e656d119e4f1bf98252871f0173fb068bb3580e50a1f650"
+    },
+    {
+      "path": "data/retired_aliases.parquet",
+      "table": "retired_aliases",
+      "rows": 111,
+      "bytes": 21919,
+      "sha256": "cdf0509300c8520b494c7484c985c8cc2bccb659373fa68c967254b208c96f84"
+    },
+    {
+      "path": "jsonl/vector_changes.jsonl",
+      "table": "vector_changes",
+      "rows": 788,
+      "bytes": 247344,
+      "sha256": "409558c1cb934085ce183c5b328bde4107e437f43017cd557318651861d759d0"
+    },
+    {
+      "path": "data/vector_changes.parquet",
+      "table": "vector_changes",
+      "rows": 788,
+      "bytes": 21329,
+      "sha256": "1062c4a1b850de8417ec7ef61af99a2b4d6a4be9f8c7f14e811676a33d830bc2"
+    },
+    {
+      "path": "cqb/benchmark.json",
+      "table": "cqb",
+      "rows": null,
+      "bytes": 12777,
+      "sha256": "b640c57172e9191425f3fcab71c1661025a4ae2c6e6386d596057298dab0061c"
+    },
+    {
+      "path": "cqb/cqb-v1.jsonl",
+      "table": "cqb",
+      "rows": 3977,
+      "bytes": 10607856,
+      "sha256": "5fb0ddc35af5aa425b845260e84d4ad9f952accb5f188a43950fb8edc3f2fa2c"
+    },
+    {
+      "path": "cqb/editions/benchmark-b63c6e3dd735.json",
+      "table": "cqb",
+      "rows": null,
+      "bytes": 10538,
+      "sha256": "cdb73bfb0e5fb74612d1b4ac8258e29963916537818e7d18d7fc7f15af886d5c"
+    },
+    {
+      "path": "cqb/editions/benchmark-b760c44728bc.json",
+      "table": "cqb",
+      "rows": null,
+      "bytes": 10538,
+      "sha256": "e20846f5d367514029a08f89db12abd3c706ad5fe04042dada22cc18754a2d88"
+    },
+    {
+      "path": "cqb/editions/benchmark-fb7b9e8613f1.json",
+      "table": "cqb",
+      "rows": null,
+      "bytes": 10444,
+      "sha256": "5cd600160bc9276cc0d119d5d88bd702c51935626db795752957234fab847ffc"
+    },
+    {
+      "path": "cqb/editions/benchmark-fe6900c8ced8.json",
+      "table": "cqb",
+      "rows": null,
+      "bytes": 10538,
+      "sha256": "4e80e68aa9b2cc7c1a90c47d7c87313e642e70977c4428a25c79735f1f545aba"
+    },
+    {
+      "path": "cqb/editions/cqb-v1-b63c6e3dd735.jsonl",
+      "table": "cqb",
+      "rows": 3520,
+      "bytes": 8845634,
+      "sha256": "b63c6e3dd73549001e04298941c73116066047627320f687181968ba9d7689a1"
+    },
+    {
+      "path": "cqb/editions/cqb-v1-b760c44728bc.jsonl",
+      "table": "cqb",
+      "rows": 3519,
+      "bytes": 8841904,
+      "sha256": "b760c44728bc6264789b90efd9e315aaffeae2de9b30c20f3761cff477127b92"
+    },
+    {
+      "path": "cqb/editions/cqb-v1-fb7b9e8613f1.jsonl",
+      "table": "cqb",
+      "rows": 3589,
+      "bytes": 8893429,
+      "sha256": "fb7b9e8613f1ac3ba4f0b950c7636a21dfb7f8b19862589ae6a175458c29b3fc"
+    },
+    {
+      "path": "cqb/editions/cqb-v1-fe6900c8ced8.jsonl",
+      "table": "cqb",
+      "rows": 3521,
+      "bytes": 8898696,
+      "sha256": "fe6900c8ced894d9e4a62bc06278be970eefccbd52d112de40090f9bc1c0d568"
     }
   ]
 }

@@ -1,0 +1,5141 @@
+{
+ "previous": "1.10.4",
+ "current": "1.12.0",
+ "table_counts": [
+  {
+   "table": "bench",
+   "previous": 3748,
+   "current": 4192,
+   "delta": 444,
+   "explained_by": "one item per test vector, as test_vectors"
+  },
+  {
+   "table": "calculator_inputs",
+   "previous": 5019,
+   "current": 5603,
+   "delta": 584,
+   "explained_by": "-0 inputs of the pages retired in 1.12.0, +627 inputs new on kept pages, -43 inputs dropped on kept pages"
+  },
+  {
+   "table": "calculators",
+   "previous": 1145,
+   "current": 1134,
+   "delta": -11,
+   "explained_by": "-11 calculators withdrawn from the platform with no successor page (blast-glazing-rating-checker, home-equity-loan-calculator, home-improvement-loan-payment-calculator, loan-to-value-and-deposit-calculator, mortgage-affordability-calculator, ontario-land-transfer-tax-calculator, property-tax-increase-calculator, refinance-break-even-calculator, rent-vs-buy-calculator, uk-commercial-stamp-duty-calculator, uk-stamp-duty-calculator); 0 slugs retired in 1.12.0 and folded into kept pages (retired_aliases); 0 calculators added"
+  },
+  {
+   "table": "corrections",
+   "previous": 43,
+   "current": 141,
+   "delta": 98,
+   "explained_by": "+98 ledger entries: masonry-limits-on-the-unsafe-side, gas-table-row-stopped-at-200-ft, gas-pipe-capacity-ignored-the-length, form-brace-missed-the-load-at-the-top, formwork-pressure-one-step-low-for-slag-and-fly-ash, glass-guard-point-load-not-checked, propane-tables-are-not-in-cubic-feet, deck-ledger-fewer-screws-than-the-code-table, stage-payments-guide-cancellation-right, low-roof-wind-zones-drawn-too-narrow, one-way-slab-asked-for-the-clear-span, shaft-wall-height-counted-deflection-only, trench-pages-opened-on-type-b-soil, safety-warnings-missing-beside-the-answer, heating-and-cooling-by-floor-area-read-too-large, form-ties-with-too-little-safety, fire-glass-clearances-no-document-gives, block-control-joints-at-twice-the-height, three-pages-read-under-their-own-documents, frost-insulation-opened-on-the-dry-r-value, electrical-pages-gave-their-largest-size, stepped-foundation-least-depth-at-the-wrong-end, alternating-tread-angle-not-read, sandbags-counted-as-a-single-stack, formwork-guide-braces-and-ties-the-wrong-way, loft-guides-left-out-the-ceiling-ties-and-asbestos, eleven-pages-did-not-name-a-danger, invoices-billed-a-change-twice-and-taxed-the-labor, project-sheet-wrote-a-figure-over-another-line, fast-typing-in-the-project-sheet-lost-its-first-key, shared-project-links-carried-the-notes, drywall-screws-were-the-same-for-every-sheet, sentences-beside-the-corrected-figures-could-mislead, tile-page-let-movement-joints-stand-too-far-apart, words-of-danger-were-answered-with-calculators, invoice-with-a-minus-line-went-to-accounting-without-it, roof-takeoff-asked-for-a-footprint-and-meant-the-roof, pergola-slats-do-not-steady-the-posts, fractions-lost-or-run-together-in-pdf-files, warnings-that-stood-in-closed-lists, slab-and-footing-bars-with-no-offcuts, metric-rebar-grid-one-bar-short, ceiling-screws-one-to-a-square-foot, deck-footings-ignored-the-house, carpet-laid-only-along-the-length, cast-and-steel-stairs-that-turn-counted-as-one-flight, pergola-rafters-stopped-at-the-posts, deck-joist-row-named-a-rim-it-did-not-count, fence-gates-changed-only-the-hardware, separate-runs-rounded-as-one, ice-barrier-was-the-bare-strip, rolls-and-boards-by-bare-area, trims-pooled-and-butted, brick-mortar-had-no-waste, sub-base-weighed-loose, roof-pitch-and-slope-factor-parted, gables-and-raking-walls-left-out, pool-base-measured-under-the-pool, ceiling-panels-by-area, irrigation-one-valve-for-every-lawn, rainscreen-fixings-for-28-battens-of-41, casing-sticks-joined-from-offcuts, concrete-driveway-had-no-waste, wall-mortar-and-render-read-short, takeoff-rows-that-were-missing, attic-bags-ignored-the-target, carpet-did-not-follow-the-floor, small-disagreements-inside-one-bill, tile-adhesive-for-one-notch, pool-chlorine-range-credited-to-the-code, guide-pack-counts-misstated, bond-beam-grout-at-a-core-section, stucco-bag-coverage-had-no-source, takeoffs-left-a-material-out, spread-rates-no-sheet-supports, defaults-against-the-maker-s-sheet, bags-and-nails-short-of-the-maker-s-rate, benchmark-ids-named-positions, weather-barrier-hung-from-the-top, water-meter-and-floor-backer-board-read-low, aggregate-batch-weights-one-percent-heavy, snow-drift-left-out-the-importance-factor, blown-insulation-bag-opened-too-large, ridge-cap-started-at-the-wrong-end, air-conditioner-size-by-floor-area, furnace-and-stove-size-by-floor-area, pavement-traffic-growth, well-tank-a-third-usable-at-any-switch, car-charger-counted-at-125-percent-in-the-service, bolt-lines-longer-than-38-inches, block-shear-of-the-strips-outside-the-bolts, wall-form-ties-without-a-wale, wallpaper-double-rolls-by-area-alone, openings-taken-off-a-measured-area, deck-steps-stood-on-a-house-flight, fence-ballast-counted-tipping-and-not-sliding, room-tape-left-out-the-upright-corners, numbers-to-call-were-american-for-everybody"
+  },
+  {
+   "table": "formulas",
+   "previous": 28,
+   "current": 28,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "glossary",
+   "previous": 153,
+   "current": 153,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "reference_cells",
+   "previous": 16920,
+   "current": 16920,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "reference_rows",
+   "previous": 1773,
+   "current": 1773,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "reference_tables",
+   "previous": 50,
+   "current": 50,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "retired_aliases",
+   "previous": 112,
+   "current": 111,
+   "delta": -1,
+   "explained_by": "+0 slugs retired in 1.12.0; -1 rows whose kept calculator was itself withdrawn (mortgage-payment-calculator -> home-improvement-loan-payment-calculator); the other 1.10.4 rows are kept"
+  },
+  {
+   "table": "standards_bodies",
+   "previous": 18,
+   "current": 18,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "standards_citations",
+   "previous": 118,
+   "current": 89,
+   "delta": -29,
+   "explained_by": "-33 citations (0 by pages retired in 1.12.0), +4 citations"
+  },
+  {
+   "table": "standards_codes",
+   "previous": 22,
+   "current": 22,
+   "delta": 0,
+   "explained_by": null
+  },
+  {
+   "table": "test_vectors",
+   "previous": 3748,
+   "current": 4192,
+   "delta": 444,
+   "explained_by": "-0 vectors of retired pages not carried to the kept page (the live engine still answers each under the retired slug), +490 new vectors; 102 moved to a new id, 0 restated for new inputs, 40 changed value, 110 rewritten under the same id (other inputs or unit), -3 dropped from kept calculators, -43 of withdrawn calculators (vector_changes)"
+  },
+  {
+   "table": "units",
+   "previous": 137,
+   "current": 163,
+   "delta": 26,
+   "explained_by": "+26 units, -0 units; new dimensions: energy (units.json of the live API)"
+  },
+  {
+   "table": "vector_changes",
+   "previous": 16,
+   "current": 788,
+   "delta": 772,
+   "explained_by": "rebuilt against 1.10.4 (it listed the differences from 1.10.1 in 1.10.4)"
+  }
+ ],
+ "unexplained_count_changes": [],
+ "retired_by_kind": {
+  "duplicate": 73,
+  "parameter": 37,
+  "two-way": 1
+ },
+ "retired_in_this_version": [],
+ "calculators_added": [],
+ "corrections_added": [
+  "masonry-limits-on-the-unsafe-side",
+  "gas-table-row-stopped-at-200-ft",
+  "gas-pipe-capacity-ignored-the-length",
+  "form-brace-missed-the-load-at-the-top",
+  "formwork-pressure-one-step-low-for-slag-and-fly-ash",
+  "glass-guard-point-load-not-checked",
+  "propane-tables-are-not-in-cubic-feet",
+  "deck-ledger-fewer-screws-than-the-code-table",
+  "stage-payments-guide-cancellation-right",
+  "low-roof-wind-zones-drawn-too-narrow",
+  "one-way-slab-asked-for-the-clear-span",
+  "shaft-wall-height-counted-deflection-only",
+  "trench-pages-opened-on-type-b-soil",
+  "safety-warnings-missing-beside-the-answer",
+  "heating-and-cooling-by-floor-area-read-too-large",
+  "form-ties-with-too-little-safety",
+  "fire-glass-clearances-no-document-gives",
+  "block-control-joints-at-twice-the-height",
+  "three-pages-read-under-their-own-documents",
+  "frost-insulation-opened-on-the-dry-r-value",
+  "electrical-pages-gave-their-largest-size",
+  "stepped-foundation-least-depth-at-the-wrong-end",
+  "alternating-tread-angle-not-read",
+  "sandbags-counted-as-a-single-stack",
+  "formwork-guide-braces-and-ties-the-wrong-way",
+  "loft-guides-left-out-the-ceiling-ties-and-asbestos",
+  "eleven-pages-did-not-name-a-danger",
+  "invoices-billed-a-change-twice-and-taxed-the-labor",
+  "project-sheet-wrote-a-figure-over-another-line",
+  "fast-typing-in-the-project-sheet-lost-its-first-key",
+  "shared-project-links-carried-the-notes",
+  "drywall-screws-were-the-same-for-every-sheet",
+  "sentences-beside-the-corrected-figures-could-mislead",
+  "tile-page-let-movement-joints-stand-too-far-apart",
+  "words-of-danger-were-answered-with-calculators",
+  "invoice-with-a-minus-line-went-to-accounting-without-it",
+  "roof-takeoff-asked-for-a-footprint-and-meant-the-roof",
+  "pergola-slats-do-not-steady-the-posts",
+  "fractions-lost-or-run-together-in-pdf-files",
+  "warnings-that-stood-in-closed-lists",
+  "slab-and-footing-bars-with-no-offcuts",
+  "metric-rebar-grid-one-bar-short",
+  "ceiling-screws-one-to-a-square-foot",
+  "deck-footings-ignored-the-house",
+  "carpet-laid-only-along-the-length",
+  "cast-and-steel-stairs-that-turn-counted-as-one-flight",
+  "pergola-rafters-stopped-at-the-posts",
+  "deck-joist-row-named-a-rim-it-did-not-count",
+  "fence-gates-changed-only-the-hardware",
+  "separate-runs-rounded-as-one",
+  "ice-barrier-was-the-bare-strip",
+  "rolls-and-boards-by-bare-area",
+  "trims-pooled-and-butted",
+  "brick-mortar-had-no-waste",
+  "sub-base-weighed-loose",
+  "roof-pitch-and-slope-factor-parted",
+  "gables-and-raking-walls-left-out",
+  "pool-base-measured-under-the-pool",
+  "ceiling-panels-by-area",
+  "irrigation-one-valve-for-every-lawn",
+  "rainscreen-fixings-for-28-battens-of-41",
+  "casing-sticks-joined-from-offcuts",
+  "concrete-driveway-had-no-waste",
+  "wall-mortar-and-render-read-short",
+  "takeoff-rows-that-were-missing",
+  "attic-bags-ignored-the-target",
+  "carpet-did-not-follow-the-floor",
+  "small-disagreements-inside-one-bill",
+  "tile-adhesive-for-one-notch",
+  "pool-chlorine-range-credited-to-the-code",
+  "guide-pack-counts-misstated",
+  "bond-beam-grout-at-a-core-section",
+  "stucco-bag-coverage-had-no-source",
+  "takeoffs-left-a-material-out",
+  "spread-rates-no-sheet-supports",
+  "defaults-against-the-maker-s-sheet",
+  "bags-and-nails-short-of-the-maker-s-rate",
+  "benchmark-ids-named-positions",
+  "weather-barrier-hung-from-the-top",
+  "water-meter-and-floor-backer-board-read-low",
+  "aggregate-batch-weights-one-percent-heavy",
+  "snow-drift-left-out-the-importance-factor",
+  "blown-insulation-bag-opened-too-large",
+  "ridge-cap-started-at-the-wrong-end",
+  "air-conditioner-size-by-floor-area",
+  "furnace-and-stove-size-by-floor-area",
+  "pavement-traffic-growth",
+  "well-tank-a-third-usable-at-any-switch",
+  "car-charger-counted-at-125-percent-in-the-service",
+  "bolt-lines-longer-than-38-inches",
+  "block-shear-of-the-strips-outside-the-bolts",
+  "wall-form-ties-without-a-wale",
+  "wallpaper-double-rolls-by-area-alone",
+  "openings-taken-off-a-measured-area",
+  "deck-steps-stood-on-a-house-flight",
+  "fence-ballast-counted-tipping-and-not-sliding",
+  "room-tape-left-out-the-upright-corners",
+  "numbers-to-call-were-american-for-everybody"
+ ],
+ "retired_by_kept_page": {
+  "kwh-to-running-cost-calculator": 1,
+  "material-weight-calculator": 36
+ },
+ "vector_changes_by_kind": {
+  "case-rewritten": 110,
+  "moved": 102,
+  "value-changed": 40,
+  "case-dropped": 3,
+  "calculator-withdrawn": 43,
+  "added": 490
+ },
+ "calculator_title_changes": [
+  {
+   "slug": "aac-thin-bed-mortar-calculator",
+   "previous": "AAC Block Thin-Bed Mortar Calculator",
+   "current": "AAC Block Mortar Calculator: Bags of Thin-Bed Mortar"
+  },
+  {
+   "slug": "ac-size-calculator",
+   "previous": "AC Size Calculator (Air Conditioner BTU and Tons)",
+   "current": "AC and Furnace Size Calculator"
+  },
+  {
+   "slug": "access-floor-panel-count-calculator",
+   "previous": "Raised Access Floor Panel and Border Count Calculator",
+   "current": "Raised Floor Calculator: Panels, Pedestals, Stringers"
+  },
+  {
+   "slug": "aggregate-moisture-correction-calculator",
+   "previous": "Concrete Aggregate Moisture Correction Calculator",
+   "current": "Concrete Batch Moisture Correction Calculator"
+  },
+  {
+   "slug": "arch-brick-wedge-taper-calculator",
+   "previous": "Radial Arch Brick Wedge Taper Calculator",
+   "current": "Brick Arch Calculator: How Many Bricks"
+  },
+  {
+   "slug": "baseboard-trim-calculator",
+   "previous": "Baseboard & Trim Calculator",
+   "current": "Baseboard Calculator: Sticks and Cut List, Wall by Wall"
+  },
+  {
+   "slug": "bolt-group-shear-bearing-capacity-calculator",
+   "previous": "Bolt Group Shear, Bearing and Tearout Calculator",
+   "current": "Bolted Connection Calculator (AISC 360): Bolts and Plate"
+  },
+  {
+   "slug": "boulder-weight-calculator",
+   "previous": "Boulder Weight Range Calculator",
+   "current": "Boulder Weight Calculator: The Range a Rock Falls In"
+  },
+  {
+   "slug": "brick-calculator",
+   "previous": "Brick Calculator",
+   "current": "Brick Calculator: Bricks, Mortar and Courses"
+  },
+  {
+   "slug": "cfm-ventilation-calculator",
+   "previous": "CFM Ventilation Calculator",
+   "current": "CFM Calculator: Bathroom, Kitchen and Whole-House Air"
+  },
+  {
+   "slug": "chicken-coop-run-calculator",
+   "previous": "Chicken Coop Run Fence Calculator",
+   "current": "Chicken Run Calculator: Hardware Cloth, Posts, Staples"
+  },
+  {
+   "slug": "cmu-equivalent-thickness-calculator",
+   "previous": "CMU Equivalent Thickness Calculator",
+   "current": "CMU Fire Rating Calculator (Equivalent Thickness)"
+  },
+  {
+   "slug": "concrete-calculator",
+   "previous": "Concrete Calculator",
+   "current": "Concrete Calculator: Slab, Footing, Wall, Column, Steps"
+  },
+  {
+   "slug": "concrete-elastic-modulus-calculator",
+   "previous": "Concrete Elastic Modulus Calculator (ACI 318)",
+   "current": "Concrete Modulus of Elasticity Calculator: ACI and EC2"
+  },
+  {
+   "slug": "conduit-bend-length-calculator",
+   "previous": "EMT Conduit Bend Length Calculator",
+   "current": "Conduit Bending Calculator: Length, Stubs and Offsets"
+  },
+  {
+   "slug": "cone-frustum-development-calculator",
+   "previous": "Cone and Frustum Flat Pattern Development Calculator",
+   "current": "Cone and Transition Flat Pattern Calculator"
+  },
+  {
+   "slug": "copper-aluminum-wire-equivalent-calculator",
+   "previous": "Copper to Aluminum Wire Size Calculator (Aluminum Equivalent, AWG and mm²)",
+   "current": "Copper to Aluminum Wire Size Calculator"
+  },
+  {
+   "slug": "crane-mat-bearing-pressure-calculator",
+   "previous": "Crane Outrigger/Mat Ground-Bearing Pressure Calculator",
+   "current": "Outrigger Pad Size Calculator: Ground Pressure and Mat Size"
+  },
+  {
+   "slug": "curb-gutter-volume-calculator",
+   "previous": "Concrete Curb and Gutter Volume Calculator",
+   "current": "Curb and Gutter Concrete Calculator: Yards per Foot"
+  },
+  {
+   "slug": "debris-weight-volume-conversion-calculator",
+   "previous": "Demolition Debris Weight-to-Volume Conversion Calculator",
+   "current": "Demolition Debris Calculator: Weight, Volume and Dumpsters"
+  },
+  {
+   "slug": "deck-board-calculator",
+   "previous": "Deck Board Calculator",
+   "current": "Deck Board Calculator: Boards, Screws and Clips"
+  },
+  {
+   "slug": "design-vehicle-turning-path-calculator",
+   "previous": "Design Vehicle Swept Path Calculator",
+   "current": "Vehicle Turning Path Calculator: Swept Width and Radius"
+  },
+  {
+   "slug": "dog-fence-wire-calculator",
+   "previous": "In-Ground Dog Fence Wire Calculator",
+   "current": "Dog Fence Wire Calculator: Rolls, Twisted Wire and Flags"
+  },
+  {
+   "slug": "drawing-scale-calculator",
+   "previous": "Drawing Scale Calculator (Plan to Real Size and Back)",
+   "current": "Drawing Scale Calculator: Plan to Real Size"
+  },
+  {
+   "slug": "drop-ceiling-grid-calculator",
+   "previous": "Drop or Suspended Ceiling Grid Calculator — Main Tees, Cross Tees, Wall Angle and Hangers",
+   "current": "Drop Ceiling Calculator: Tiles, Grid, Wall Angle and Wire"
+  },
+  {
+   "slug": "drywall-calculator",
+   "previous": "Drywall Calculator",
+   "current": "Drywall Calculator: Walls, Ceilings, Mud and Tape"
+  },
+  {
+   "slug": "drywall-kerf-cut-calculator",
+   "previous": "Curved Wall Drywall Kerf Cut Spacing Calculator",
+   "current": "Curved Drywall Calculator: Kerf Cuts to Bend a Sheet"
+  },
+  {
+   "slug": "duct-fitting-equivalent-length-calculator",
+   "previous": "HVAC Duct Fitting Equivalent Length Calculator",
+   "current": "Duct Equivalent Length and Pressure Drop Calculator"
+  },
+  {
+   "slug": "duct-hanger-spacing-calculator",
+   "previous": "HVAC Duct Hanger Support Spacing Calculator",
+   "current": "Duct and Pipe Hanger Spacing Calculator"
+  },
+  {
+   "slug": "electrical-load-calculator",
+   "previous": "Electrical Circuit Load Calculator",
+   "current": "Electrical Load Calculator: The Whole House or One Circuit"
+  },
+  {
+   "slug": "electrical-room-heat-load-calculator",
+   "previous": "Electrical Room Transformer Heat Load Calculator",
+   "current": "Electrical Room Heat Load Calculator"
+  },
+  {
+   "slug": "epdm-seam-tape-calculator",
+   "previous": "EPDM Seam Adhesive/Tape Linear Footage Calculator",
+   "current": "EPDM Seam Tape Calculator"
+  },
+  {
+   "slug": "fireplace-hearth-size-calculator",
+   "previous": "Fireplace Hearth Size Calculator",
+   "current": "Fireplace Hearth Size Calculator (IRC and Approved Document J)"
+  },
+  {
+   "slug": "firewood-cord-calculator",
+   "previous": "Firewood Cord Calculator",
+   "current": "Firewood Cord Calculator: Cords in Your Stack"
+  },
+  {
+   "slug": "floor-tile-calculator",
+   "previous": "Floor & Wall Tile Calculator",
+   "current": "Tile Calculator: Tiles, Boxes, Thinset and Grout"
+  },
+  {
+   "slug": "flooring-calculator",
+   "previous": "Flooring Calculator",
+   "current": "Flooring Calculator: Boxes, Underlay and Trim"
+  },
+  {
+   "slug": "foundation-frost-insulation-calculator",
+   "previous": "Foundation Frost-Protection Insulation Depth Calculator",
+   "current": "Frost-Protected Shallow Foundation Calculator"
+  },
+  {
+   "slug": "french-drain-calculator",
+   "previous": "French Drain Gravel Calculator",
+   "current": "French Drain Calculator: Gravel, Pipe and Fabric"
+  },
+  {
+   "slug": "gabion-basket-calculator",
+   "previous": "Gabion Basket and Stone Calculator",
+   "current": "Gabion Wall Calculator: Baskets and Stone"
+  },
+  {
+   "slug": "glass-panel-weight-calculator",
+   "previous": "Structural Glass Panel Weight Calculator",
+   "current": "Glass Weight Calculator: Single, Laminated or Double Glazed"
+  },
+  {
+   "slug": "gravel-calculator",
+   "previous": "Gravel Calculator",
+   "current": "Gravel Calculator: Tons, Yards and Truck Loads"
+  },
+  {
+   "slug": "grease-trap-sizing-calculator",
+   "previous": "Grease Trap Sizing Calculator (PDI-G101 Method)",
+   "current": "Grease Trap Size Calculator: Sinks to GPM"
+  },
+  {
+   "slug": "grout-calculator",
+   "previous": "Grout Calculator",
+   "current": "Grout Calculator: Bags by Tile Size and Joint"
+  },
+  {
+   "slug": "haul-cycle-time-calculator",
+   "previous": "Truck Haul Cycle Time Calculator",
+   "current": "Haul Cycle Calculator: Truck Count, Yards an Hour, Days"
+  },
+  {
+   "slug": "heat-trace-cable-calculator",
+   "previous": "Pipe Freeze Protection Heat Trace Cable Length Calculator",
+   "current": "Heat Trace Cable Calculator: Length by Pipe and Valves"
+  },
+  {
+   "slug": "hvac-condensate-drain-slope-calculator",
+   "previous": "HVAC Condensate Drain Pipe Slope Calculator",
+   "current": "Condensate Drain Calculator: Slope, Size and Trap"
+  },
+  {
+   "slug": "insulation-batt-calculator",
+   "previous": "Insulation Batt Calculator",
+   "current": "Insulation Calculator: Batts, Mineral Wool and Foam Board"
+  },
+  {
+   "slug": "king-post-truss-calculator",
+   "previous": "King Post Truss Member Length Calculator",
+   "current": "King Post Truss Calculator: Piece Lengths and Cut Angles"
+  },
+  {
+   "slug": "lime-mortar-mix-calculator",
+   "previous": "Lime Mortar Mix Calculator (NHL and Lime Putty)",
+   "current": "Lime Mortar Calculator: Bags of Lime and Sand"
+  },
+  {
+   "slug": "livestock-fence-wire-calculator",
+   "previous": "Livestock Fence Wire Calculator",
+   "current": "Field Fence Calculator: Rolls of Wire, Posts and Braces"
+  },
+  {
+   "slug": "lumen-method-lighting-calculator",
+   "previous": "Lumen Method Lighting Calculator (Room Index, Luminaire Count and Spacing)",
+   "current": "Lighting Layout Calculator: How Many Lights and Where"
+  },
+  {
+   "slug": "masonry-grout-mix-calculator",
+   "previous": "Masonry Grout Mix Calculator — ASTM C476 Fine and Coarse",
+   "current": "Masonry Grout Calculator: Block Wall Volume and Mix"
+  },
+  {
+   "slug": "material-weight-calculator",
+   "previous": "Material Weight Calculator",
+   "current": "Cubic Yards to Tons Calculator: Gravel, Sand and Soil"
+  },
+  {
+   "slug": "metalwork-railing-paint-calculator",
+   "previous": "Metalwork and Railing Paint Calculator",
+   "current": "Railing Paint Calculator: Railings and Steel Beams"
+  },
+  {
+   "slug": "modified-plasticity-index-calculator",
+   "previous": "Modified Plasticity Index Calculator (NHBC 4.2 Volume Change Potential)",
+   "current": "Modified Plasticity Index Calculator (NHBC 4.2)"
+  },
+  {
+   "slug": "outlet-spacing-calculator",
+   "previous": "Outlet Spacing Calculator",
+   "current": "Outlet Spacing Calculator: 6 ft and 12 ft Rule by Room"
+  },
+  {
+   "slug": "paint-calculator",
+   "previous": "Paint Calculator",
+   "current": "Paint Calculator: Walls, Ceiling, Trim and Doors"
+  },
+  {
+   "slug": "paint-tint-ratio-calculator",
+   "previous": "Paint Tint Ratio and Colourant Load Calculator",
+   "current": "Paint Mixing Calculator: Tint, Lighten or Darken a Batch"
+  },
+  {
+   "slug": "pallet-storage-capacity-calculator",
+   "previous": "Timber Pallet Stack Storage Capacity Calculator",
+   "current": "Pallet Storage Calculator: Pallets in a Space"
+  },
+  {
+   "slug": "paver-calculator",
+   "previous": "Paver Calculator",
+   "current": "Paver Calculator: Pavers, Base, Sand and Edging"
+  },
+  {
+   "slug": "pergola-post-spacing-calculator",
+   "previous": "Pergola Post Spacing Calculator",
+   "current": "Pergola Calculator: Posts, Beams, Rafters and Hardware"
+  },
+  {
+   "slug": "plant-spacing-calculator",
+   "previous": "Plant Spacing Calculator (Plants per Bed or Row, Square or Triangular)",
+   "current": "Plant Spacing Calculator: Beds, Rows and Hedges"
+  },
+  {
+   "slug": "polycarbonate-roof-sheet-calculator",
+   "previous": "Polycarbonate Roof Sheet Calculator (Sheets, Glazing Bars, End Closures and Fixings)",
+   "current": "Polycarbonate Roof Calculator: Sheets, Strips, Screws"
+  },
+  {
+   "slug": "pool-volume-calculator",
+   "previous": "Pool Volume Calculator (Rectangular, Round, Oval or Kidney)",
+   "current": "Pool Volume Calculator: Gallons by Shape and Slope"
+  },
+  {
+   "slug": "proctor-compaction-percentage-calculator",
+   "previous": "Standard/Modified Proctor Compaction Percentage Calculator",
+   "current": "Proctor Compaction Test Calculator: Dry Density, Percent"
+  },
+  {
+   "slug": "r-value-calculator",
+   "previous": "R-Value Calculator",
+   "current": "R-Value Calculator: The Whole Wall, With Its Studs"
+  },
+  {
+   "slug": "rankine-passive-pressure-calculator",
+   "previous": "Rankine Passive Earth Pressure Calculator",
+   "current": "Rankine Earth Pressure Calculator: Active and Passive"
+  },
+  {
+   "slug": "rc-beam-moment-capacity-calculator",
+   "previous": "Reinforced Concrete Beam Moment Capacity Calculator (ACI 318)",
+   "current": "Reinforced Concrete Beam Calculator (ACI 318): Capacity"
+  },
+  {
+   "slug": "rebar-calculator",
+   "previous": "Rebar Calculator",
+   "current": "Rebar Calculator: Bars, Sticks, Laps and Weight"
+  },
+  {
+   "slug": "rebar-standard-hook-calculator",
+   "previous": "Rebar Standard Hook Development and Cut-Length Calculator",
+   "current": "Rebar Hook Development Length Calculator (ACI 318)"
+  },
+  {
+   "slug": "rectangular-duct-surface-area-calculator",
+   "previous": "Rectangular Duct Surface Area Calculator (and Round Duct)",
+   "current": "Duct Surface Area Calculator: Sheet Metal, Wrap and Leakage"
+  },
+  {
+   "slug": "rim-joist-insulation-calculator",
+   "previous": "Rim Joist Insulation Calculator",
+   "current": "Rim Joist Insulation Calculator: Pieces, Foam and Sealant"
+  },
+  {
+   "slug": "road-salt-tons-to-cubic-yards-calculator",
+   "previous": "Road Salt Tons to Cubic Yards Calculator (Both Ways)",
+   "current": "Road Salt Calculator: Tons, Cubic Yards, Pile and Treatments"
+  },
+  {
+   "slug": "roof-curb-flashing-calculator",
+   "previous": "Rooftop Unit Curb Flashing Calculator",
+   "current": "Roof Curb Flashing Calculator"
+  },
+  {
+   "slug": "roof-paver-pedestal-calculator",
+   "previous": "Roof Paver Pedestal Grid Calculator",
+   "current": "Paver Pedestal Calculator: How Many and How High"
+  },
+  {
+   "slug": "roof-scupper-sizing-calculator",
+   "previous": "Roof Scupper/Secondary Emergency Drain Sizing Calculator",
+   "current": "Roof Scupper and Overflow Size Calculator"
+  },
+  {
+   "slug": "roofing-shingle-calculator",
+   "previous": "Roofing Shingle Calculator",
+   "current": "Roof Shingle Calculator: Squares, Bundles, Starter and Ridge"
+  },
+  {
+   "slug": "sandbag-calculator",
+   "previous": "Sandbag Calculator",
+   "current": "Sandbag Calculator: Bags and Sand for a Flood Wall"
+  },
+  {
+   "slug": "scissor-truss-chord-geometry-calculator",
+   "previous": "Scissor Truss Chord Geometry Calculator",
+   "current": "Scissor Truss Calculator: Vault Height and Chords"
+  },
+  {
+   "slug": "ship-ladder-calculator",
+   "previous": "Ship's Ladder and Alternating Tread Stair Calculator (Loft and Attic Stairs: Risers, Pitch and Stringers)",
+   "current": "Ship Ladder and Alternating Tread Stair Calculator"
+  },
+  {
+   "slug": "snow-guard-spacing-calculator",
+   "previous": "Metal Roof Snow Guard Spacing Calculator",
+   "current": "Snow Guard Calculator for Metal Roofs"
+  },
+  {
+   "slug": "soakaway-storage-half-emptying-calculator",
+   "previous": "Soakaway Storage and Half-Emptying Time Calculator (BRE 365)",
+   "current": "Dry Well Calculator: Soakaway Size from a Pit Test"
+  },
+  {
+   "slug": "spa-hot-tub-volume-calculator",
+   "previous": "Hot Tub & Spa Volume Calculator",
+   "current": "Hot Tub Volume Calculator: Gallons in a Spa"
+  },
+  {
+   "slug": "spiral-stair-helix-calculator",
+   "previous": "Spiral Stair Helix Geometry Calculator",
+   "current": "Spiral Stair Stringer Length Calculator"
+  },
+  {
+   "slug": "square-footage-calculator",
+   "previous": "Square Footage Calculator",
+   "current": "Square Footage Calculator: Rooms, Shapes and House"
+  },
+  {
+   "slug": "steel-beam-camber-calculator",
+   "previous": "Structural Steel Beam Camber Calculator",
+   "current": "Steel Beam Camber Calculator"
+  },
+  {
+   "slug": "stepped-foundation-calculator",
+   "previous": "Stepped Foundation Calculator (Steps, Bays and Overlaps on a Slope)",
+   "current": "Stepped Foundation Calculator: Steps, Laps and Concrete"
+  },
+  {
+   "slug": "stockpile-volume-calculator",
+   "previous": "Stockpile Volume Calculator from Base and Angle of Repose",
+   "current": "Stockpile Volume Calculator: Cone or Windrow, Tons, Loads"
+  },
+  {
+   "slug": "stone-slab-weight-calculator",
+   "previous": "Stone Slab Weight Calculator — Worktops, Flags and Panels",
+   "current": "Stone Slab Weight Calculator: Countertops, Flags and Panels"
+  },
+  {
+   "slug": "surface-temperature-factor-frsi-calculator",
+   "previous": "Surface Temperature Factor (fRsi) Calculator (BS EN ISO 13788, BRE IP 1/06)",
+   "current": "Surface Temperature Factor (fRsi) Calculator: Mold Risk"
+  },
+  {
+   "slug": "tapered-insulation-slope-calculator",
+   "previous": "Tapered Roof Insulation Slope Calculator",
+   "current": "Tapered Insulation Calculator: Boards, R-Value, Crickets"
+  },
+  {
+   "slug": "temp-fence-wind-ballast-calculator",
+   "previous": "Temporary Fence Wind Load Overturning Ballast Calculator",
+   "current": "Temporary Fence Ballast Calculator: Tipping and Sliding"
+  },
+  {
+   "slug": "temporary-needle-prop-load-calculator",
+   "previous": "Needle and Prop Load Calculator (Temporary Masonry Support)",
+   "current": "Needle and Prop Load Calculator"
+  },
+  {
+   "slug": "theater-sightline-riser-calculator",
+   "previous": "Theater Riser Height Calculator (Sightline C-Value Method)",
+   "current": "Theater Riser Calculator: Every Row, by C-Value"
+  },
+  {
+   "slug": "trailer-ramp-length-calculator",
+   "previous": "Trailer Ramp Length Calculator",
+   "current": "Ramp Length Calculator: Trailer, Truck, Shed or Wheelchair"
+  },
+  {
+   "slug": "tree-root-protection-area-calculator",
+   "previous": "Tree Root Protection Area Calculator (BS 5837 RPA and AS 4970 Notional Root Zone)",
+   "current": "Tree Root Zone Calculator: How Close Can You Dig"
+  },
+  {
+   "slug": "trench-safety-slope-calculator",
+   "previous": "Trench Sloping & Excavation Width Calculator",
+   "current": "Trench and Excavation Slope Calculator (OSHA)"
+  },
+  {
+   "slug": "truss-heel-height-calculator",
+   "previous": "Roof Truss Raised-Heel Height Calculator",
+   "current": "Raised-Heel Truss Height Calculator"
+  },
+  {
+   "slug": "underlayment-cap-nail-calculator",
+   "previous": "Synthetic Underlayment Cap Nail Calculator (Lap and Field Pattern, Standard or High Wind)",
+   "current": "Cap Nail Calculator for Synthetic Underlayment"
+  },
+  {
+   "slug": "vibration-isolator-deflection-calculator",
+   "previous": "HVAC Vibration Isolation Spring Static Deflection Calculator",
+   "current": "Vibration Isolator Calculator: Deflection and Efficiency"
+  },
+  {
+   "slug": "wall-formwork-calculator",
+   "previous": "Wall Formwork and Shuttering Calculator (Form Area, Ties, Wales and Studs for a Poured Wall)",
+   "current": "Formwork Calculator: Pressure, Ties and Sheets (ACI 347R)"
+  },
+  {
+   "slug": "wallpaper-calculator",
+   "previous": "Wallpaper Calculator",
+   "current": "Wallpaper Calculator: Rolls by Drops and Pattern Repeat"
+  },
+  {
+   "slug": "wet-room-floor-fall-calculator",
+   "previous": "Wet Room and Curbless Shower Floor Fall Calculator",
+   "current": "Shower Floor Slope Calculator: Curbless and Wet Rooms"
+  },
+  {
+   "slug": "wire-pulling-tension-calculator",
+   "previous": "Cable Pulling Tension Calculator (Straight Run)",
+   "current": "Cable Pulling Tension Calculator with Sidewall Pressure"
+  },
+  {
+   "slug": "woodwork-paint-calculator",
+   "previous": "Woodwork Paint Calculator",
+   "current": "Trim Paint Calculator: Doors, Frames and Baseboards"
+  }
+ ],
+ "calculator_version_changes": [
+  {
+   "slug": "aac-thin-bed-mortar-calculator",
+   "previous": "1.1.0",
+   "current": "2.1.0"
+  },
+  {
+   "slug": "ac-size-calculator",
+   "previous": "1.1.1",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "access-floor-panel-count-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "accessories-per-item-calculator",
+   "previous": "1.0.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "aggregate-moisture-correction-calculator",
+   "previous": "1.0.0",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "anchor-bolt-sill-plate-count-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "arch-brick-wedge-taper-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "asphalt-crack-filler-calculator",
+   "previous": "1.0.1",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "attic-baffle-count-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "attic-insulation-upgrade-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "backer-board-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "baseboard-trim-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "blown-insulation-bag-calculator",
+   "previous": "1.1.0",
+   "current": "2.1.0"
+  },
+  {
+   "slug": "board-and-batten-siding-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "bolt-group-shear-bearing-capacity-calculator",
+   "previous": "1.0.1",
+   "current": "2.1.0"
+  },
+  {
+   "slug": "boulder-weight-calculator",
+   "previous": "1.0.0",
+   "current": "1.0.1"
+  },
+  {
+   "slug": "breaker-size-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "brick-anchor-spacing-calculator",
+   "previous": "1.0.1",
+   "current": "1.0.2"
+  },
+  {
+   "slug": "brick-calculator",
+   "previous": "2.2.1",
+   "current": "2.7.0"
+  },
+  {
+   "slug": "carpet-roll-length-calculator",
+   "previous": "1.1.1",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "ceiling-tile-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "cfm-ventilation-calculator",
+   "previous": "1.0.1",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "chicken-coop-run-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "cmu-bond-beam-block-count-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "cmu-equivalent-thickness-calculator",
+   "previous": "1.0.2",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "column-formwork-pressure-calculator",
+   "previous": "1.3.0",
+   "current": "1.4.0"
+  },
+  {
+   "slug": "combustion-air-free-area-calculator",
+   "previous": "1.1.2",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "concrete-bag-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "concrete-calculator",
+   "previous": "1.2.0",
+   "current": "1.7.0"
+  },
+  {
+   "slug": "concrete-control-joint-spacing-calculator",
+   "previous": "1.0.1",
+   "current": "3.0.0"
+  },
+  {
+   "slug": "concrete-elastic-modulus-calculator",
+   "previous": "1.2.2",
+   "current": "1.3.0"
+  },
+  {
+   "slug": "concrete-mix-design-calculator",
+   "previous": "1.0.0",
+   "current": "1.0.1"
+  },
+  {
+   "slug": "conduit-bend-length-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "cone-frustum-development-calculator",
+   "previous": "1.0.0",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "continuous-footing-grade-beam-calculator",
+   "previous": "1.1.0",
+   "current": "1.3.0"
+  },
+  {
+   "slug": "copper-aluminum-wire-equivalent-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "crack-isolation-membrane-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "crane-mat-bearing-pressure-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "crawl-space-vent-calculator",
+   "previous": "1.0.1",
+   "current": "1.0.2"
+  },
+  {
+   "slug": "curb-gutter-volume-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "debris-weight-volume-conversion-calculator",
+   "previous": "1.1.2",
+   "current": "1.4.0"
+  },
+  {
+   "slug": "deck-board-calculator",
+   "previous": "1.2.0",
+   "current": "1.4.0"
+  },
+  {
+   "slug": "deck-connector-count-calculator",
+   "previous": "1.0.0",
+   "current": "1.0.1"
+  },
+  {
+   "slug": "deck-footing-calculator",
+   "previous": "1.0.1",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "deck-stain-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "dehumidifier-pulldown-calculator",
+   "previous": "1.0.1",
+   "current": "1.0.2"
+  },
+  {
+   "slug": "demolition-bulk-volume-swell-calculator",
+   "previous": "1.1.2",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "design-vehicle-turning-path-calculator",
+   "previous": "1.0.0",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "dhw-recirculation-flow-calculator",
+   "previous": "1.1.1",
+   "current": "1.1.2"
+  },
+  {
+   "slug": "dog-fence-wire-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "door-window-casing-calculator",
+   "previous": "1.1.1",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "drawing-scale-calculator",
+   "previous": "1.0.0",
+   "current": "1.0.1"
+  },
+  {
+   "slug": "drip-edge-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "driveway-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "drop-ceiling-grid-calculator",
+   "previous": "1.0.1",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "drywall-calculator",
+   "previous": "1.4.0",
+   "current": "1.8.0"
+  },
+  {
+   "slug": "drywall-ceiling-fastening-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.1"
+  },
+  {
+   "slug": "drywall-corner-bead-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "drywall-joint-compound-calculator",
+   "previous": "1.1.0",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "drywall-kerf-cut-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "drywall-screw-count-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "duct-fitting-equivalent-length-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "duct-hanger-spacing-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "electrical-load-calculator",
+   "previous": "1.0.1",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "electrical-panel-load-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "electrical-room-heat-load-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.1"
+  },
+  {
+   "slug": "electrical-working-clearance-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "epdm-seam-tape-calculator",
+   "previous": "1.0.1",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "epoxy-broadcast-additive-calculator",
+   "previous": "1.0.0",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "epoxy-floor-coating-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "ev-charger-circuit-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "fence-calculator",
+   "previous": "1.1.1",
+   "current": "1.3.0"
+  },
+  {
+   "slug": "fence-panel-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "fiber-cement-corner-post-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "fiber-cement-reveal-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "fire-rated-glazing-clearance-lookup",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "fireplace-hearth-size-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "firewood-cord-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "flashing-trim-sheet-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.1"
+  },
+  {
+   "slug": "float-and-set-plaster-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "floor-primer-dilution-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "floor-tile-calculator",
+   "previous": "1.0.3",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "floor-transition-strip-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "floor-underlayment-roll-calculator",
+   "previous": "1.1.1",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "flooring-calculator",
+   "previous": "1.1.1",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "foam-board-insulation-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "formwork-brace-force-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "formwork-tie-spacing-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "foundation-frost-insulation-calculator",
+   "previous": "1.0.1",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "french-drain-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "furnace-sizing-calculator",
+   "previous": "1.0.1",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "gabion-basket-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "gas-pipe-capacity-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "gas-pipe-sizing-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "glass-balustrade-stress-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "glass-panel-weight-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "gravel-calculator",
+   "previous": "1.1.1",
+   "current": "1.3.0"
+  },
+  {
+   "slug": "grease-trap-sizing-calculator",
+   "previous": "1.1.1",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "grout-calculator",
+   "previous": "1.0.1",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "gutter-calculator",
+   "previous": "1.1.0",
+   "current": "1.3.0"
+  },
+  {
+   "slug": "gutter-fittings-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "gutter-hanger-spacing-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "haul-cycle-time-calculator",
+   "previous": "1.1.0",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "heat-trace-cable-calculator",
+   "previous": "1.1.0",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "hvac-condensate-drain-slope-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "insulation-batt-calculator",
+   "previous": "1.1.2",
+   "current": "1.3.0"
+  },
+  {
+   "slug": "irrigation-zone-calculator",
+   "previous": "1.1.1",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "king-post-truss-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "kitchen-unit-run-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "landing-stair-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "ledger-lag-screw-count-calculator",
+   "previous": "1.0.1",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "lime-mortar-mix-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "livestock-fence-wire-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "lumen-method-lighting-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "manual-j-screening-calculator",
+   "previous": "1.2.0",
+   "current": "1.3.0"
+  },
+  {
+   "slug": "masking-and-protection-calculator",
+   "previous": "1.0.1",
+   "current": "1.0.2"
+  },
+  {
+   "slug": "masonry-control-joint-spacing-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "masonry-grout-mix-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "masonry-shear-capacity-calculator",
+   "previous": "1.1.2",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "masonry-water-repellent-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "material-weight-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "metalwork-railing-paint-calculator",
+   "previous": "1.0.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "modified-plasticity-index-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "mortar-mix-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "mulch-calculator",
+   "previous": "1.0.1",
+   "current": "1.0.3"
+  },
+  {
+   "slug": "one-way-slab-thickness-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "opening-flashing-membrane-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "outlet-spacing-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "paint-calculator",
+   "previous": "1.3.0",
+   "current": "1.5.0"
+  },
+  {
+   "slug": "paint-primer-calculator",
+   "previous": "1.2.0",
+   "current": "1.3.0"
+  },
+  {
+   "slug": "paint-tint-ratio-calculator",
+   "previous": "1.0.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "pallet-storage-capacity-calculator",
+   "previous": "1.0.2",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "parapet-height-thickness-ratio-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "pavement-dowel-bar-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "paver-base-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "paver-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "paver-polymeric-sand-calculator",
+   "previous": "1.0.2",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "pergola-post-spacing-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "plant-spacing-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "plate-block-shear-net-section-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "polycarbonate-roof-sheet-calculator",
+   "previous": "1.0.0",
+   "current": "1.0.1"
+  },
+  {
+   "slug": "pool-chlorine-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "pool-volume-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "post-hole-concrete-calculator",
+   "previous": "1.0.1",
+   "current": "1.0.2"
+  },
+  {
+   "slug": "proctor-compaction-percentage-calculator",
+   "previous": "1.1.1",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "pump-drawdown-time-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "pv-mounting-rail-clamp-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "r-value-calculator",
+   "previous": "1.1.0",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "rankine-passive-pressure-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "rc-beam-moment-capacity-calculator",
+   "previous": "1.0.1",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "rebar-calculator",
+   "previous": "1.4.0",
+   "current": "1.7.0"
+  },
+  {
+   "slug": "rebar-chair-count-calculator",
+   "previous": "1.0.1",
+   "current": "1.0.2"
+  },
+  {
+   "slug": "rebar-standard-hook-calculator",
+   "previous": "1.0.2",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "rectangular-duct-surface-area-calculator",
+   "previous": "1.0.1",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "render-plaster-mix-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.1"
+  },
+  {
+   "slug": "retaining-wall-block-calculator",
+   "previous": "1.2.0",
+   "current": "1.3.0"
+  },
+  {
+   "slug": "rim-joist-insulation-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "road-salt-tons-to-cubic-yards-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "roof-batten-spacing-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.1"
+  },
+  {
+   "slug": "roof-curb-flashing-calculator",
+   "previous": "1.0.0",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "roof-ice-dam-membrane-calculator",
+   "previous": "1.0.1",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "roof-paver-pedestal-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "roof-scupper-sizing-calculator",
+   "previous": "1.1.0",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "roof-snow-drift-surcharge-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "roof-tile-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "roof-truss-spacing-calculator",
+   "previous": "1.0.1",
+   "current": "1.0.2"
+  },
+  {
+   "slug": "roof-uplift-zone-pressure-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "roofing-shingle-calculator",
+   "previous": "1.1.1",
+   "current": "1.5.0"
+  },
+  {
+   "slug": "roofing-underlayment-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "sandbag-calculator",
+   "previous": "1.0.1",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "scissor-truss-chord-geometry-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "sediment-basin-sizing-calculator",
+   "previous": "1.1.0",
+   "current": "1.1.1"
+  },
+  {
+   "slug": "seismic-reinforcement-ratio-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "shaftwall-limiting-height-calculator",
+   "previous": "1.1.0",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "ship-ladder-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "siding-fastener-count-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "skim-coat-plaster-calculator",
+   "previous": "1.0.0",
+   "current": "1.0.1"
+  },
+  {
+   "slug": "skip-and-dumpster-size-calculator",
+   "previous": "1.1.1",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "snow-guard-spacing-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "soakaway-storage-half-emptying-calculator",
+   "previous": "1.0.0",
+   "current": "2.0.1"
+  },
+  {
+   "slug": "spa-hot-tub-volume-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "spiral-stair-helix-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "spt-overburden-correction-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "square-feet-to-bricks-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "square-footage-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.1"
+  },
+  {
+   "slug": "stair-stringer-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "steel-beam-camber-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "stepped-foundation-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "stockpile-volume-calculator",
+   "previous": "1.0.0",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "stone-slab-weight-calculator",
+   "previous": "1.0.0",
+   "current": "1.0.1"
+  },
+  {
+   "slug": "stucco-3coat-volume-calculator",
+   "previous": "1.1.2",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "stucco-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "surface-temperature-factor-frsi-calculator",
+   "previous": "1.0.0",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "tapered-insulation-slope-calculator",
+   "previous": "1.0.1",
+   "current": "2.1.0"
+  },
+  {
+   "slug": "temp-fence-wind-ballast-calculator",
+   "previous": "1.0.2",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "temporary-needle-prop-load-calculator",
+   "previous": "1.0.0",
+   "current": "1.0.1"
+  },
+  {
+   "slug": "theater-sightline-riser-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "thinset-mortar-calculator",
+   "previous": "1.0.2",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "tile-adhesive-calculator",
+   "previous": "1.1.0",
+   "current": "1.3.1"
+  },
+  {
+   "slug": "tile-grout-calculator",
+   "previous": "1.0.2",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "timber-cut-list-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "timber-shear-connector-count-calculator",
+   "previous": "1.0.1",
+   "current": "1.0.2"
+  },
+  {
+   "slug": "trailer-ramp-length-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "transformer-sizing-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "tree-root-protection-area-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "trench-safety-slope-calculator",
+   "previous": "1.2.0",
+   "current": "1.3.0"
+  },
+  {
+   "slug": "truss-heel-height-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "underlayment-cap-nail-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "vibration-isolator-deflection-calculator",
+   "previous": "1.2.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "vinyl-sheet-seam-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "wall-formwork-calculator",
+   "previous": "1.0.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "wall-formwork-pressure-calculator",
+   "previous": "1.3.0",
+   "current": "1.4.0"
+  },
+  {
+   "slug": "wall-plates-headers-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "wallpaper-calculator",
+   "previous": "1.2.1",
+   "current": "1.4.0"
+  },
+  {
+   "slug": "water-meter-sizing-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "waterproofing-membrane-roll-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "waterproofing-protection-board-calculator",
+   "previous": "1.1.2",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "weeping-tile-segment-calculator",
+   "previous": "1.0.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "well-pressure-tank-sizing-calculator",
+   "previous": "1.1.1",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "wet-room-floor-fall-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "wet-room-tanking-calculator",
+   "previous": "1.1.0",
+   "current": "1.3.0"
+  },
+  {
+   "slug": "window-wall-u-factor-calculator",
+   "previous": "1.1.0",
+   "current": "1.1.1"
+  },
+  {
+   "slug": "wire-gauge-to-amperage-calculator",
+   "previous": "1.1.1",
+   "current": "1.1.2"
+  },
+  {
+   "slug": "wire-pulling-tension-calculator",
+   "previous": "1.1.1",
+   "current": "1.1.0"
+  },
+  {
+   "slug": "wood-fence-stain-calculator",
+   "previous": "1.1.0",
+   "current": "1.2.0"
+  },
+  {
+   "slug": "wood-stove-btu-calculator",
+   "previous": "1.0.1",
+   "current": "2.0.0"
+  },
+  {
+   "slug": "woodwork-paint-calculator",
+   "previous": "1.0.0",
+   "current": "1.1.0"
+  }
+ ],
+ "calculator_description_changes": 115,
+ "input_label_changes": [
+  {
+   "slug": "ac-size-calculator",
+   "input": "floorArea",
+   "previous": "Floor area",
+   "current": "Heated and Cooled Floor Area"
+  },
+  {
+   "slug": "ac-size-calculator",
+   "input": "climate",
+   "previous": "Climate",
+   "current": "Nearest Place"
+  },
+  {
+   "slug": "ac-size-calculator",
+   "input": "insulation",
+   "previous": "Insulation and airtightness",
+   "current": "Insulation and Airtightness"
+  },
+  {
+   "slug": "ac-size-calculator",
+   "input": "sunExposure",
+   "previous": "Sun exposure",
+   "current": "Sun on the Windows"
+  },
+  {
+   "slug": "ac-size-calculator",
+   "input": "occupants",
+   "previous": "Regular occupants",
+   "current": "People Living There"
+  },
+  {
+   "slug": "ac-size-calculator",
+   "input": "kitchen",
+   "previous": "Includes a kitchen",
+   "current": "Is It a Kitchen?"
+  },
+  {
+   "slug": "aggregate-moisture-correction-calculator",
+   "input": "fineTotalPct",
+   "previous": "Sand total moisture",
+   "current": "Sand total moisture (%)"
+  },
+  {
+   "slug": "aggregate-moisture-correction-calculator",
+   "input": "fineAbsorptionPct",
+   "previous": "Sand absorption",
+   "current": "Sand absorption (%)"
+  },
+  {
+   "slug": "aggregate-moisture-correction-calculator",
+   "input": "coarseTotalPct",
+   "previous": "Coarse total moisture",
+   "current": "Coarse total moisture (%)"
+  },
+  {
+   "slug": "aggregate-moisture-correction-calculator",
+   "input": "coarseAbsorptionPct",
+   "previous": "Coarse absorption",
+   "current": "Coarse absorption (%)"
+  },
+  {
+   "slug": "blown-insulation-bag-calculator",
+   "input": "depth",
+   "previous": "Target Installed Depth",
+   "current": "Target Settled Depth"
+  },
+  {
+   "slug": "blown-insulation-bag-calculator",
+   "input": "bagYieldVolume",
+   "previous": "Bag Coverage Yield at This Depth (per bag)",
+   "current": "Your Bag's Own Yield (0 uses the material's chart)"
+  },
+  {
+   "slug": "brick-calculator",
+   "input": "wallLength",
+   "previous": "Wall Length",
+   "current": "Wall length"
+  },
+  {
+   "slug": "brick-calculator",
+   "input": "wallHeight",
+   "previous": "Wall Height",
+   "current": "Wall height"
+  },
+  {
+   "slug": "brick-calculator",
+   "input": "wasteFactorPercent",
+   "previous": "Waste Factor (%)",
+   "current": "Waste (%)"
+  },
+  {
+   "slug": "brick-calculator",
+   "input": "doorCount",
+   "previous": "Doors in the wall",
+   "current": "Doors"
+  },
+  {
+   "slug": "brick-calculator",
+   "input": "windowCount",
+   "previous": "Windows in the wall",
+   "current": "Windows"
+  },
+  {
+   "slug": "ceiling-tile-calculator",
+   "input": "wastePercent",
+   "previous": "Border-Cut Allowance (%)",
+   "current": "Spare Allowance (%)"
+  },
+  {
+   "slug": "column-formwork-pressure-calculator",
+   "input": "cementCoefficient",
+   "previous": "Cement/Admixture Coefficient Cc (1.0 = Ordinary Cement No Retarder; 1.2 = With Retarder OR High Slag/Fly-Ash No Retarder; 1.4 = High Slag/Fly-Ash WITH Retarder)",
+   "current": "Chemistry coefficient Cc of the mix"
+  },
+  {
+   "slug": "concrete-calculator",
+   "input": "slabLength",
+   "previous": "Slab Length",
+   "current": "Slab length"
+  },
+  {
+   "slug": "concrete-calculator",
+   "input": "slabWidth",
+   "previous": "Slab Width",
+   "current": "Slab width"
+  },
+  {
+   "slug": "concrete-calculator",
+   "input": "slabThickness",
+   "previous": "Slab Thickness",
+   "current": "Slab thickness"
+  },
+  {
+   "slug": "concrete-calculator",
+   "input": "wasteFactorPercent",
+   "previous": "Waste Factor (%)",
+   "current": "Waste (%)"
+  },
+  {
+   "slug": "concrete-calculator",
+   "input": "subBaseDepth",
+   "previous": "Sub-base depth (0 for none)",
+   "current": "Stone under the slab (0 for none)"
+  },
+  {
+   "slug": "concrete-calculator",
+   "input": "subBaseCompaction",
+   "previous": "Sub-base compaction allowance (%)",
+   "current": "Extra stone for rolling (%)"
+  },
+  {
+   "slug": "concrete-calculator",
+   "input": "formBoardDepth",
+   "previous": "Form board depth (its face width)",
+   "current": "Form board width (0 for none)"
+  },
+  {
+   "slug": "concrete-calculator",
+   "input": "reinforcement",
+   "previous": "Reinforcement to count",
+   "current": "Mesh or bars to count"
+  },
+  {
+   "slug": "conduit-bend-length-calculator",
+   "input": "straightRunLength",
+   "previous": "Straight Run Length (Sum of All Straight Segments)",
+   "current": "Straight Parts, Added Up"
+  },
+  {
+   "slug": "conduit-bend-length-calculator",
+   "input": "bendCount",
+   "previous": "Number of 90° Bends",
+   "current": "90° Bends"
+  },
+  {
+   "slug": "conduit-bend-length-calculator",
+   "input": "bendRadius",
+   "previous": "Bend Radius",
+   "current": "Radius of the Bends"
+  },
+  {
+   "slug": "deck-board-calculator",
+   "input": "deckLength",
+   "previous": "Deck Length",
+   "current": "Deck length"
+  },
+  {
+   "slug": "deck-board-calculator",
+   "input": "deckWidth",
+   "previous": "Deck Width",
+   "current": "Deck width"
+  },
+  {
+   "slug": "deck-board-calculator",
+   "input": "boardLengthFt",
+   "previous": "Board Length",
+   "current": "Board length"
+  },
+  {
+   "slug": "deck-board-calculator",
+   "input": "boardWidth",
+   "previous": "Board Width",
+   "current": "Board width"
+  },
+  {
+   "slug": "deck-board-calculator",
+   "input": "wastePercent",
+   "previous": "Board waste (%)",
+   "current": "Waste (%)"
+  },
+  {
+   "slug": "deck-board-calculator",
+   "input": "joistSpacing",
+   "previous": "Joist spacing (centers)",
+   "current": "Joists apart"
+  },
+  {
+   "slug": "drywall-calculator",
+   "input": "measureBy",
+   "previous": "Walls to Board",
+   "current": "What to Board"
+  },
+  {
+   "slug": "drywall-calculator",
+   "input": "roomLength",
+   "previous": "Room Length",
+   "current": "Room length"
+  },
+  {
+   "slug": "drywall-calculator",
+   "input": "roomWidth",
+   "previous": "Room Width",
+   "current": "Room width"
+  },
+  {
+   "slug": "drywall-calculator",
+   "input": "wallHeight",
+   "previous": "Wall Height",
+   "current": "Wall height"
+  },
+  {
+   "slug": "drywall-calculator",
+   "input": "doorCount",
+   "previous": "Number of Doors",
+   "current": "Doors"
+  },
+  {
+   "slug": "drywall-calculator",
+   "input": "windowCount",
+   "previous": "Number of Windows",
+   "current": "Windows"
+  },
+  {
+   "slug": "drywall-calculator",
+   "input": "doorArea",
+   "previous": "Area of One Door",
+   "current": "Area of one door"
+  },
+  {
+   "slug": "drywall-calculator",
+   "input": "windowArea",
+   "previous": "Area of One Window",
+   "current": "Area of one window"
+  },
+  {
+   "slug": "drywall-calculator",
+   "input": "wasteFactorPercent",
+   "previous": "Waste Factor (%)",
+   "current": "Waste (%)"
+  },
+  {
+   "slug": "drywall-calculator",
+   "input": "boardSize",
+   "previous": "Board Size",
+   "current": "Board size"
+  },
+  {
+   "slug": "drywall-calculator",
+   "input": "layers",
+   "previous": "Layers of Board",
+   "current": "Layers of board"
+  },
+  {
+   "slug": "drywall-calculator",
+   "input": "hangDirection",
+   "previous": "Boards Hung",
+   "current": "Boards hung"
+  },
+  {
+   "slug": "drywall-ceiling-fastening-calculator",
+   "input": "screwSpacing",
+   "previous": "Screw Spacing (Grid, Each Direction)",
+   "current": "Screw Spacing"
+  },
+  {
+   "slug": "drywall-screw-count-calculator",
+   "input": "fieldSpacing",
+   "previous": "Field Screw Spacing (Grid, Each Direction)",
+   "current": "Your Own Field Grid (0 follows the surface)"
+  },
+  {
+   "slug": "duct-fitting-equivalent-length-calculator",
+   "input": "elbow90EqLen",
+   "previous": "Equivalent Length per 90° Elbow (from SMACNA Table)",
+   "current": "Your Own Length per Elbow, Zero to Use the Table"
+  },
+  {
+   "slug": "duct-fitting-equivalent-length-calculator",
+   "input": "teeEqLen",
+   "previous": "Equivalent Length per Tee (from SMACNA Table)",
+   "current": "Equivalent Length per Tee or Branch"
+  },
+  {
+   "slug": "duct-hanger-spacing-calculator",
+   "input": "maxHangerSpacing",
+   "previous": "Maximum Hanger Spacing (per SMACNA Table, by Duct Size/Gauge)",
+   "current": "Your Own Largest Spacing, Zero to Use the Table"
+  },
+  {
+   "slug": "electrical-room-heat-load-calculator",
+   "input": "lossPercent",
+   "previous": "Total Loss Percentage (%, Typically 1-2% for Dry-Type)",
+   "current": "Transformer Loss You Know (% of Rating, Zero for the Page's Own)"
+  },
+  {
+   "slug": "epdm-seam-tape-calculator",
+   "input": "seamLength",
+   "previous": "Total Seam Length",
+   "current": "Total Seam Length (0 to work it out)"
+  },
+  {
+   "slug": "float-and-set-plaster-calculator",
+   "input": "undercoatDensity",
+   "previous": "Undercoat applied density",
+   "current": "Undercoat powder per volume laid"
+  },
+  {
+   "slug": "float-and-set-plaster-calculator",
+   "input": "finishDensity",
+   "previous": "Finish applied density",
+   "current": "Finish powder per volume laid"
+  },
+  {
+   "slug": "flooring-calculator",
+   "input": "roomLength",
+   "previous": "Room Length",
+   "current": "Room length"
+  },
+  {
+   "slug": "flooring-calculator",
+   "input": "roomWidth",
+   "previous": "Room Width",
+   "current": "Room width"
+  },
+  {
+   "slug": "flooring-calculator",
+   "input": "materialType",
+   "previous": "Material & Layout",
+   "current": "Flooring and layout"
+  },
+  {
+   "slug": "flooring-calculator",
+   "input": "otherRoomsArea",
+   "previous": "Other Rooms, Total Area",
+   "current": "Other rooms, total area"
+  },
+  {
+   "slug": "flooring-calculator",
+   "input": "underlayRollArea",
+   "previous": "Underlayment Roll Coverage",
+   "current": "One underlayment roll covers"
+  },
+  {
+   "slug": "flooring-calculator",
+   "input": "doorwayWidth",
+   "previous": "Doorway Width",
+   "current": "Doorway width"
+  },
+  {
+   "slug": "foundation-frost-insulation-calculator",
+   "input": "targetRValue",
+   "previous": "Target R-Value (Per Frost-Protection Design)",
+   "current": "Your Own R-Value, Zero for the Code's Table"
+  },
+  {
+   "slug": "foundation-frost-insulation-calculator",
+   "input": "rValuePerInch",
+   "previous": "Board R-Value per Inch",
+   "current": "Your Board's R an Inch, Zero for the Code's Figure"
+  },
+  {
+   "slug": "french-drain-calculator",
+   "input": "trenchLength",
+   "previous": "Trench Length",
+   "current": "Trench length"
+  },
+  {
+   "slug": "french-drain-calculator",
+   "input": "trenchWidth",
+   "previous": "Trench Width",
+   "current": "Trench width"
+  },
+  {
+   "slug": "french-drain-calculator",
+   "input": "trenchDepth",
+   "previous": "Trench Depth",
+   "current": "Trench depth"
+  },
+  {
+   "slug": "french-drain-calculator",
+   "input": "pipeDiameter",
+   "previous": "Drain Pipe Diameter",
+   "current": "Pipe diameter"
+  },
+  {
+   "slug": "french-drain-calculator",
+   "input": "allowancePercent",
+   "previous": "Gravel Allowance (%)",
+   "current": "Extra stone (%)"
+  },
+  {
+   "slug": "furnace-sizing-calculator",
+   "input": "houseArea",
+   "previous": "Conditioned House Area",
+   "current": "Heated Floor Area"
+  },
+  {
+   "slug": "furnace-sizing-calculator",
+   "input": "climateFactor",
+   "previous": "Climate Zone",
+   "current": "Winter"
+  },
+  {
+   "slug": "glass-balustrade-stress-calculator",
+   "input": "glassThickness",
+   "previous": "Glass Thickness",
+   "current": "Least Glass Thickness"
+  },
+  {
+   "slug": "gravel-calculator",
+   "input": "compactionPercent",
+   "previous": "Compaction allowance (%)",
+   "current": "Extra for settling (%)"
+  },
+  {
+   "slug": "grease-trap-sizing-calculator",
+   "input": "retentionTime",
+   "previous": "Retention Time (minutes, Typically 2 per PDI-G101)",
+   "current": "Minutes Held"
+  },
+  {
+   "slug": "grease-trap-sizing-calculator",
+   "input": "storageFactor",
+   "previous": "Storage Factor (Typically 1.7 for Full-Service Restaurants)",
+   "current": "Extra Room"
+  },
+  {
+   "slug": "grout-calculator",
+   "input": "groutDensity",
+   "previous": "Grout density (mixed)",
+   "current": "Weight of mixed grout"
+  },
+  {
+   "slug": "grout-calculator",
+   "input": "wastePercent",
+   "previous": "Waste allowance",
+   "current": "Waste (%)"
+  },
+  {
+   "slug": "hvac-condensate-drain-slope-calculator",
+   "input": "drainLength",
+   "previous": "Condensate Drain Line Length",
+   "current": "Length of the Drain"
+  },
+  {
+   "slug": "insulation-batt-calculator",
+   "input": "areaLength",
+   "previous": "Area Length",
+   "current": "Length"
+  },
+  {
+   "slug": "insulation-batt-calculator",
+   "input": "areaWidth",
+   "previous": "Area Width",
+   "current": "Height or width"
+  },
+  {
+   "slug": "insulation-batt-calculator",
+   "input": "coveragePerPackageSqft",
+   "previous": "Package coverage",
+   "current": "One pack covers"
+  },
+  {
+   "slug": "insulation-batt-calculator",
+   "input": "wasteFactorPercent",
+   "previous": "Waste Factor (%)",
+   "current": "Waste (%)"
+  },
+  {
+   "slug": "insulation-batt-calculator",
+   "input": "layerOneR",
+   "previous": "First Layer R-Value",
+   "current": "First layer's R"
+  },
+  {
+   "slug": "insulation-batt-calculator",
+   "input": "layerTwoR",
+   "previous": "Second Layer R-Value",
+   "current": "Second layer's R"
+  },
+  {
+   "slug": "liquid-waterproofing-volume-calculator",
+   "input": "solidsContent",
+   "previous": "Product Solids Content (%)",
+   "current": "Product Solids Content by Volume (%)"
+  },
+  {
+   "slug": "masonry-water-repellent-calculator",
+   "input": "openingsArea",
+   "previous": "Openings Deducted",
+   "current": "Openings Still in That Area"
+  },
+  {
+   "slug": "one-way-slab-thickness-calculator",
+   "input": "span",
+   "previous": "Clear Span",
+   "current": "Span, Center to Center of the Supports"
+  },
+  {
+   "slug": "outlet-spacing-calculator",
+   "input": "wallLength",
+   "previous": "Wall Run Length",
+   "current": "Wall Space 1"
+  },
+  {
+   "slug": "paint-calculator",
+   "input": "roomLength",
+   "previous": "Room Length",
+   "current": "Room length"
+  },
+  {
+   "slug": "paint-calculator",
+   "input": "roomWidth",
+   "previous": "Room Width",
+   "current": "Room width"
+  },
+  {
+   "slug": "paint-calculator",
+   "input": "wallHeight",
+   "previous": "Wall Height",
+   "current": "Wall height"
+  },
+  {
+   "slug": "paint-calculator",
+   "input": "doorCount",
+   "previous": "Number of Doors",
+   "current": "Doors"
+  },
+  {
+   "slug": "paint-calculator",
+   "input": "windowCount",
+   "previous": "Number of Windows",
+   "current": "Windows"
+  },
+  {
+   "slug": "paint-calculator",
+   "input": "doorArea",
+   "previous": "Area of One Door",
+   "current": "Area of one door"
+  },
+  {
+   "slug": "paint-calculator",
+   "input": "windowArea",
+   "previous": "Area of One Window",
+   "current": "Area of one window"
+  },
+  {
+   "slug": "paint-calculator",
+   "input": "coats",
+   "previous": "Number of Coats",
+   "current": "Coats"
+  },
+  {
+   "slug": "paint-calculator",
+   "input": "coveragePerSqm",
+   "previous": "Paint Coverage",
+   "current": "Spread rate, from the can"
+  },
+  {
+   "slug": "paint-calculator",
+   "input": "paintCeiling",
+   "previous": "Ceiling Too",
+   "current": "Ceiling"
+  },
+  {
+   "slug": "paint-calculator",
+   "input": "primerCoats",
+   "previous": "Primer or Sealer Coats",
+   "current": "Coats of primer"
+  },
+  {
+   "slug": "paver-calculator",
+   "input": "patioLength",
+   "previous": "Patio Length",
+   "current": "Length"
+  },
+  {
+   "slug": "paver-calculator",
+   "input": "patioWidth",
+   "previous": "Patio Width",
+   "current": "Width"
+  },
+  {
+   "slug": "paver-calculator",
+   "input": "deductArea",
+   "previous": "Area Left Unpaved",
+   "current": "Left unpaved"
+  },
+  {
+   "slug": "paver-calculator",
+   "input": "paverLength",
+   "previous": "Paver Length",
+   "current": "Paver length"
+  },
+  {
+   "slug": "paver-calculator",
+   "input": "paverWidth",
+   "previous": "Paver Width",
+   "current": "Paver width"
+  },
+  {
+   "slug": "paver-calculator",
+   "input": "wasteFactorPercent",
+   "previous": "Waste Factor (%)",
+   "current": "Waste (%)"
+  },
+  {
+   "slug": "proctor-compaction-percentage-calculator",
+   "input": "fieldDryDensity",
+   "previous": "Field Dry Density",
+   "current": "Density, Test 1"
+  },
+  {
+   "slug": "proctor-compaction-percentage-calculator",
+   "input": "maxProctorDensity",
+   "previous": "Laboratory Maximum Proctor Density",
+   "current": "Laboratory Maximum Dry Density"
+  },
+  {
+   "slug": "proctor-compaction-percentage-calculator",
+   "input": "requiredCompactionPercent",
+   "previous": "Specified Minimum Compaction (%)",
+   "current": "Least Compaction Asked For (%)"
+  },
+  {
+   "slug": "rankine-passive-pressure-calculator",
+   "input": "embedmentDepth",
+   "previous": "Embedment Depth (Passive Soil Height)",
+   "current": "Height of Soil Against the Wall"
+  },
+  {
+   "slug": "rebar-calculator",
+   "input": "slabLength",
+   "previous": "Slab Length",
+   "current": "Slab length"
+  },
+  {
+   "slug": "rebar-calculator",
+   "input": "slabWidth",
+   "previous": "Slab Width",
+   "current": "Slab width"
+  },
+  {
+   "slug": "rebar-calculator",
+   "input": "gridSpacingIn",
+   "previous": "Grid Spacing (on-center)",
+   "current": "Spacing"
+  },
+  {
+   "slug": "rebar-calculator",
+   "input": "lapSplicePercent",
+   "previous": "Offcut allowance (%)",
+   "current": "Offcuts (%)"
+  },
+  {
+   "slug": "rebar-calculator",
+   "input": "edgeCover",
+   "previous": "Edge cover to the bars (0 for none)",
+   "current": "Cover at the edges"
+  },
+  {
+   "slug": "rebar-calculator",
+   "input": "lapLength",
+   "previous": "Lap length at each splice, for the schedule",
+   "current": "Lap"
+  },
+  {
+   "slug": "rebar-standard-hook-calculator",
+   "input": "confinement",
+   "previous": "Confining Reinforcement at the Hook",
+   "current": "Ties Round the Hook"
+  },
+  {
+   "slug": "rebar-standard-hook-calculator",
+   "input": "location",
+   "previous": "Where the Hook Terminates",
+   "current": "Where the Hook Stands"
+  },
+  {
+   "slug": "rebar-standard-hook-calculator",
+   "input": "epoxyCoated",
+   "previous": "Epoxy Coating",
+   "current": "Coating"
+  },
+  {
+   "slug": "rebar-standard-hook-calculator",
+   "input": "lightweightFactor",
+   "previous": "Lightweight Concrete Factor (lambda)",
+   "current": "Lightweight Concrete Factor λ"
+  },
+  {
+   "slug": "road-salt-tons-to-cubic-yards-calculator",
+   "input": "tons",
+   "previous": "Road Salt weight (short tons)",
+   "current": "Salt, in US tons"
+  },
+  {
+   "slug": "road-salt-tons-to-cubic-yards-calculator",
+   "input": "cubicYards",
+   "previous": "Road Salt volume (yd³)",
+   "current": "Salt, in cubic yards"
+  },
+  {
+   "slug": "roof-curb-flashing-calculator",
+   "input": "curbPerimeter",
+   "previous": "Curb Perimeter",
+   "current": "Curb Perimeter (0 to use the sizes)"
+  },
+  {
+   "slug": "roof-scupper-sizing-calculator",
+   "input": "roofArea",
+   "previous": "Tributary Roof Area",
+   "current": "Roof Area Draining Here"
+  },
+  {
+   "slug": "roof-scupper-sizing-calculator",
+   "input": "sizingFactor",
+   "previous": "Sizing Factor (opening per area of roof, from the local rainfall table)",
+   "current": "Your Own Factor, Zero to Work From the Rain"
+  },
+  {
+   "slug": "roofing-shingle-calculator",
+   "input": "footprintLength",
+   "previous": "Roof Footprint Length",
+   "current": "House length"
+  },
+  {
+   "slug": "roofing-shingle-calculator",
+   "input": "footprintWidth",
+   "previous": "Roof Footprint Width",
+   "current": "House width"
+  },
+  {
+   "slug": "roofing-shingle-calculator",
+   "input": "pitch",
+   "previous": "Roof Pitch",
+   "current": "Pitch"
+  },
+  {
+   "slug": "roofing-shingle-calculator",
+   "input": "wasteFactorPercent",
+   "previous": "Waste Factor (%)",
+   "current": "Waste (%)"
+  },
+  {
+   "slug": "roofing-shingle-calculator",
+   "input": "underlaymentRollArea",
+   "previous": "Underlayment Roll Coverage",
+   "current": "One underlayment roll covers"
+  },
+  {
+   "slug": "sediment-basin-sizing-calculator",
+   "input": "disturbedArea",
+   "previous": "Disturbed area draining to the basin",
+   "current": "Area draining to the basin"
+  },
+  {
+   "slug": "skim-coat-plaster-calculator",
+   "input": "density",
+   "previous": "Applied density",
+   "current": "Powder per volume laid"
+  },
+  {
+   "slug": "snow-guard-spacing-calculator",
+   "input": "guardSpacing",
+   "previous": "Guard Spacing per Row",
+   "current": "Farthest Spacing Allowed in a Row"
+  },
+  {
+   "slug": "spa-hot-tub-volume-calculator",
+   "input": "spaDiameter",
+   "previous": "Spa Diameter",
+   "current": "Hot Tub Diameter"
+  },
+  {
+   "slug": "spa-hot-tub-volume-calculator",
+   "input": "avgDepth",
+   "previous": "Average Water Depth",
+   "current": "Water Depth"
+  },
+  {
+   "slug": "steel-beam-camber-calculator",
+   "input": "deadLoadDeflection",
+   "previous": "Calculated Dead-Load Deflection",
+   "current": "Dead-Load Deflection You Know, Zero to Work It Out"
+  },
+  {
+   "slug": "stockpile-volume-calculator",
+   "input": "baseCircumference",
+   "previous": "Distance around the toe of the pile",
+   "current": "Distance Around the Toe of the Pile"
+  },
+  {
+   "slug": "stockpile-volume-calculator",
+   "input": "flatToppedWidth",
+   "previous": "Width of any flat top",
+   "current": "Width of Any Flat Top"
+  },
+  {
+   "slug": "surface-temperature-factor-frsi-calculator",
+   "input": "buildingType",
+   "previous": "Building Type (for the Critical Factor)",
+   "current": "Limit to Set Beside It"
+  },
+  {
+   "slug": "tapered-insulation-slope-calculator",
+   "input": "slopeRatio",
+   "previous": "Target Slope Ratio (e.g. 0.02 = 2%, commonly 1/4 in per ft)",
+   "current": "Slope, Rise for Each Unit of Run"
+  },
+  {
+   "slug": "trench-safety-slope-calculator",
+   "input": "depth",
+   "previous": "Excavation depth",
+   "current": "Excavation Depth"
+  },
+  {
+   "slug": "trench-safety-slope-calculator",
+   "input": "bottomWidth",
+   "previous": "Bottom width",
+   "current": "Bottom Width"
+  },
+  {
+   "slug": "trench-safety-slope-calculator",
+   "input": "trenchLength",
+   "previous": "Trench length",
+   "current": "Trench Length"
+  },
+  {
+   "slug": "trench-safety-slope-calculator",
+   "input": "soilType",
+   "previous": "Soil type — as classified by a competent person",
+   "current": "Soil, as a Competent Person Has Classified It"
+  },
+  {
+   "slug": "wall-formwork-pressure-calculator",
+   "input": "cementCoefficient",
+   "previous": "Cement/Admixture Coefficient Cc (1.0 = Ordinary Cement No Retarder; 1.2 = With Retarder OR High Slag/Fly-Ash No Retarder; 1.4 = High Slag/Fly-Ash WITH Retarder)",
+   "current": "Chemistry coefficient Cc of the mix"
+  },
+  {
+   "slug": "wallpaper-calculator",
+   "input": "wallPerimeter",
+   "previous": "Measured Wall Run",
+   "current": "Run of wall"
+  },
+  {
+   "slug": "wallpaper-calculator",
+   "input": "roomLength",
+   "previous": "Room Length",
+   "current": "Room length"
+  },
+  {
+   "slug": "wallpaper-calculator",
+   "input": "roomWidth",
+   "previous": "Room Width",
+   "current": "Room width"
+  },
+  {
+   "slug": "wallpaper-calculator",
+   "input": "wallHeight",
+   "previous": "Wall Height",
+   "current": "Wall height"
+  },
+  {
+   "slug": "wallpaper-calculator",
+   "input": "patternRepeat",
+   "previous": "Pattern Match",
+   "current": "Pattern"
+  },
+  {
+   "slug": "wallpaper-calculator",
+   "input": "rollLength",
+   "previous": "Roll Length",
+   "current": "Roll length"
+  },
+  {
+   "slug": "wallpaper-calculator",
+   "input": "rollWidth",
+   "previous": "Roll Width",
+   "current": "Roll width"
+  },
+  {
+   "slug": "wallpaper-calculator",
+   "input": "matchType",
+   "previous": "Match Type",
+   "current": "Match"
+  },
+  {
+   "slug": "wallpaper-calculator",
+   "input": "repeatLength",
+   "previous": "Pattern Repeat",
+   "current": "Pattern repeat"
+  },
+  {
+   "slug": "wallpaper-calculator",
+   "input": "trimAllowance",
+   "previous": "Trim Allowance on Each Drop",
+   "current": "Extra on each drop"
+  },
+  {
+   "slug": "wire-pulling-tension-calculator",
+   "input": "pullLength",
+   "previous": "Total Pull Length",
+   "current": "Length After the Last Bend, or the Whole Pull if Straight"
+  },
+  {
+   "slug": "wood-stove-btu-calculator",
+   "input": "climate",
+   "previous": "Climate",
+   "current": "Winter"
+  },
+  {
+   "slug": "woodwork-paint-calculator",
+   "input": "doorArea",
+   "previous": "Area of one door leaf",
+   "current": "Area of one door"
+  },
+  {
+   "slug": "woodwork-paint-calculator",
+   "input": "skirtingRun",
+   "previous": "Skirting run",
+   "current": "Baseboard run"
+  },
+  {
+   "slug": "woodwork-paint-calculator",
+   "input": "skirtingGirth",
+   "previous": "Skirting girth",
+   "current": "Baseboard girth"
+  }
+ ],
+ "input_default_changes": [
+  {
+   "slug": "aac-thin-bed-mortar-calculator",
+   "input": "coverageRate",
+   "previous": "1.3",
+   "current": "1.5",
+   "base_unit": "kg/m²/mm"
+  },
+  {
+   "slug": "ac-size-calculator",
+   "input": "floorArea",
+   "previous": "100",
+   "current": "208",
+   "base_unit": "m²"
+  },
+  {
+   "slug": "ac-size-calculator",
+   "input": "occupants",
+   "previous": "2",
+   "current": "4",
+   "base_unit": null
+  },
+  {
+   "slug": "blown-insulation-bag-calculator",
+   "input": "bagYieldVolume",
+   "previous": "2600",
+   "current": "0",
+   "base_unit": "L"
+  },
+  {
+   "slug": "column-formwork-pressure-calculator",
+   "input": "cementCoefficient",
+   "previous": "\"1.0\"",
+   "current": "\"1.5\"",
+   "base_unit": null
+  },
+  {
+   "slug": "concrete-elastic-modulus-calculator",
+   "input": "unitWeight",
+   "previous": "2400",
+   "current": "2402.7695061",
+   "base_unit": "kg/m³"
+  },
+  {
+   "slug": "deck-board-calculator",
+   "input": "boardLengthFt",
+   "previous": "\"12\"",
+   "current": "\"16\"",
+   "base_unit": null
+  },
+  {
+   "slug": "drip-edge-calculator",
+   "input": "lapLength",
+   "previous": "0.05",
+   "current": "0.06",
+   "base_unit": "m"
+  },
+  {
+   "slug": "drywall-screw-count-calculator",
+   "input": "fieldSpacing",
+   "previous": "0.4",
+   "current": "0",
+   "base_unit": "m"
+  },
+  {
+   "slug": "duct-fitting-equivalent-length-calculator",
+   "input": "elbow90EqLen",
+   "previous": "4.57",
+   "current": "0",
+   "base_unit": "m"
+  },
+  {
+   "slug": "duct-hanger-spacing-calculator",
+   "input": "maxHangerSpacing",
+   "previous": "2.44",
+   "current": "0",
+   "base_unit": "m"
+  },
+  {
+   "slug": "electrical-room-heat-load-calculator",
+   "input": "lossPercent",
+   "previous": "1.5",
+   "current": "0",
+   "base_unit": null
+  },
+  {
+   "slug": "epdm-seam-tape-calculator",
+   "input": "seamLength",
+   "previous": "80",
+   "current": "0",
+   "base_unit": "m"
+  },
+  {
+   "slug": "epoxy-floor-coating-calculator",
+   "input": "coats",
+   "previous": "2",
+   "current": "1",
+   "base_unit": null
+  },
+  {
+   "slug": "float-and-set-plaster-calculator",
+   "input": "undercoatDensity",
+   "previous": "850",
+   "current": "760",
+   "base_unit": "kg/m³"
+  },
+  {
+   "slug": "floor-primer-dilution-calculator",
+   "input": "mixCoverageRate",
+   "previous": "8",
+   "current": "3.3",
+   "base_unit": "m²/L"
+  },
+  {
+   "slug": "foundation-frost-insulation-calculator",
+   "input": "targetRValue",
+   "previous": "10",
+   "current": "0",
+   "base_unit": null
+  },
+  {
+   "slug": "foundation-frost-insulation-calculator",
+   "input": "rValuePerInch",
+   "previous": "5",
+   "current": "0",
+   "base_unit": null
+  },
+  {
+   "slug": "glass-balustrade-stress-calculator",
+   "input": "glassThickness",
+   "previous": "0.012",
+   "current": "0.0119",
+   "base_unit": "m"
+  },
+  {
+   "slug": "grease-trap-sizing-calculator",
+   "input": "retentionTime",
+   "previous": "2",
+   "current": "30",
+   "base_unit": null
+  },
+  {
+   "slug": "grease-trap-sizing-calculator",
+   "input": "storageFactor",
+   "previous": "1.7",
+   "current": "1",
+   "base_unit": null
+  },
+  {
+   "slug": "hvac-condensate-drain-slope-calculator",
+   "input": "slopePercent",
+   "previous": "1",
+   "current": "1.0416667",
+   "base_unit": null
+  },
+  {
+   "slug": "insulation-batt-calculator",
+   "input": "coveragePerPackageSqft",
+   "previous": "9.3",
+   "current": "5.45",
+   "base_unit": "m²"
+  },
+  {
+   "slug": "lumen-method-lighting-calculator",
+   "input": "roomLength",
+   "previous": "30",
+   "current": "12",
+   "base_unit": "m"
+  },
+  {
+   "slug": "lumen-method-lighting-calculator",
+   "input": "roomWidth",
+   "previous": "20",
+   "current": "9",
+   "base_unit": "m"
+  },
+  {
+   "slug": "lumen-method-lighting-calculator",
+   "input": "luminaireHeight",
+   "previous": "6",
+   "current": "2.7",
+   "base_unit": "m"
+  },
+  {
+   "slug": "lumen-method-lighting-calculator",
+   "input": "workingPlane",
+   "previous": "0.9",
+   "current": "0.75",
+   "base_unit": "m"
+  },
+  {
+   "slug": "lumen-method-lighting-calculator",
+   "input": "targetIlluminance",
+   "previous": "500",
+   "current": "430.55641666",
+   "base_unit": "lx"
+  },
+  {
+   "slug": "lumen-method-lighting-calculator",
+   "input": "luminaireLumens",
+   "previous": "12000",
+   "current": "4000",
+   "base_unit": null
+  },
+  {
+   "slug": "masking-and-protection-calculator",
+   "input": "sheetCoverage",
+   "previous": "11",
+   "current": "9",
+   "base_unit": "m²"
+  },
+  {
+   "slug": "masonry-water-repellent-calculator",
+   "input": "openingsArea",
+   "previous": "8",
+   "current": "0",
+   "base_unit": "m²"
+  },
+  {
+   "slug": "metalwork-railing-paint-calculator",
+   "input": "spreadRate",
+   "previous": "12",
+   "current": "5",
+   "base_unit": "m²/L"
+  },
+  {
+   "slug": "opening-flashing-membrane-calculator",
+   "input": "cornerRunPast",
+   "previous": "0.15",
+   "current": "0.229",
+   "base_unit": "m"
+  },
+  {
+   "slug": "paint-primer-calculator",
+   "input": "spreadRate",
+   "previous": "5",
+   "current": "7.5",
+   "base_unit": "m²/L"
+  },
+  {
+   "slug": "pallet-storage-capacity-calculator",
+   "input": "palletHeight",
+   "previous": "0.15",
+   "current": "1.2",
+   "base_unit": "m"
+  },
+  {
+   "slug": "parapet-height-thickness-ratio-calculator",
+   "input": "parapetHeight",
+   "previous": "0.5",
+   "current": "0.3",
+   "base_unit": "m"
+  },
+  {
+   "slug": "parapet-height-thickness-ratio-calculator",
+   "input": "parapetThickness",
+   "previous": "0.2",
+   "current": "0.25",
+   "base_unit": "m"
+  },
+  {
+   "slug": "paver-calculator",
+   "input": "paverLength",
+   "previous": "0.3048",
+   "current": "0.3",
+   "base_unit": "m"
+  },
+  {
+   "slug": "paver-calculator",
+   "input": "paverWidth",
+   "previous": "0.3048",
+   "current": "0.3",
+   "base_unit": "m"
+  },
+  {
+   "slug": "paver-polymeric-sand-calculator",
+   "input": "coverageSqftPerBag",
+   "previous": "8.4",
+   "current": "6",
+   "base_unit": "m²"
+  },
+  {
+   "slug": "post-hole-concrete-calculator",
+   "input": "bagSize",
+   "previous": "\"20\"",
+   "current": "\"80\"",
+   "base_unit": null
+  },
+  {
+   "slug": "proctor-compaction-percentage-calculator",
+   "input": "fieldDryDensity",
+   "previous": "1850",
+   "current": "1870",
+   "base_unit": "kg/m³"
+  },
+  {
+   "slug": "r-value-calculator",
+   "input": "layer2RValue",
+   "previous": "1.5",
+   "current": "0.62",
+   "base_unit": null
+  },
+  {
+   "slug": "roof-curb-flashing-calculator",
+   "input": "curbPerimeter",
+   "previous": "8",
+   "current": "0",
+   "base_unit": "m"
+  },
+  {
+   "slug": "roof-scupper-sizing-calculator",
+   "input": "sizingFactor",
+   "previous": "2.5",
+   "current": "0",
+   "base_unit": "cm²/m²"
+  },
+  {
+   "slug": "sandbag-calculator",
+   "input": "courses",
+   "previous": "2",
+   "current": "6",
+   "base_unit": null
+  },
+  {
+   "slug": "shaftwall-limiting-height-calculator",
+   "input": "proposedHeight",
+   "previous": "4",
+   "current": "3.5",
+   "base_unit": "m"
+  },
+  {
+   "slug": "siding-fastener-count-calculator",
+   "input": "fastenersPerPanel",
+   "previous": "6",
+   "current": "10",
+   "base_unit": null
+  },
+  {
+   "slug": "spa-hot-tub-volume-calculator",
+   "input": "spaDiameter",
+   "previous": "2.1",
+   "current": "2",
+   "base_unit": "m"
+  },
+  {
+   "slug": "spa-hot-tub-volume-calculator",
+   "input": "avgDepth",
+   "previous": "0.9",
+   "current": "0.7",
+   "base_unit": "m"
+  },
+  {
+   "slug": "steel-beam-camber-calculator",
+   "input": "deadLoadDeflection",
+   "previous": "0.012",
+   "current": "0",
+   "base_unit": "m"
+  },
+  {
+   "slug": "surface-temperature-factor-frsi-calculator",
+   "input": "buildingType",
+   "previous": "\"dwelling\"",
+   "current": "\"humidity\"",
+   "base_unit": null
+  },
+  {
+   "slug": "tapered-insulation-slope-calculator",
+   "input": "slopeRatio",
+   "previous": "0.02",
+   "current": "0.020833333333333332",
+   "base_unit": null
+  },
+  {
+   "slug": "trench-safety-slope-calculator",
+   "input": "soilType",
+   "previous": "\"typeB\"",
+   "current": "\"typeC\"",
+   "base_unit": null
+  },
+  {
+   "slug": "wall-formwork-pressure-calculator",
+   "input": "cementCoefficient",
+   "previous": "\"1.0\"",
+   "current": "\"1.5\"",
+   "base_unit": null
+  },
+  {
+   "slug": "wet-room-tanking-calculator",
+   "input": "coverageRate",
+   "previous": "1",
+   "current": "2",
+   "base_unit": "m²/L"
+  }
+ ],
+ "inputs_added_on_kept_pages": [
+  "aac-thin-bed-mortar-calculator.bagMass",
+  "aac-thin-bed-mortar-calculator.blockHeight",
+  "aac-thin-bed-mortar-calculator.blockThickness",
+  "aac-thin-bed-mortar-calculator.headJoints",
+  "aac-thin-bed-mortar-calculator.measureBy",
+  "aac-thin-bed-mortar-calculator.openingArea",
+  "aac-thin-bed-mortar-calculator.wallHeight",
+  "aac-thin-bed-mortar-calculator.wallLength",
+  "ac-size-calculator.above",
+  "ac-size-calculator.ceilingHeight",
+  "ac-size-calculator.ducts",
+  "ac-size-calculator.freshAir",
+  "ac-size-calculator.outsideWalls",
+  "ac-size-calculator.roomArea",
+  "ac-size-calculator.roomPeople",
+  "ac-size-calculator.space",
+  "ac-size-calculator.spaceLength",
+  "ac-size-calculator.spaceWidth",
+  "ac-size-calculator.stories",
+  "ac-size-calculator.stoveClimate",
+  "ac-size-calculator.summerDesign",
+  "ac-size-calculator.under",
+  "ac-size-calculator.windowArea",
+  "ac-size-calculator.winterDesign",
+  "access-floor-panel-count-calculator.cutoutArea",
+  "access-floor-panel-count-calculator.cutoutCount",
+  "access-floor-panel-count-calculator.equipmentWeight",
+  "access-floor-panel-count-calculator.loadCheck",
+  "access-floor-panel-count-calculator.passRegime",
+  "access-floor-panel-count-calculator.ratingHighPass",
+  "access-floor-panel-count-calculator.ratingLowPass",
+  "access-floor-panel-count-calculator.sharingWheels",
+  "access-floor-panel-count-calculator.stringers",
+  "access-floor-panel-count-calculator.wheelCount",
+  "accessories-per-item-calculator.itemsPerBag",
+  "accessories-per-item-calculator.mortarUnit",
+  "aggregate-moisture-correction-calculator.admixtureWaterKg",
+  "aggregate-moisture-correction-calculator.coarse2AbsorptionPct",
+  "aggregate-moisture-correction-calculator.coarse2SsdKg",
+  "aggregate-moisture-correction-calculator.coarse2TotalPct",
+  "arch-brick-wedge-taper-calculator.measureBy",
+  "arch-brick-wedge-taper-calculator.rings",
+  "arch-brick-wedge-taper-calculator.rise",
+  "arch-brick-wedge-taper-calculator.span",
+  "asphalt-crack-filler-calculator.bottleCoverage",
+  "attic-baffle-count-calculator.eaves",
+  "backer-board-calculator.surface",
+  "baseboard-trim-calculator.casingSides",
+  "baseboard-trim-calculator.trim",
+  "baseboard-trim-calculator.wall1",
+  "baseboard-trim-calculator.wall2",
+  "baseboard-trim-calculator.wall3",
+  "baseboard-trim-calculator.wall4",
+  "baseboard-trim-calculator.wall5",
+  "baseboard-trim-calculator.wall6",
+  "baseboard-trim-calculator.wall7",
+  "baseboard-trim-calculator.wall8",
+  "blown-insulation-bag-calculator.addedR",
+  "blown-insulation-bag-calculator.bagCoverage",
+  "blown-insulation-bag-calculator.material",
+  "board-and-batten-siding-calculator.openingsArea",
+  "board-and-batten-siding-calculator.wallHeight",
+  "board-and-batten-siding-calculator.wastePercent",
+  "bolt-group-shear-bearing-capacity-calculator.blockShearUbs",
+  "bolt-group-shear-bearing-capacity-calculator.boltLines",
+  "bolt-group-shear-bearing-capacity-calculator.checkPlate",
+  "bolt-group-shear-bearing-capacity-calculator.designLoad",
+  "bolt-group-shear-bearing-capacity-calculator.gauge",
+  "bolt-group-shear-bearing-capacity-calculator.sideEdge",
+  "bolt-group-shear-bearing-capacity-calculator.yieldStrength",
+  "brick-calculator.brickType",
+  "brick-calculator.bricksOnHand",
+  "brick-calculator.bricksPerBag",
+  "brick-calculator.measureBy",
+  "brick-calculator.mortarBag",
+  "brick-calculator.mortarBagYield",
+  "brick-calculator.mortarSupply",
+  "brick-calculator.mortarType",
+  "brick-calculator.mortarWastePercent",
+  "brick-calculator.wallArea",
+  "carpet-roll-length-calculator.floorLength",
+  "carpet-roll-length-calculator.floorWidth",
+  "carpet-roll-length-calculator.pieces",
+  "carpet-roll-length-calculator.runs",
+  "cfm-ventilation-calculator.airflow",
+  "cfm-ventilation-calculator.houseArea",
+  "cfm-ventilation-calculator.houseRule",
+  "cfm-ventilation-calculator.occupants",
+  "cfm-ventilation-calculator.runShare",
+  "cfm-ventilation-calculator.runs",
+  "cfm-ventilation-calculator.scope",
+  "cfm-ventilation-calculator.sensibleRecoveryEffectiveness",
+  "cfm-ventilation-calculator.tempDelta",
+  "chicken-coop-run-calculator.measureBy",
+  "chicken-coop-run-calculator.postSpacing",
+  "chicken-coop-run-calculator.rollLength",
+  "chicken-coop-run-calculator.rollWidth",
+  "chicken-coop-run-calculator.roof",
+  "chicken-coop-run-calculator.runLength",
+  "chicken-coop-run-calculator.runWidth",
+  "cmu-bond-beam-block-count-calculator.channelSection",
+  "cmu-equivalent-thickness-calculator.aggregate",
+  "cmu-equivalent-thickness-calculator.cells",
+  "cmu-equivalent-thickness-calculator.secondAggregate",
+  "cmu-equivalent-thickness-calculator.secondShare",
+  "concrete-bag-calculator.bagYield",
+  "concrete-calculator.bagSize",
+  "concrete-calculator.bagYield",
+  "concrete-calculator.bagsOnHand",
+  "concrete-calculator.bagsThickness",
+  "concrete-calculator.bellDiameter",
+  "concrete-calculator.bellHeight",
+  "concrete-calculator.columnCount",
+  "concrete-calculator.columnDepth",
+  "concrete-calculator.columnHeight",
+  "concrete-calculator.columnWidth",
+  "concrete-calculator.footingDepth",
+  "concrete-calculator.footingLength",
+  "concrete-calculator.footingWidth",
+  "concrete-calculator.holeCount",
+  "concrete-calculator.holeDepth",
+  "concrete-calculator.holeDiameter",
+  "concrete-calculator.pitHeight",
+  "concrete-calculator.pitLength",
+  "concrete-calculator.pitWall",
+  "concrete-calculator.pitWidth",
+  "concrete-calculator.shape",
+  "concrete-calculator.stepCount",
+  "concrete-calculator.stepRise",
+  "concrete-calculator.stepRun",
+  "concrete-calculator.stepWidth",
+  "concrete-calculator.tubeCount",
+  "concrete-calculator.tubeHeight",
+  "concrete-calculator.tubeInner",
+  "concrete-calculator.tubeOuter",
+  "concrete-calculator.wallHeight",
+  "concrete-calculator.wallLength",
+  "concrete-calculator.wallThickness",
+  "concrete-calculator.wallTopThickness",
+  "concrete-elastic-modulus-calculator.method",
+  "conduit-bend-length-calculator.bend",
+  "conduit-bend-length-calculator.offsetAngle",
+  "conduit-bend-length-calculator.offsetHeight",
+  "conduit-bend-length-calculator.stubHeight",
+  "conduit-bend-length-calculator.toObstacle",
+  "conduit-bend-length-calculator.tradeSize",
+  "cone-frustum-development-calculator.bottomLength",
+  "cone-frustum-development-calculator.bottomWidth",
+  "cone-frustum-development-calculator.seam",
+  "cone-frustum-development-calculator.shape",
+  "cone-frustum-development-calculator.topLength",
+  "cone-frustum-development-calculator.topWidth",
+  "crack-isolation-membrane-calculator.wastePercent",
+  "crane-mat-bearing-pressure-calculator.floatWidth",
+  "crane-mat-bearing-pressure-calculator.ground",
+  "crane-mat-bearing-pressure-calculator.outriggers",
+  "crane-mat-bearing-pressure-calculator.padThickness",
+  "crane-mat-bearing-pressure-calculator.padWeight",
+  "curb-gutter-volume-calculator.wastePercent",
+  "debris-weight-volume-conversion-calculator.brushDepth",
+  "debris-weight-volume-conversion-calculator.clearedArea",
+  "debris-weight-volume-conversion-calculator.containerSize",
+  "debris-weight-volume-conversion-calculator.material",
+  "debris-weight-volume-conversion-calculator.measureBy",
+  "debris-weight-volume-conversion-calculator.standing",
+  "debris-weight-volume-conversion-calculator.tipExtra",
+  "debris-weight-volume-conversion-calculator.tipFee",
+  "debris-weight-volume-conversion-calculator.tipMinimum",
+  "debris-weight-volume-conversion-calculator.weightLimit",
+  "deck-board-calculator.border",
+  "deck-board-calculator.gap",
+  "deck-board-calculator.lay",
+  "deck-footing-calculator.beamLines",
+  "deck-footing-calculator.deckLoad",
+  "deck-footing-calculator.houseSides",
+  "deck-footing-calculator.joistSpan",
+  "deck-footing-calculator.soilBearing",
+  "deck-stain-calculator.coverage",
+  "design-vehicle-turning-path-calculator.lockFrom",
+  "design-vehicle-turning-path-calculator.rearOverhang",
+  "design-vehicle-turning-path-calculator.turningCircle",
+  "design-vehicle-turning-path-calculator.vehicle",
+  "dog-fence-wire-calculator.measureBy",
+  "dog-fence-wire-calculator.yardLength",
+  "dog-fence-wire-calculator.yardWidth",
+  "driveway-calculator.wastePercent",
+  "drop-ceiling-grid-calculator.sparePercent",
+  "drop-ceiling-grid-calculator.tilesPerCarton",
+  "drywall-calculator.ceilingLength",
+  "drywall-calculator.ceilingWidth",
+  "drywall-calculator.framing",
+  "drywall-calculator.otherOpenings",
+  "drywall-calculator.outsideCorners",
+  "drywall-calculator.screwsPerBox",
+  "drywall-calculator.sheetCount",
+  "drywall-ceiling-fastening-calculator.boards",
+  "drywall-ceiling-fastening-calculator.joists",
+  "drywall-ceiling-fastening-calculator.sheetArea",
+  "drywall-ceiling-fastening-calculator.wastePercent",
+  "drywall-corner-bead-calculator.corners",
+  "drywall-corner-bead-calculator.longestCorner",
+  "drywall-corner-bead-calculator.stickLength",
+  "drywall-joint-compound-calculator.bagArea",
+  "drywall-joint-compound-calculator.coverage",
+  "drywall-kerf-cut-calculator.board",
+  "drywall-kerf-cut-calculator.curveRadius",
+  "drywall-kerf-cut-calculator.cutWidth",
+  "drywall-kerf-cut-calculator.measureBy",
+  "drywall-screw-count-calculator.surface",
+  "duct-fitting-equivalent-length-calculator.airflow",
+  "duct-fitting-equivalent-length-calculator.availableStatic",
+  "duct-fitting-equivalent-length-calculator.ductDiameter",
+  "duct-fitting-equivalent-length-calculator.ductType",
+  "duct-fitting-equivalent-length-calculator.elbowType",
+  "duct-fitting-equivalent-length-calculator.installFactor",
+  "duct-hanger-spacing-calculator.drop",
+  "duct-hanger-spacing-calculator.lineWeight",
+  "duct-hanger-spacing-calculator.rods",
+  "duct-hanger-spacing-calculator.support",
+  "electrical-load-calculator.coolingVa",
+  "electrical-load-calculator.dryerVa",
+  "electrical-load-calculator.evVa",
+  "electrical-load-calculator.fixedApplianceCount",
+  "electrical-load-calculator.fixedApplianceVa",
+  "electrical-load-calculator.fixtureCount",
+  "electrical-load-calculator.floorArea",
+  "electrical-load-calculator.hasLaundry",
+  "electrical-load-calculator.heatKind",
+  "electrical-load-calculator.heatVa",
+  "electrical-load-calculator.hours",
+  "electrical-load-calculator.method",
+  "electrical-load-calculator.mode",
+  "electrical-load-calculator.otherVa",
+  "electrical-load-calculator.rangeKw",
+  "electrical-load-calculator.serviceAmps",
+  "electrical-load-calculator.smallApplianceCircuits",
+  "electrical-load-calculator.wattsPerFixture",
+  "electrical-room-heat-load-calculator.breakerWatts",
+  "electrical-room-heat-load-calculator.driveKw",
+  "electrical-room-heat-load-calculator.driveLossPercent",
+  "electrical-room-heat-load-calculator.lightingWatts",
+  "electrical-room-heat-load-calculator.roomRise",
+  "electrical-room-heat-load-calculator.transformerLoad",
+  "electrical-room-heat-load-calculator.upsKva",
+  "electrical-room-heat-load-calculator.upsLossPercent",
+  "epdm-seam-tape-calculator.primerCoverage",
+  "epdm-seam-tape-calculator.roofLength",
+  "epdm-seam-tape-calculator.roofWidth",
+  "epdm-seam-tape-calculator.seamLap",
+  "epdm-seam-tape-calculator.sheetLength",
+  "epdm-seam-tape-calculator.sheetWidth",
+  "epdm-seam-tape-calculator.tapeRoll",
+  "epdm-seam-tape-calculator.tapeWidth",
+  "epoxy-floor-coating-calculator.kitCoverage",
+  "fence-calculator.railStock",
+  "fence-calculator.sectionsCounted",
+  "fence-panel-calculator.panelsCounted",
+  "fiber-cement-corner-post-calculator.postLength",
+  "fiber-cement-reveal-calculator.plankLength",
+  "fiber-cement-reveal-calculator.wallLength",
+  "firewood-cord-calculator.paidFor",
+  "firewood-cord-calculator.rows",
+  "flashing-trim-sheet-calculator.lap",
+  "flashing-trim-sheet-calculator.runs",
+  "floor-tile-calculator.areaLength",
+  "floor-tile-calculator.areaWidth",
+  "floor-tile-calculator.cutoutArea",
+  "floor-tile-calculator.measureBy",
+  "floor-tile-calculator.notch",
+  "floor-underlayment-roll-calculator.wastePercent",
+  "flooring-calculator.boxCoverage",
+  "flooring-calculator.plankWidth",
+  "foam-board-insulation-calculator.faceHeight",
+  "foundation-frost-insulation-calculator.above",
+  "foundation-frost-insulation-calculator.airFreezingIndex",
+  "foundation-frost-insulation-calculator.board",
+  "foundation-frost-insulation-calculator.length",
+  "foundation-frost-insulation-calculator.width",
+  "french-drain-calculator.fabricLap",
+  "french-drain-calculator.fallPercent",
+  "furnace-sizing-calculator.insulation",
+  "furnace-sizing-calculator.stories",
+  "gas-pipe-capacity-calculator.developedLength",
+  "gas-pipe-capacity-calculator.fuelType",
+  "gas-pipe-capacity-calculator.pressureDrop",
+  "glass-balustrade-stress-calculator.panelWidth",
+  "glass-balustrade-stress-calculator.topRail",
+  "glass-panel-weight-calculator.liftThreshold",
+  "gravel-calculator.areaShape",
+  "gravel-calculator.diameter",
+  "gravel-calculator.stoneType",
+  "gravel-calculator.truckLoad",
+  "grease-trap-sizing-calculator.bowls",
+  "grease-trap-sizing-calculator.drainTime",
+  "grease-trap-sizing-calculator.fixtureUnits",
+  "grease-trap-sizing-calculator.method",
+  "grease-trap-sizing-calculator.otherWater",
+  "grease-trap-sizing-calculator.sinkDepth",
+  "grease-trap-sizing-calculator.sinkLength",
+  "grease-trap-sizing-calculator.sinkWidth",
+  "grout-calculator.groutVolume",
+  "grout-calculator.jointLength",
+  "grout-calculator.measureBy",
+  "gutter-hanger-spacing-calculator.runs",
+  "haul-cycle-time-calculator.emptyWeight",
+  "haul-cycle-time-calculator.enginePower",
+  "haul-cycle-time-calculator.gradeLoaded",
+  "haul-cycle-time-calculator.hoursPerDay",
+  "haul-cycle-time-calculator.jobVolume",
+  "haul-cycle-time-calculator.loadedWeight",
+  "haul-cycle-time-calculator.rolling",
+  "haul-cycle-time-calculator.speedFrom",
+  "heat-trace-cable-calculator.breaker",
+  "heat-trace-cable-calculator.cable",
+  "heat-trace-cable-calculator.flangeCount",
+  "heat-trace-cable-calculator.hangerCount",
+  "heat-trace-cable-calculator.passes",
+  "heat-trace-cable-calculator.pipeDiameter",
+  "heat-trace-cable-calculator.pipeMaterial",
+  "heat-trace-cable-calculator.startUp",
+  "heat-trace-cable-calculator.teeCount",
+  "hvac-condensate-drain-slope-calculator.suction",
+  "hvac-condensate-drain-slope-calculator.tons",
+  "insulation-batt-calculator.foamThickness",
+  "insulation-batt-calculator.framing",
+  "insulation-batt-calculator.openings",
+  "insulation-batt-calculator.product",
+  "irrigation-zone-calculator.totalHeads",
+  "king-post-truss-calculator.trusses",
+  "kitchen-unit-run-calculator.baseUnitsCounted",
+  "kitchen-unit-run-calculator.wallUnitsCounted",
+  "ledger-lag-screw-count-calculator.fastener",
+  "ledger-lag-screw-count-calculator.joistSpan",
+  "ledger-lag-screw-count-calculator.ledgerLength",
+  "ledger-lag-screw-count-calculator.load",
+  "ledger-lag-screw-count-calculator.makerSpacing",
+  "lime-mortar-mix-calculator.brickHeight",
+  "lime-mortar-mix-calculator.brickLength",
+  "lime-mortar-mix-calculator.jointDepth",
+  "lime-mortar-mix-calculator.jointWidth",
+  "lime-mortar-mix-calculator.measureBy",
+  "lime-mortar-mix-calculator.wallHeight",
+  "lime-mortar-mix-calculator.wallLength",
+  "livestock-fence-wire-calculator.corners",
+  "livestock-fence-wire-calculator.gates",
+  "livestock-fence-wire-calculator.postSpacing",
+  "masonry-control-joint-spacing-calculator.unitHeight",
+  "masonry-grout-mix-calculator.blockWidth",
+  "masonry-grout-mix-calculator.bondBeams",
+  "masonry-grout-mix-calculator.cellSpacing",
+  "masonry-grout-mix-calculator.measureBy",
+  "masonry-grout-mix-calculator.openingArea",
+  "masonry-grout-mix-calculator.wallHeight",
+  "masonry-grout-mix-calculator.wallLength",
+  "masonry-grout-mix-calculator.wastePercent",
+  "masonry-shear-capacity-calculator.axialStress",
+  "material-weight-calculator.depth",
+  "material-weight-calculator.length",
+  "material-weight-calculator.truckLoad",
+  "material-weight-calculator.width",
+  "metalwork-railing-paint-calculator.balusterSection",
+  "metalwork-railing-paint-calculator.memberCount",
+  "metalwork-railing-paint-calculator.memberGirth",
+  "metalwork-railing-paint-calculator.memberLength",
+  "metalwork-railing-paint-calculator.railSection",
+  "metalwork-railing-paint-calculator.steelSection",
+  "metalwork-railing-paint-calculator.work",
+  "outlet-spacing-calculator.basins",
+  "outlet-spacing-calculator.counterLength",
+  "outlet-spacing-calculator.hallway",
+  "outlet-spacing-calculator.wall2",
+  "outlet-spacing-calculator.wall3",
+  "outlet-spacing-calculator.wall4",
+  "outlet-spacing-calculator.wall5",
+  "outlet-spacing-calculator.wall6",
+  "paint-calculator.paintTrim",
+  "paint-tint-ratio-calculator.applicationRatePerHour",
+  "paint-tint-ratio-calculator.batchCodeCount",
+  "paint-tint-ratio-calculator.blackPercent",
+  "paint-tint-ratio-calculator.containerCapacity",
+  "paint-tint-ratio-calculator.partsBase",
+  "paint-tint-ratio-calculator.partsHardener",
+  "paint-tint-ratio-calculator.potLifeMinutes",
+  "paint-tint-ratio-calculator.ratioBasis",
+  "paint-tint-ratio-calculator.sampleVolume",
+  "paint-tint-ratio-calculator.stirringHeadroom",
+  "paint-tint-ratio-calculator.tinCount",
+  "paint-tint-ratio-calculator.tinVolume",
+  "paint-tint-ratio-calculator.totalMixedVolume",
+  "paint-tint-ratio-calculator.what",
+  "paint-tint-ratio-calculator.whitePercent",
+  "paint-tint-ratio-calculator.workingTemperatureC",
+  "pallet-storage-capacity-calculator.floorRating",
+  "pallet-storage-capacity-calculator.palletWeight",
+  "paver-base-calculator.deductArea",
+  "paver-calculator.baseDepth",
+  "paver-calculator.jointWidth",
+  "paver-calculator.pattern",
+  "paver-calculator.paverSize",
+  "paver-calculator.paverThickness",
+  "paver-calculator.sandDepth",
+  "pergola-post-spacing-calculator.rafterSpacing",
+  "pergola-post-spacing-calculator.tail",
+  "pool-volume-calculator.spaDepth",
+  "pool-volume-calculator.spaDiameter",
+  "pool-volume-calculator.spaSeats",
+  "pool-volume-calculator.stepsPercent",
+  "proctor-compaction-percentage-calculator.grainGravity",
+  "proctor-compaction-percentage-calculator.moisture",
+  "proctor-compaction-percentage-calculator.moisture2",
+  "proctor-compaction-percentage-calculator.moisture3",
+  "proctor-compaction-percentage-calculator.moisture4",
+  "proctor-compaction-percentage-calculator.oversize",
+  "proctor-compaction-percentage-calculator.reading",
+  "proctor-compaction-percentage-calculator.stoneGravity",
+  "proctor-compaction-percentage-calculator.test2",
+  "proctor-compaction-percentage-calculator.test3",
+  "proctor-compaction-percentage-calculator.test4",
+  "pump-drawdown-time-calculator.floorLength",
+  "pump-drawdown-time-calculator.floorWidth",
+  "pump-drawdown-time-calculator.measureBy",
+  "pump-drawdown-time-calculator.waterDepth",
+  "r-value-calculator.framing",
+  "r-value-calculator.framingShare",
+  "r-value-calculator.layer4RValue",
+  "r-value-calculator.position",
+  "r-value-calculator.stud",
+  "r-value-calculator.studPathR",
+  "r-value-calculator.zone",
+  "rankine-passive-pressure-calculator.state",
+  "rankine-passive-pressure-calculator.surcharge",
+  "rankine-passive-pressure-calculator.waterDepth",
+  "rc-beam-moment-capacity-calculator.barCount",
+  "rc-beam-moment-capacity-calculator.barSize",
+  "rc-beam-moment-capacity-calculator.factoredMoment",
+  "rebar-calculator.mats",
+  "rebar-calculator.ownSpacing",
+  "rebar-standard-hook-calculator.topBar",
+  "rectangular-duct-surface-area-calculator.diameter2",
+  "rectangular-duct-surface-area-calculator.diameter3",
+  "rectangular-duct-surface-area-calculator.elbows",
+  "rectangular-duct-surface-area-calculator.gauge",
+  "rectangular-duct-surface-area-calculator.height2",
+  "rectangular-duct-surface-area-calculator.height3",
+  "rectangular-duct-surface-area-calculator.leakageClass",
+  "rectangular-duct-surface-area-calculator.length2",
+  "rectangular-duct-surface-area-calculator.length3",
+  "rectangular-duct-surface-area-calculator.order",
+  "rectangular-duct-surface-area-calculator.reducerLength",
+  "rectangular-duct-surface-area-calculator.reducers",
+  "rectangular-duct-surface-area-calculator.testStaticPressure",
+  "rectangular-duct-surface-area-calculator.width2",
+  "rectangular-duct-surface-area-calculator.width3",
+  "rectangular-duct-surface-area-calculator.wrap",
+  "rim-joist-insulation-calculator.boardThickness",
+  "rim-joist-insulation-calculator.canBead",
+  "rim-joist-insulation-calculator.joistSpacing",
+  "rim-joist-insulation-calculator.joistThickness",
+  "rim-joist-insulation-calculator.kitBoardFeet",
+  "rim-joist-insulation-calculator.method",
+  "rim-joist-insulation-calculator.parallelLength",
+  "rim-joist-insulation-calculator.rPerInch",
+  "road-salt-tons-to-cubic-yards-calculator.bayWidth",
+  "road-salt-tons-to-cubic-yards-calculator.lotArea",
+  "road-salt-tons-to-cubic-yards-calculator.ownRate",
+  "road-salt-tons-to-cubic-yards-calculator.pile",
+  "road-salt-tons-to-cubic-yards-calculator.saltShare",
+  "road-salt-tons-to-cubic-yards-calculator.wallHeight",
+  "road-salt-tons-to-cubic-yards-calculator.weather",
+  "roof-batten-spacing-calculator.eavesLength",
+  "roof-curb-flashing-calculator.curbCount",
+  "roof-curb-flashing-calculator.curbHeight",
+  "roof-curb-flashing-calculator.curbLength",
+  "roof-curb-flashing-calculator.curbWidth",
+  "roof-curb-flashing-calculator.flange",
+  "roof-ice-dam-membrane-calculator.rollLength",
+  "roof-ice-dam-membrane-calculator.rollWidth",
+  "roof-ice-dam-membrane-calculator.sideLap",
+  "roof-paver-pedestal-calculator.finishHeight",
+  "roof-paver-pedestal-calculator.heights",
+  "roof-paver-pedestal-calculator.paverThickness",
+  "roof-paver-pedestal-calculator.slopePercent",
+  "roof-paver-pedestal-calculator.slopeWay",
+  "roof-scupper-sizing-calculator.head",
+  "roof-scupper-sizing-calculator.rainfall",
+  "roof-scupper-sizing-calculator.scuppers",
+  "roof-scupper-sizing-calculator.sill",
+  "roof-snow-drift-surcharge-calculator.importance",
+  "roof-tile-calculator.headlap",
+  "roofing-shingle-calculator.bundlesPerSquare",
+  "roofing-shingle-calculator.lowerPitch",
+  "roofing-shingle-calculator.lowerRun",
+  "roofing-shingle-calculator.nailsPerShingle",
+  "roofing-shingle-calculator.overhang",
+  "roofing-shingle-calculator.pitchRise",
+  "roofing-shingle-calculator.underlaymentLapPercent",
+  "roofing-shingle-calculator.wingProjection",
+  "roofing-shingle-calculator.wingWidth",
+  "roofing-underlayment-calculator.rollArea",
+  "sandbag-calculator.measureBy",
+  "sandbag-calculator.shape",
+  "sandbag-calculator.waterDepth",
+  "scissor-truss-chord-geometry-calculator.buildingLength",
+  "scissor-truss-chord-geometry-calculator.overhang",
+  "scissor-truss-chord-geometry-calculator.trussSpacing",
+  "shaftwall-limiting-height-calculator.stud",
+  "skip-and-dumpster-size-calculator.containerSize",
+  "snow-guard-spacing-calculator.boxSize",
+  "snow-guard-spacing-calculator.panelWidth",
+  "snow-guard-spacing-calculator.spareGuards",
+  "soakaway-storage-half-emptying-calculator.effectiveDepth",
+  "soakaway-storage-half-emptying-calculator.fill1Minutes",
+  "soakaway-storage-half-emptying-calculator.fill2Minutes",
+  "soakaway-storage-half-emptying-calculator.fill3Minutes",
+  "soakaway-storage-half-emptying-calculator.pitLength",
+  "soakaway-storage-half-emptying-calculator.pitWidth",
+  "soakaway-storage-half-emptying-calculator.rateFrom",
+  "spa-hot-tub-volume-calculator.outsideHeight",
+  "spa-hot-tub-volume-calculator.outsideLength",
+  "spa-hot-tub-volume-calculator.outsideWidth",
+  "spa-hot-tub-volume-calculator.spaSeats",
+  "spa-hot-tub-volume-calculator.tubLength",
+  "spa-hot-tub-volume-calculator.tubShape",
+  "spa-hot-tub-volume-calculator.tubWidth",
+  "spiral-stair-helix-calculator.handrailRadius",
+  "spiral-stair-helix-calculator.tallestRiser",
+  "square-footage-calculator.between",
+  "square-footage-calculator.cornerLength",
+  "square-footage-calculator.cornerWidth",
+  "square-footage-calculator.innerDiameter",
+  "square-footage-calculator.longAxis",
+  "square-footage-calculator.shortAxis",
+  "square-footage-calculator.sideA",
+  "square-footage-calculator.sideB",
+  "square-footage-calculator.takeOff",
+  "steel-beam-camber-calculator.deadLoad",
+  "steel-beam-camber-calculator.momentOfInertia",
+  "steel-beam-camber-calculator.span",
+  "stepped-foundation-calculator.foundationWidth",
+  "stockpile-volume-calculator.density",
+  "stockpile-volume-calculator.heightFrom",
+  "stockpile-volume-calculator.shape",
+  "stockpile-volume-calculator.slopeLength",
+  "stockpile-volume-calculator.truckLoad",
+  "stockpile-volume-calculator.windrowLength",
+  "stockpile-volume-calculator.windrowWidth",
+  "stucco-calculator.bagCoverage",
+  "surface-temperature-factor-frsi-calculator.area",
+  "surface-temperature-factor-frsi-calculator.baseU",
+  "surface-temperature-factor-frsi-calculator.chi1",
+  "surface-temperature-factor-frsi-calculator.chi2",
+  "surface-temperature-factor-frsi-calculator.count1",
+  "surface-temperature-factor-frsi-calculator.count2",
+  "surface-temperature-factor-frsi-calculator.humidity",
+  "surface-temperature-factor-frsi-calculator.length1",
+  "surface-temperature-factor-frsi-calculator.length2",
+  "surface-temperature-factor-frsi-calculator.length3",
+  "surface-temperature-factor-frsi-calculator.length4",
+  "surface-temperature-factor-frsi-calculator.psi1",
+  "surface-temperature-factor-frsi-calculator.psi2",
+  "surface-temperature-factor-frsi-calculator.psi3",
+  "surface-temperature-factor-frsi-calculator.psi4",
+  "surface-temperature-factor-frsi-calculator.question",
+  "tapered-insulation-slope-calculator.availableRun",
+  "tapered-insulation-slope-calculator.cricketSlope",
+  "tapered-insulation-slope-calculator.curbWidth",
+  "tapered-insulation-slope-calculator.fieldSlope",
+  "tapered-insulation-slope-calculator.need",
+  "tapered-insulation-slope-calculator.obstructionWidth",
+  "tapered-insulation-slope-calculator.rPerInch",
+  "tapered-insulation-slope-calculator.roofWidth",
+  "tapered-insulation-slope-calculator.wastePercent",
+  "temp-fence-wind-ballast-calculator.groundGrip",
+  "temp-fence-wind-ballast-calculator.safetyFactor",
+  "theater-sightline-riser-calculator.rows",
+  "thinset-mortar-calculator.tileLongSide",
+  "thinset-mortar-calculator.wastePercent",
+  "tile-adhesive-calculator.bagCoverage",
+  "tile-adhesive-calculator.consumption",
+  "trailer-ramp-length-calculator.use",
+  "tree-root-protection-area-calculator.treeKind",
+  "trench-safety-slope-calculator.swell",
+  "truss-heel-height-calculator.insulation",
+  "truss-heel-height-calculator.rValue",
+  "truss-heel-height-calculator.standardHeel",
+  "vibration-isolator-deflection-calculator.equipmentRpm",
+  "vibration-isolator-deflection-calculator.mounts",
+  "vibration-isolator-deflection-calculator.targetPercent",
+  "vibration-isolator-deflection-calculator.unevenPercent",
+  "vinyl-sheet-seam-calculator.roomLength",
+  "wall-formwork-calculator.cementCoefficient",
+  "wall-formwork-calculator.columnHeight",
+  "wall-formwork-calculator.concreteTemperature",
+  "wall-formwork-calculator.freshDensity",
+  "wall-formwork-calculator.lateralPressure",
+  "wall-formwork-calculator.need",
+  "wall-formwork-calculator.placementRate",
+  "wall-formwork-calculator.pressureHeight",
+  "wall-formwork-calculator.safetyFactor",
+  "wall-formwork-calculator.tieRatedCapacity",
+  "wall-formwork-calculator.tieWorkingLoad",
+  "water-meter-sizing-calculator.flushType",
+  "waterproofing-membrane-roll-calculator.lapPercent",
+  "waterproofing-protection-board-calculator.wallHeight",
+  "weeping-tile-segment-calculator.runs",
+  "well-pressure-tank-sizing-calculator.cutIn",
+  "well-pressure-tank-sizing-calculator.cutOut",
+  "wet-room-floor-fall-calculator.bagYield",
+  "wet-room-tanking-calculator.coats",
+  "wire-pulling-tension-calculator.before1",
+  "wire-pulling-tension-calculator.before2",
+  "wire-pulling-tension-calculator.before3",
+  "wire-pulling-tension-calculator.before4",
+  "wire-pulling-tension-calculator.bend1",
+  "wire-pulling-tension-calculator.bend2",
+  "wire-pulling-tension-calculator.bend3",
+  "wire-pulling-tension-calculator.bend4",
+  "wire-pulling-tension-calculator.jam",
+  "wire-pulling-tension-calculator.maxTension",
+  "wire-pulling-tension-calculator.radius",
+  "wire-pulling-tension-calculator.slope",
+  "wood-fence-stain-calculator.coverage",
+  "wood-stove-btu-calculator.above",
+  "wood-stove-btu-calculator.ceilingHeight",
+  "wood-stove-btu-calculator.insulation",
+  "wood-stove-btu-calculator.outsideWalls",
+  "woodwork-paint-calculator.windowRun"
+ ],
+ "inputs_dropped_on_kept_pages": [
+  "blast-glazing-rating-checker.achievedCondition",
+  "blast-glazing-rating-checker.requiredCondition",
+  "home-equity-loan-calculator.annualRatePercent",
+  "home-equity-loan-calculator.maxCltvPercent",
+  "home-equity-loan-calculator.mortgageBalance",
+  "home-equity-loan-calculator.propertyValue",
+  "home-equity-loan-calculator.years",
+  "home-improvement-loan-payment-calculator.annualInterestRatePercent",
+  "home-improvement-loan-payment-calculator.loanAmount",
+  "home-improvement-loan-payment-calculator.loanTermYears",
+  "ledger-lag-screw-count-calculator.perFastenerCapacity",
+  "ledger-lag-screw-count-calculator.totalLoad",
+  "loan-to-value-and-deposit-calculator.deposit",
+  "loan-to-value-and-deposit-calculator.propertyValue",
+  "loan-to-value-and-deposit-calculator.targetLvr",
+  "mortgage-affordability-calculator.annualIncome",
+  "mortgage-affordability-calculator.annualRatePercent",
+  "mortgage-affordability-calculator.dtiPercent",
+  "mortgage-affordability-calculator.monthlyDebts",
+  "mortgage-affordability-calculator.years",
+  "ontario-land-transfer-tax-calculator.firstTimeBuyer",
+  "ontario-land-transfer-tax-calculator.price",
+  "property-tax-increase-calculator.addedValue",
+  "property-tax-increase-calculator.assessmentRatioPercent",
+  "property-tax-increase-calculator.taxRatePercent",
+  "refinance-break-even-calculator.balance",
+  "refinance-break-even-calculator.currentRatePercent",
+  "refinance-break-even-calculator.newRatePercent",
+  "refinance-break-even-calculator.remainingYears",
+  "refinance-break-even-calculator.switchingCost",
+  "rent-vs-buy-calculator.annualOwnershipCosts",
+  "rent-vs-buy-calculator.annualRatePercent",
+  "rent-vs-buy-calculator.depositPercent",
+  "rent-vs-buy-calculator.maintenancePercent",
+  "rent-vs-buy-calculator.monthlyRent",
+  "rent-vs-buy-calculator.propertyPrice",
+  "rent-vs-buy-calculator.years",
+  "uk-commercial-stamp-duty-calculator.price",
+  "uk-commercial-stamp-duty-calculator.rentNpv",
+  "uk-stamp-duty-calculator.buyerType",
+  "uk-stamp-duty-calculator.price",
+  "wall-formwork-calculator.waleSpacing",
+  "water-meter-sizing-calculator.demandFactor"
+ ],
+ "cqb": {
+  "previous_edition": "b63c6e3dd735",
+  "current_edition": "5fb0ddc35af5",
+  "previous_items": 3520,
+  "current_items": 3977,
+  "removed": 40,
+  "added": 497,
+  "removed_from_retired_pages": 0,
+  "added_on_kept_pages": 39,
+  "items_with_task_label_changed": 59,
+  "task_label_changes": [
+   {
+    "previous": "Whole steps at the chosen height",
+    "current": "Steps along the wall",
+    "items": 4
+   },
+   {
+    "previous": "Excavation top width",
+    "current": "Width of the trench at the top, at least",
+    "items": 4
+   },
+   {
+    "previous": "Design capacity of the bolt group",
+    "current": "Design strength of the connection (LRFD)",
+    "items": 4
+   },
+   {
+    "previous": "Pattern included angle",
+    "current": "Included angle of the pattern",
+    "items": 3
+   },
+   {
+    "previous": "Woodwork paint needed",
+    "current": "Trim paint needed",
+    "items": 3
+   },
+   {
+    "previous": "Membrane needed, both coats",
+    "current": "Membrane needed, all coats",
+    "items": 3
+   },
+   {
+    "previous": "Storage required at the critical storm",
+    "current": "Storage the critical storm needs",
+    "items": 3
+   },
+   {
+    "previous": "Colourant for the batch",
+    "current": "Colorant for the batch",
+    "items": 3
+   },
+   {
+    "previous": "Recommended airflow (CFM)",
+    "current": "Airflow needed",
+    "items": 2
+   },
+   {
+    "previous": "Required riser height",
+    "current": "Riser of the second row",
+    "items": 2
+   },
+   {
+    "previous": "Hearth plan area",
+    "current": "Hearth extension in front of the opening, at least",
+    "items": 2
+   },
+   {
+    "previous": "Recommended furnace size",
+    "current": "Heat the house loses on the coldest design day",
+    "items": 2
+   },
+   {
+    "previous": "Estimated transformer heat load",
+    "current": "Heat given off in the room",
+    "items": 2
+   },
+   {
+    "previous": "Total assembly R-value",
+    "current": "R-value between the studs",
+    "items": 2
+   },
+   {
+    "previous": "Required insulation thickness",
+    "current": "Foam up the side of the footing, at least",
+    "items": 2
+   },
+   {
+    "previous": "Typical listed edge clearance",
+    "current": "Edge clearance on the maker's sheet",
+    "items": 2
+   },
+   {
+    "previous": "Luminaires needed",
+    "current": "Lights the light level needs",
+    "items": 2
+   },
+   {
+    "previous": "Recommended heating capacity (BTU/hr)",
+    "current": "Heat the space loses on the design night",
+    "items": 2
+   },
+   {
+    "previous": "Hearth plan area",
+    "current": "Clear hearth in front of the appliance, at least",
+    "items": 2
+   },
+   {
+    "previous": "Current draw",
+    "current": "Electrical load",
+    "items": 2
+   },
+   {
+    "previous": "Required grease trap capacity",
+    "current": "Grease trap size",
+    "items": 2
+   },
+   {
+    "previous": "Scupper opening area at the sizing factor entered",
+    "current": "Scupper openings in all",
+    "items": 2
+   },
+   {
+    "previous": "Crack filler tubes needed",
+    "current": "Crack filler bottles needed",
+    "items": 2
+   },
+   {
+    "previous": "Hearth plan area",
+    "current": "Hearth in front of the jambs, at least",
+    "items": 1
+   },
+   {
+    "previous": "Temperature factor fRsi",
+    "current": "Surface temperature factor (fRsi)",
+    "items": 1
+   }
+  ],
+  "items_with_prompt_changed": 618,
+  "items_with_canonical_answer_changed": [
+   {
+    "id": "aggregate-moisture-correction-calculator/1",
+    "previous": {
+     "value": 291.01,
+     "unit": "lb",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 291.62,
+     "unit": "lb",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "aggregate-moisture-correction-calculator/2",
+    "previous": {
+     "value": 392.42,
+     "unit": "lb",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 391.91,
+     "unit": "lb",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "asphalt-crack-filler-calculator/1",
+    "previous": {
+     "value": 7,
+     "unit": "tubes",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 3,
+     "unit": "bottles",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "asphalt-crack-filler-calculator/2",
+    "previous": {
+     "value": 14,
+     "unit": "tubes",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 6,
+     "unit": "bottles",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "attic-insulation-upgrade-calculator/2",
+    "previous": {
+     "value": 9.73,
+     "unit": "in of additional insulation",
+     "toleranceDecimalPlaces": 0.1
+    },
+    "current": {
+     "value": 10.2857,
+     "unit": "in of additional insulation",
+     "toleranceDecimalPlaces": 0.001
+    }
+   },
+   {
+    "id": "ceiling-tile-calculator/1",
+    "previous": {
+     "value": 40,
+     "unit": "tiles",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 45,
+     "unit": "tiles",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "ceiling-tile-calculator/2",
+    "previous": {
+     "value": 29,
+     "unit": "tiles",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 37,
+     "unit": "tiles",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "ceiling-tile-calculator/3",
+    "previous": {
+     "value": 38,
+     "unit": "tiles",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 42,
+     "unit": "tiles",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "ceiling-tile-calculator/4",
+    "previous": {
+     "value": 29,
+     "unit": "tiles",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 38,
+     "unit": "tiles",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "concrete-control-joint-spacing-calculator/1",
+    "previous": {
+     "value": 9.84,
+     "unit": "ft (maximum spacing)",
+     "toleranceDecimalPlaces": 2
+    },
+    "current": {
+     "value": 7.87,
+     "unit": "ft (maximum spacing)",
+     "toleranceDecimalPlaces": 2
+    }
+   },
+   {
+    "id": "concrete-control-joint-spacing-calculator/2",
+    "previous": {
+     "value": 14.76,
+     "unit": "ft (maximum spacing)",
+     "toleranceDecimalPlaces": 2
+    },
+    "current": {
+     "value": 11.81,
+     "unit": "ft (maximum spacing)",
+     "toleranceDecimalPlaces": 2
+    }
+   },
+   {
+    "id": "conduit-bend-length-calculator/1",
+    "previous": {
+     "value": 20.71,
+     "unit": "m",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 20.7069,
+     "unit": "m",
+     "toleranceDecimalPlaces": 3
+    }
+   },
+   {
+    "id": "dhw-recirculation-flow-calculator/1",
+    "previous": {
+     "value": 1.43,
+     "unit": "L/min",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 1.458,
+     "unit": "L/min",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "dhw-recirculation-flow-calculator/2",
+    "previous": {
+     "value": 1.91,
+     "unit": "L/min",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 1.945,
+     "unit": "L/min",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "drip-edge-calculator/1",
+    "previous": {
+     "value": 18,
+     "unit": "x 10 ft lengths",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 15,
+     "unit": "x 10 ft lengths",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "drip-edge-calculator/2",
+    "previous": {
+     "value": 16,
+     "unit": "x 10 ft lengths",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 14,
+     "unit": "x 10 ft lengths",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "drip-edge-calculator/3",
+    "previous": {
+     "value": 16,
+     "unit": "x 10 ft lengths",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 14,
+     "unit": "x 10 ft lengths",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "drywall-calculator/10",
+    "previous": {
+     "value": 17,
+     "unit": "sheets (4x8 ft)",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 18,
+     "unit": "sheets (4x8 ft)",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "drywall-calculator/4",
+    "previous": {
+     "value": 8,
+     "unit": "sheets (4x12 ft)",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 9,
+     "unit": "sheets (4x12 ft)",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "drywall-joint-compound-calculator/1",
+    "previous": {
+     "value": 1,
+     "unit": "x 4.5 gal boxes",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 2,
+     "unit": "x 4.5 gal boxes",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "electrical-panel-load-calculator/1",
+    "previous": {
+     "value": 154.69,
+     "unit": "A",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 147.19,
+     "unit": "A",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "electrical-panel-load-calculator/2",
+    "previous": {
+     "value": 116.67,
+     "unit": "A",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 113.67,
+     "unit": "A",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "electrical-panel-load-calculator/5",
+    "previous": {
+     "value": 39.06,
+     "unit": "A",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 35.06,
+     "unit": "A",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "electrical-working-clearance-calculator/1",
+    "previous": {
+     "value": 0.675,
+     "unit": "m²",
+     "toleranceDecimalPlaces": 2
+    },
+    "current": {
+     "value": 0.6858,
+     "unit": "m²",
+     "toleranceDecimalPlaces": 3
+    }
+   },
+   {
+    "id": "epoxy-broadcast-additive-calculator/1",
+    "previous": {
+     "value": 5,
+     "unit": "boxes",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 14,
+     "unit": "boxes",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "epoxy-broadcast-additive-calculator/4",
+    "previous": {
+     "value": 5,
+     "unit": "boxes",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 14,
+     "unit": "boxes",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "epoxy-floor-coating-calculator/1",
+    "previous": {
+     "value": 2,
+     "unit": "x 250 sq ft kits",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 4,
+     "unit": "kits",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "epoxy-floor-coating-calculator/2",
+    "previous": {
+     "value": 1,
+     "unit": "x 250 sq ft kits",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 1,
+     "unit": "kits",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "fire-rated-glazing-clearance-lookup/1",
+    "previous": {
+     "value": 9.5,
+     "unit": "mm",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 6.4,
+     "unit": "mm",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "fire-rated-glazing-clearance-lookup/2",
+    "previous": {
+     "value": 12.7,
+     "unit": "mm",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 6.4,
+     "unit": "mm",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "fireplace-hearth-size-calculator/1",
+    "previous": {
+     "value": 8.3333,
+     "unit": "sq ft",
+     "toleranceDecimalPlaces": 3
+    },
+    "current": {
+     "value": 20,
+     "unit": "in",
+     "toleranceDecimalPlaces": 3
+    }
+   },
+   {
+    "id": "fireplace-hearth-size-calculator/2",
+    "previous": {
+     "value": 5.1111,
+     "unit": "sq ft",
+     "toleranceDecimalPlaces": 3
+    },
+    "current": {
+     "value": 16,
+     "unit": "in",
+     "toleranceDecimalPlaces": 3
+    }
+   },
+   {
+    "id": "fireplace-hearth-size-calculator/3",
+    "previous": {
+     "value": 10.3334,
+     "unit": "sq ft",
+     "toleranceDecimalPlaces": 2
+    },
+    "current": {
+     "value": 19.685,
+     "unit": "in",
+     "toleranceDecimalPlaces": 2
+    }
+   },
+   {
+    "id": "fireplace-hearth-size-calculator/4",
+    "previous": {
+     "value": 7.5951,
+     "unit": "sq ft",
+     "toleranceDecimalPlaces": 2
+    },
+    "current": {
+     "value": 8.858,
+     "unit": "in",
+     "toleranceDecimalPlaces": 2
+    }
+   },
+   {
+    "id": "fireplace-hearth-size-calculator/5",
+    "previous": {
+     "value": 9.2031,
+     "unit": "sq ft",
+     "toleranceDecimalPlaces": 2
+    },
+    "current": {
+     "value": 11.811,
+     "unit": "in",
+     "toleranceDecimalPlaces": 2
+    }
+   },
+   {
+    "id": "formwork-brace-force-calculator/1",
+    "previous": {
+     "value": 4.86,
+     "unit": "kN",
+     "toleranceDecimalPlaces": 3
+    },
+    "current": {
+     "value": 6.567,
+     "unit": "kN",
+     "toleranceDecimalPlaces": 3
+    }
+   },
+   {
+    "id": "formwork-brace-force-calculator/2",
+    "previous": {
+     "value": 2.93251,
+     "unit": "kN",
+     "toleranceDecimalPlaces": 3
+    },
+    "current": {
+     "value": 2.972,
+     "unit": "kN",
+     "toleranceDecimalPlaces": 3
+    }
+   },
+   {
+    "id": "furnace-sizing-calculator/1",
+    "previous": {
+     "value": 64583.6,
+     "unit": "BTU/hr",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 23499,
+     "unit": "BTU/h",
+     "toleranceDecimalPlaces": -1
+    }
+   },
+   {
+    "id": "furnace-sizing-calculator/2",
+    "previous": {
+     "value": 107639,
+     "unit": "BTU/hr",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 87134,
+     "unit": "BTU/h",
+     "toleranceDecimalPlaces": -1
+    }
+   },
+   {
+    "id": "gas-pipe-capacity-calculator/1",
+    "previous": {
+     "value": 374.5,
+     "unit": "ft³/h",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 166.2,
+     "unit": "ft³/h",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "gas-pipe-capacity-calculator/2",
+    "previous": {
+     "value": 613.6,
+     "unit": "ft³/h",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 317.6,
+     "unit": "ft³/h",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "gas-pipe-sizing-calculator/1",
+    "previous": {
+     "value": 242.7,
+     "unit": "CFH",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 250,
+     "unit": "CFH",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "gas-pipe-sizing-calculator/3",
+    "previous": {
+     "value": 97.09,
+     "unit": "CFH",
+     "toleranceDecimalPlaces": 2
+    },
+    "current": {
+     "value": 100,
+     "unit": "CFH",
+     "toleranceDecimalPlaces": 2
+    }
+   },
+   {
+    "id": "gas-pipe-sizing-calculator/4",
+    "previous": {
+     "value": 582.5,
+     "unit": "CFH",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 600,
+     "unit": "CFH",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "glass-balustrade-stress-calculator/1",
+    "previous": {
+     "value": 31.94,
+     "unit": "MPa",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 71.05,
+     "unit": "MPa",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "glass-balustrade-stress-calculator/2",
+    "previous": {
+     "value": 17.52,
+     "unit": "MPa",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 41.52,
+     "unit": "MPa",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "gutter-fittings-calculator/1",
+    "previous": {
+     "value": 25,
+     "unit": "gutter fittings",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 26,
+     "unit": "gutter fittings",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "gutter-fittings-calculator/4",
+    "previous": {
+     "value": 23,
+     "unit": "gutter fittings",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 24,
+     "unit": "gutter fittings",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "manual-j-screening-calculator/1",
+    "previous": {
+     "value": 5706,
+     "unit": "W",
+     "toleranceDecimalPlaces": -1
+    },
+    "current": {
+     "value": 19469.680158628184,
+     "unit": "BTU/h",
+     "toleranceDecimalPlaces": -1
+    }
+   },
+   {
+    "id": "manual-j-screening-calculator/2",
+    "previous": {
+     "value": 3546,
+     "unit": "W",
+     "toleranceDecimalPlaces": -1
+    },
+    "current": {
+     "value": 12099.454231071773,
+     "unit": "BTU/h",
+     "toleranceDecimalPlaces": -1
+    }
+   },
+   {
+    "id": "manual-j-screening-calculator/3",
+    "previous": {
+     "value": 9270,
+     "unit": "W",
+     "toleranceDecimalPlaces": -1
+    },
+    "current": {
+     "value": 31630.552939096262,
+     "unit": "BTU/h",
+     "toleranceDecimalPlaces": -1
+    }
+   },
+   {
+    "id": "masonry-control-joint-spacing-calculator/1",
+    "previous": {
+     "value": 4,
+     "unit": "control joints",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 6,
+     "unit": "control joints",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "masonry-shear-capacity-calculator/1",
+    "previous": {
+     "value": 34.45,
+     "unit": "kN",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 10.972,
+     "unit": "kN",
+     "toleranceDecimalPlaces": 2
+    }
+   },
+   {
+    "id": "masonry-shear-capacity-calculator/2",
+    "previous": {
+     "value": 73.08,
+     "unit": "kN",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 16.458,
+     "unit": "kN",
+     "toleranceDecimalPlaces": 2
+    }
+   },
+   {
+    "id": "paint-primer-calculator/1",
+    "previous": {
+     "value": 2.5,
+     "unit": "gallons",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 1.5,
+     "unit": "gallons",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "paint-primer-calculator/2",
+    "previous": {
+     "value": 1.5,
+     "unit": "gallons",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 1,
+     "unit": "gallons",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "plate-block-shear-net-section-calculator/3",
+    "previous": {
+     "value": 468.72,
+     "unit": "kN",
+     "toleranceDecimalPlaces": 2
+    },
+    "current": {
+     "value": 414.72,
+     "unit": "kN",
+     "toleranceDecimalPlaces": 2
+    }
+   },
+   {
+    "id": "rc-beam-moment-capacity-calculator/1",
+    "previous": {
+     "value": 4.31,
+     "unit": "kN·m",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 4.133,
+     "unit": "kN·m",
+     "toleranceDecimalPlaces": 2
+    }
+   },
+   {
+    "id": "rc-beam-moment-capacity-calculator/2",
+    "previous": {
+     "value": 407.89,
+     "unit": "kN·m",
+     "toleranceDecimalPlaces": 1
+    },
+    "current": {
+     "value": 383.53,
+     "unit": "kN·m",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "sandbag-calculator/1",
+    "previous": {
+     "value": 99,
+     "unit": "sandbags",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 148,
+     "unit": "sandbags",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "sandbag-calculator/2",
+    "previous": {
+     "value": 296,
+     "unit": "sandbags",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 591,
+     "unit": "sandbags",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "shaftwall-limiting-height-calculator/1",
+    "previous": {
+     "value": 5.7709,
+     "unit": "m",
+     "toleranceDecimalPlaces": 3
+    },
+    "current": {
+     "value": 3.7846,
+     "unit": "m",
+     "toleranceDecimalPlaces": 3
+    }
+   },
+   {
+    "id": "shaftwall-limiting-height-calculator/2",
+    "previous": {
+     "value": 7.3773,
+     "unit": "m",
+     "toleranceDecimalPlaces": 3
+    },
+    "current": {
+     "value": 3.7846,
+     "unit": "m",
+     "toleranceDecimalPlaces": 3
+    }
+   },
+   {
+    "id": "shaftwall-limiting-height-calculator/3",
+    "previous": {
+     "value": 5.0413,
+     "unit": "m",
+     "toleranceDecimalPlaces": 3
+    },
+    "current": {
+     "value": 3.4036,
+     "unit": "m",
+     "toleranceDecimalPlaces": 3
+    }
+   },
+   {
+    "id": "square-feet-to-bricks-calculator/1",
+    "previous": {
+     "value": 1400,
+     "unit": "bricks",
+     "toleranceDecimalPlaces": 6
+    },
+    "current": {
+     "value": 1371.4285714285713,
+     "unit": "bricks",
+     "toleranceDecimalPlaces": 6
+    }
+   },
+   {
+    "id": "square-feet-to-bricks-calculator/2",
+    "previous": {
+     "value": 14000,
+     "unit": "bricks",
+     "toleranceDecimalPlaces": 6
+    },
+    "current": {
+     "value": 13714.285714285714,
+     "unit": "bricks",
+     "toleranceDecimalPlaces": 6
+    }
+   },
+   {
+    "id": "square-feet-to-bricks-calculator/3",
+    "previous": {
+     "value": 142.85714285714286,
+     "unit": "sq ft",
+     "toleranceDecimalPlaces": 6
+    },
+    "current": {
+     "value": 145.83333333333334,
+     "unit": "sq ft",
+     "toleranceDecimalPlaces": 6
+    }
+   },
+   {
+    "id": "square-feet-to-bricks-calculator/4",
+    "previous": {
+     "value": 1428.5714285714284,
+     "unit": "sq ft",
+     "toleranceDecimalPlaces": 6
+    },
+    "current": {
+     "value": 1458.3333333333335,
+     "unit": "sq ft",
+     "toleranceDecimalPlaces": 6
+    }
+   },
+   {
+    "id": "stucco-calculator/1",
+    "previous": {
+     "value": 12,
+     "unit": "bags",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 17,
+     "unit": "bags",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "stucco-calculator/2",
+    "previous": {
+     "value": 14,
+     "unit": "bags",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 19,
+     "unit": "bags",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "temp-fence-wind-ballast-calculator/1",
+    "previous": {
+     "value": 1189.26,
+     "unit": "kg",
+     "toleranceDecimalPlaces": -1
+    },
+    "current": {
+     "value": 1783.89,
+     "unit": "kg",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "temp-fence-wind-ballast-calculator/2",
+    "previous": {
+     "value": 990.83,
+     "unit": "kg",
+     "toleranceDecimalPlaces": -1
+    },
+    "current": {
+     "value": 1926.61,
+     "unit": "kg",
+     "toleranceDecimalPlaces": 1
+    }
+   },
+   {
+    "id": "wallpaper-calculator/3",
+    "previous": {
+     "value": 11,
+     "unit": "double rolls",
+     "toleranceDecimalPlaces": 0
+    },
+    "current": {
+     "value": 12,
+     "unit": "double rolls",
+     "toleranceDecimalPlaces": 0
+    }
+   },
+   {
+    "id": "wood-stove-btu-calculator/1",
+    "previous": {
+     "value": 24111,
+     "unit": "BTU/hr",
+     "toleranceDecimalPlaces": -1
+    },
+    "current": {
+     "value": 10399,
+     "unit": "BTU/h",
+     "toleranceDecimalPlaces": -1
+    }
+   },
+   {
+    "id": "wood-stove-btu-calculator/2",
+    "previous": {
+     "value": 51667,
+     "unit": "BTU/hr",
+     "toleranceDecimalPlaces": -1
+    },
+    "current": {
+     "value": 29482,
+     "unit": "BTU/h",
+     "toleranceDecimalPlaces": -1
+    }
+   }
+  ],
+  "answer_unit_changes": [
+   {
+    "system": "metric",
+    "previous": "m²",
+    "current": "mm",
+    "items": 5
+   },
+   {
+    "system": "imperial",
+    "previous": "sq ft",
+    "current": "in",
+    "items": 5
+   },
+   {
+    "system": "metric",
+    "previous": "m",
+    "current": "mm",
+    "items": 4
+   },
+   {
+    "system": "imperial",
+    "previous": "ft",
+    "current": "in",
+    "items": 4
+   },
+   {
+    "system": "imperial",
+    "previous": "BTU/hr",
+    "current": "BTU/h",
+    "items": 4
+   },
+   {
+    "system": "imperial",
+    "previous": "W",
+    "current": "BTU/h",
+    "items": 3
+   },
+   {
+    "system": "imperial",
+    "previous": "yd³",
+    "current": "ft³",
+    "items": 3
+   },
+   {
+    "system": "metric",
+    "previous": "CFM",
+    "current": "L/s",
+    "items": 2
+   },
+   {
+    "system": "metric",
+    "previous": "yd³",
+    "current": "m³",
+    "items": 2
+   },
+   {
+    "system": "metric",
+    "previous": "BTU/hr",
+    "current": "kW",
+    "items": 2
+   },
+   {
+    "system": "metric",
+    "previous": "short tons",
+    "current": "metric tons",
+    "items": 2
+   },
+   {
+    "system": "metric",
+    "previous": "x 23.2 m² kits",
+    "current": "kits",
+    "items": 2
+   },
+   {
+    "system": "imperial",
+    "previous": "x 250 sq ft kits",
+    "current": "kits",
+    "items": 2
+   },
+   {
+    "system": "metric",
+    "previous": "tubes",
+    "current": "bottles",
+    "items": 2
+   },
+   {
+    "system": "imperial",
+    "previous": "tubes",
+    "current": "bottles",
+    "items": 2
+   }
+  ]
+ }
+}

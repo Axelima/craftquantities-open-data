@@ -2,23 +2,34 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "Craft Quantities open data and CraftQuantities-Bench"
-version: "1.9.0"
-date-released: "2026-11-30"
+version: "1.12.0"
+date-released: "2026-12-26"
 authors:
   - name: "Craft Quantities"
     website: "https://craftquantities.com"
 license: CC-BY-4.0
-doi: "10.5281/zenodo.24679327"
-url: "https://craftquantities.com/api/"
+doi: "10.5281/zenodo.25661633"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25661633"
+    description: "This version (1.12.0)"
+  - type: doi
+    value: "10.5281/zenodo.24679326"
+    description: "All versions (concept DOI)"
+url: "https://craftquantities.com/developers/open-data/"
 repository: "https://huggingface.co/datasets/Craftquantities/craftquantities-open-data"
 keywords:
   - construction
+  - construction estimating
   - quantity takeoff
-  - calculators
+  - bill of materials
   - units
   - benchmark
 abstract: >-
-  The CC BY 4.0 data behind craftquantities.com: 1,257 construction quantity calculators with their inputs and units,
-  3,820 test vectors, the formula library, unit factors, cited reference tables, a cross-market glossary, the
-  standards register and the corrections ledger, plus CraftQuantities-Bench, a 3,820-item benchmark built from the
-  test vectors.
+  The CC BY 4.0 open data of craftquantities.com, free construction estimating software that turns a plan or a job
+  into a bill of materials and a proposal: 1,134 calculator definitions with 5,603 inputs,
+  4,192 test vectors, 28 equations of the method library, 163 units with exact factors,
+  50 cited reference tables (1,773 rows), a 153-concept glossary, the codes and
+  standards register, 141 published corrections and 111 retired addresses, plus CraftQuantities-Bench
+  (4,192 items) and the Construction Quantities Benchmark, edition 5fb0ddc35af5 (3,977 items).
+  Snapshot of the live site on 2026-12-26, commit 290cea4457.
